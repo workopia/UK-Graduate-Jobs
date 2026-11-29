@@ -10682,4 +10682,43 @@ _No archived roles yet._
 <tr><td>Spire Healthcare</td><td>Healthcare Assistant</td><td>Manchester</td><td>2026-11-28</td></tr>
 <tr><td>Savills Middle East</td><td>Pa/ Team Assistant - Grdc International Residential</td><td>London +1</td><td>2026-11-28</td></tr>
 <tr><td>WSP</td><td>Bim Co-ordinator</td><td>United Kingdom</td><td>2026-11-28</td></tr>
+<tr><td>RSM</td><td>Tax Internship - Milton Keynes - June 2027</td><td>Milton Keynes +1</td><td>2026-11-29</td></tr>
+<tr><td>RSM</td><td>Tax Internship - London - June 2027</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>WTW / Willis Towers Watson</td><td>Early Careers Recruitment Apprentice</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>DailyPay</td><td>Placement Software Engineer</td><td>Belfast</td><td>2026-11-29</td></tr>
+<tr><td>Elwood Technologies Services Ltd</td><td>Graduate/junior Software Engineer</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Schneider Electric</td><td>Technical Specialist - Digital Energy</td><td>London +1</td><td>2026-11-29</td></tr>
+<tr><td>Deliveroo</td><td>Software Engineer Ii (full-stack) - Growth</td><td>London +1</td><td>2026-11-29</td></tr>
+<tr><td>SPOTIFY</td><td>Backend Engineer - Subscriptions</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Google</td><td>Software Engineer Iii, Google Business Profile</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Holcim UK</td><td>Hr Data Analyst Apprenticeship</td><td>Bardon Hill</td><td>2026-11-29</td></tr>
+<tr><td>Oliver Wyman</td><td>Oliver Wyman - Bath University Placement - 2027</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>News UK</td><td>Apprentice Finance Analyst - News Uk</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Amey Ltd</td><td>Graduate Asset Management Consultant</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Domestic & General</td><td>Graduate Finance Analyst</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Drax Group</td><td>Optimisation Analyst</td><td>Ipswich +1</td><td>2026-11-29</td></tr>
+<tr><td>AliveDx</td><td>Regulatory Affairs Officer</td><td>Edinburgh +1</td><td>2026-11-29</td></tr>
+<tr><td>Co-op</td><td>Change & Delivery Analyst</td><td>Manchester</td><td>2026-11-29</td></tr>
+<tr><td>Swiss Re</td><td>Valuation Actuary (hybrid; 80-100% Working Degree)</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Jabil</td><td>Gbs Fin Ops Analyst (ap T&e ) / Консультант З Питань Обліку Розрахунків З Підзвітними Особами</td><td>Uzhhorod</td><td>2026-11-29</td></tr>
+<tr><td>Citi</td><td>Markets Operations Analyst - Entry Level</td><td>Belfast</td><td>2026-11-29</td></tr>
+<tr><td>Citi</td><td>Reconciliations Intermediate Analyst</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Barclays</td><td>Business Analyst</td><td>Glasgow</td><td>2026-11-29</td></tr>
+<tr><td>Cobham</td><td>Care Assistant</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Royal Mail</td><td>Automation Maintenance Engineer - Greenford Mail Centre</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>TOMRA</td><td>Field Service Engineers - South East</td><td>Hockley +2</td><td>2026-11-29</td></tr>
+<tr><td>Wärtsilä Corporation</td><td>Field Service Coordinator</td><td>Aberdeen +2</td><td>2026-11-29</td></tr>
+<tr><td>Upprewards</td><td>Maintenance Assistant</td><td>Nottingham +1</td><td>2026-11-29</td></tr>
+<tr><td>BMI</td><td>Maintenance Technician</td><td>South Cerney</td><td>2026-11-29</td></tr>
+<tr><td>Nuffield Health</td><td>Building Service Engineer</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Boeing Aerostructures Australia</td><td>Ground Support Equipment Maintenance Technician</td><td>Brize Norton</td><td>2026-11-29</td></tr>
+<tr><td>Sainsbury’s</td><td>Customer Assistant</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Skechers U.S.A., Inc</td><td>Sales Associate</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Hanson Wade Group</td><td>Event Communications Executive</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Serco</td><td>Business Support Administrator</td><td>Birchwood</td><td>2026-11-29</td></tr>
+<tr><td>KAEFER UK & Ireland</td><td>Labour & Logistics Coordinator</td><td>Seascale</td><td>2026-11-29</td></tr>
+<tr><td>Norton Rose Fulbright</td><td>Executive Assistant</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Manchester City Council</td><td>First Aid, Medical & Administration Assistant</td><td>All Locations</td><td>2026-11-29</td></tr>
+<tr><td>Kennedys</td><td>Executive Assistant</td><td>London</td><td>2026-11-29</td></tr>
+<tr><td>Avara Foods Ltd</td><td>Transport Coordinator</td><td>Telford +2</td><td>2026-11-29</td></tr>
 </table>
