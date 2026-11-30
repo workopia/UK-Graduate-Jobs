@@ -10721,4 +10721,38 @@ _No archived roles yet._
 <tr><td>Manchester City Council</td><td>First Aid, Medical & Administration Assistant</td><td>All Locations</td><td>2026-11-29</td></tr>
 <tr><td>Kennedys</td><td>Executive Assistant</td><td>London</td><td>2026-11-29</td></tr>
 <tr><td>Avara Foods Ltd</td><td>Transport Coordinator</td><td>Telford +2</td><td>2026-11-29</td></tr>
+<tr><td>Cummins</td><td>Placement Student- Business Development Support Specialist</td><td>Sandwich</td><td>2026-11-30</td></tr>
+<tr><td>Citadel Securities</td><td>Software Engineer - Intern (Europe)</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Citadel</td><td>Software Engineer - Intern (Europe)</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Coram AI</td><td>Software Engineer - Internship</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Citadel Securities</td><td>Software Engineer - University Graduate (Europe)</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Buuk Infrastructure</td><td>Graduate Cyber Security Analyst</td><td>Woolpit</td><td>2026-11-30</td></tr>
+<tr><td>Kinly</td><td>Technical Support Representative</td><td>London +1</td><td>2026-11-30</td></tr>
+<tr><td>Cummins</td><td>Placement Student - Data Analyst</td><td>Sandwich</td><td>2026-11-30</td></tr>
+<tr><td>Medtronic</td><td>Student Placement Data Analysis & Market Development</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>BUUK Infrastructure</td><td>Graduate AI & Data Analyst</td><td>Woolpit</td><td>2026-11-30</td></tr>
+<tr><td>Cummins</td><td>Placement Student- Finance Analyst</td><td>Sandwich</td><td>2026-11-30</td></tr>
+<tr><td>Citadel Securities</td><td>Quantitative Trading - Intern (Europe)</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Citadel Securities</td><td>Quantitative Researcher - PhD Intern (Europe)</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Morgan Stanley</td><td>2027 Internal Audit Summer Analyst Programme</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>J.P. Morgan</td><td>2027 Quantitative Research - Risk - Off-Cycle - Associate</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>J.P. Morgan</td><td>2027 Quantitative Research - Risk - Off-Cycle - Analyst</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Amazon</td><td>Financial Analyst Intern 2027</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>J.P. Morgan</td><td>2027 Quantitative Research Markets Analyst Program – Off-Cycle Internship</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Pacific Life Re</td><td>Actuarial Intern - 1 Year Placement</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Motability Operations Ltd</td><td>Asset Risk Placement Programme</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Wtw External Careers Site</td><td>2027 Work & Reward Internship Consulting Programme</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>HP</td><td>Placement Year - Business Analyst Intern</td><td>Reading</td><td>2026-11-30</td></tr>
+<tr><td>Citadel Securities</td><td>Quantitative Research Analyst - University Graduate (Europe)</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Citadel Securities</td><td>Quantitative Researcher - PhD Graduate (Europe)</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Citadel Securities</td><td>Quantitative Trader - University Graduate (Europe)</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>G MASS</td><td>Graduate Credit Control Analyst</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Sony Pictures Entertainment</td><td>Graduate, Transactional Business Planning & Insights</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Manulife Financial</td><td>Graduate Multi-Asset Credit Analyst</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Manulife</td><td>Graduate Multi-Asset Credit Analyst</td><td>London</td><td>2026-11-30</td></tr>
+<tr><td>Svenska Handelsbanken AB</td><td>Business Analyst - Corporate & Mortgage Lending (day Rate Contractor) Manchester Or London , United Kingdom Competitive Day Rate Contractor Apply By 4 December, 2026 Posted On 23 November, 2026</td><td>Manchester</td><td>2026-11-30</td></tr>
+<tr><td>Co-op</td><td>People Effectiveness Analyst</td><td>Manchester</td><td>2026-11-30</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>Lewisham</td><td>2026-11-30</td></tr>
+<tr><td>Bechtel</td><td>Package Co-ordinator</td><td>Birchwood</td><td>2026-11-30</td></tr>
+<tr><td>Severn Trent Plc</td><td>Young Person Water Specialist, Edgbaston, Birmingham Work Experience Placement Feb 27</td><td>Edgbaston</td><td>2026-11-30</td></tr>
 </table>
