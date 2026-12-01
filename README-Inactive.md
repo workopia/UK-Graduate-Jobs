@@ -10755,4 +10755,39 @@ _No archived roles yet._
 <tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>Lewisham</td><td>2026-11-30</td></tr>
 <tr><td>Bechtel</td><td>Package Co-ordinator</td><td>Birchwood</td><td>2026-11-30</td></tr>
 <tr><td>Severn Trent Plc</td><td>Young Person Water Specialist, Edgbaston, Birmingham Work Experience Placement Feb 27</td><td>Edgbaston</td><td>2026-11-30</td></tr>
+<tr><td>RSM</td><td>Tax Internship - Newcastle - June 2027</td><td>Newcastle Upon Tyne</td><td>2026-12-01</td></tr>
+<tr><td>Apple</td><td>Software Engineer, Device & Test Infrastructure, Development Experience</td><td>United Kingdom</td><td>2026-12-01</td></tr>
+<tr><td>Amazon</td><td>Business Intelligence Intern London</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>FDM Group</td><td>Graduate Ai Engineer - London</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Flight Story</td><td>Ai Creative Specialist</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>UK Centre for Ecology & Hydrology</td><td>Environmental Data Scientist</td><td>Lancaster +1</td><td>2026-12-01</td></tr>
+<tr><td>Ipsos</td><td>Data Scientist-synthetic Data Team</td><td>United Kingdom</td><td>2026-12-01</td></tr>
+<tr><td>Zurich Insurance UK</td><td>Actuarial (general Insurance) Industrial Placement Programme 2027</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Citi Handlowy</td><td>Banking, Investment Banking - Financial Institution Group (fig), Summer Analyst, London, United Kingdom 2027</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Citi Handlowy</td><td>Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Citi Handlowy</td><td>Banking, Financing, Full Time Analyst, London - United Kingdom 2027 (applicable For 2026 Citi Summer Interns Only)</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Citi Handlowy</td><td>Banking, Investment Banking, Full Time Analyst, London – United Kingdom 2027 - (applicable For 2026 Citi Summer Interns Only)</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Marsh</td><td>Sanctions Officer</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>AXA UK</td><td>Live Operations Analyst</td><td>Tunbridge Wells +1</td><td>2026-12-01</td></tr>
+<tr><td>Schonfeld Strategic Advisors</td><td>Compliance Associate</td><td>London +1</td><td>2026-12-01</td></tr>
+<tr><td>Delta Capita</td><td>Kyc Onboarding Analyst - Spv / Funds</td><td>London +1</td><td>2026-12-01</td></tr>
+<tr><td>SSE Airtricity</td><td>Gas Analyst</td><td>Edinburgh +1</td><td>2026-12-01</td></tr>
+<tr><td>EBRD</td><td>Analyst - Sustainable Infrastructure Middle East &amp; Africa</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Ramsay Health Care Group</td><td>Theatre Scrub Nurse/odp</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Cleveland Clinic London</td><td>Healthcare Assistant - Aau</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>Glamorgan</td><td>2026-12-01</td></tr>
+<tr><td>Amazon</td><td>Field Service Engineer, PSO, Amazon Prime Air</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Molson Coors</td><td>Drinks Dispense Technician London</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Wärtsilä</td><td>Field Service Coordinator</td><td>Aberdeen +2</td><td>2026-12-01</td></tr>
+<tr><td>Lidl GB</td><td>Customer Assistant</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Decathlon S.A</td><td>Full Time Ski & Hiking Sport Advisor (sales Assistant)</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Oxford Street- Part Time - Sales Associate</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - Watford (n134292)</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Asda Stores Ltd</td><td>Warehouse Colleague</td><td>Bedford +1</td><td>2026-12-01</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>New Addington</td><td>2026-12-01</td></tr>
+<tr><td>Priory Group</td><td>Healthcare Assistant</td><td>Winchfield</td><td>2026-12-01</td></tr>
+<tr><td>Fresenius Medical Care</td><td>Healthcare Assistant</td><td>Merthyr Tydfil +1</td><td>2026-12-01</td></tr>
+<tr><td>RecTech Media</td><td>Corporate Finance Event Volunteer</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Private Equity Insights</td><td>Corporate Finance Conference Volunteer</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>Bupa UK</td><td>Healthcare Assistant</td><td>London</td><td>2026-12-01</td></tr>
 </table>
