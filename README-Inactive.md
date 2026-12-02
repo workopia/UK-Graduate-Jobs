@@ -10790,4 +10790,73 @@ _No archived roles yet._
 <tr><td>RecTech Media</td><td>Corporate Finance Event Volunteer</td><td>London</td><td>2026-12-01</td></tr>
 <tr><td>Private Equity Insights</td><td>Corporate Finance Conference Volunteer</td><td>London</td><td>2026-12-01</td></tr>
 <tr><td>Bupa UK</td><td>Healthcare Assistant</td><td>London</td><td>2026-12-01</td></tr>
+<tr><td>JPMorgan Chase</td><td>2027 Machine Learning Center Of Excellence - Time Series And Reinforcement Learning (tsrl) - Internship</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Verisk</td><td>Business Support Intern - Year-long Program 2027</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>IFRS Foundation</td><td>Executive Support Intern</td><td>London +1</td><td>2026-12-02</td></tr>
+<tr><td>TikTok</td><td>Strategy Analyst Project Intern (chinese Speaker) (tiktok Shop Spain) - 2026 Start</td><td>London +1</td><td>2026-12-02</td></tr>
+<tr><td>Ardian</td><td>Corporate Finance Intern - January 2027 / London</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Advocate Health</td><td>Inpatient Pharmacy Intern</td><td>Aurora St Lukes Medical Center</td><td>2026-12-02</td></tr>
+<tr><td>Airbus</td><td>Filton Plant Production Support Placement (12.5 Months)</td><td>Bristol</td><td>2026-12-02</td></tr>
+<tr><td>Airbus Operations Limited</td><td>Filton Plant Operations Placement (12.5 Monhts)</td><td>Filton</td><td>2026-12-02</td></tr>
+<tr><td>RSM</td><td>Tax Internship - Reading - June 2027</td><td>Reading +1</td><td>2026-12-02</td></tr>
+<tr><td>RSM</td><td>Tax Internship - Stoke - June 2027</td><td>Stoke-On-Trent</td><td>2026-12-02</td></tr>
+<tr><td>RSM</td><td>Tax Internship - Preston - June 2027</td><td>Preston +1</td><td>2026-12-02</td></tr>
+<tr><td>Chubb</td><td>Chubb Apprenticeship Program</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Chubb Ltd.</td><td>Chubb Apprenticeship Program</td><td>Manchester</td><td>2026-12-02</td></tr>
+<tr><td>Sanctuary Housing Association</td><td>Apprentice - L4 Quantity Surveying Technician</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Saputo Dairy Australia</td><td>Apprentice, Hr And Payroll</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Google</td><td>Software Engineer, Tpu Compiler, Phd, Early Careers</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>FirstPort Group</td><td>Property Services Specialist</td><td>All Locations</td><td>2026-12-02</td></tr>
+<tr><td>Graphcore</td><td>Software Engineer</td><td>Bristol</td><td>2026-12-02</td></tr>
+<tr><td>Hudl</td><td>Support Specialist, Capture & Scouting</td><td>London +1</td><td>2026-12-02</td></tr>
+<tr><td>Neo4j</td><td>Software Engineer - Aura Devrel</td><td>London +1</td><td>2026-12-02</td></tr>
+<tr><td>Google DeepMind</td><td>Research Software Engineer, Protein Design, Deepmind</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>OpenAI</td><td>Applied Ai Engineer - Startups</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Kaluza</td><td>Engineer - Ai Enablement (devex)</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Sparta Global</td><td>Junior AI Engineer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Sapiens International</td><td>L2 Support Engineer (ai)</td><td>United Kingdom</td><td>2026-12-02</td></tr>
+<tr><td>Grant Thornton UK</td><td>Public Sector Audit 12 Month Placement Programme (Summer 2027) - London</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>FTI Consulting</td><td>2027 Internship, Capital Market Services</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>TD Bank</td><td>2027 Graduate Programme - Investment Banking Analyst</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Jimmy Choo</td><td>Finance Analyst, Emea</td><td>London +1</td><td>2026-12-02</td></tr>
+<tr><td>Aigfacdesklatam</td><td>Capital Modelling Risk Analyst</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>NatWest Group</td><td>Business Analyst - Lending</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Wolfspeed</td><td>Junior Business Operations Analyst</td><td>Belfast</td><td>2026-12-02</td></tr>
+<tr><td>Barclays Bank PLC</td><td>Pbwm Business Support Analyst -high Risk Reviewer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>EBRD</td><td>Analyst</td><td>London +1</td><td>2026-12-02</td></tr>
+<tr><td>J.P. Morgan</td><td>Investment Banking - Dach Ecm - Analyst - London</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Verisk</td><td>System Configuration & Support Analyst</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Bupa UK</td><td>Registered Nurse</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Bupa UK</td><td>Care Assistant - Bank</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>BMI Healthcare (Circle)</td><td>Healthcare Assistant - Wards</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Travelodge Hotels Limited</td><td>Maintenance Engineer</td><td>Kingston Upon Thames +1</td><td>2026-12-02</td></tr>
+<tr><td>Veolia Environnement SA</td><td>Industrial Water Treatment - Field Representative</td><td>Hessle +1</td><td>2026-12-02</td></tr>
+<tr><td>Paretofm</td><td>Resident Maintenance Engineer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>ICL ISRAEL Ltd</td><td>Control Systems Technician</td><td>Boulby +1</td><td>2026-12-02</td></tr>
+<tr><td>Witherslack Group</td><td>Maintenance Assistant</td><td>Hemel Hempstead +1</td><td>2026-12-02</td></tr>
+<tr><td>Ontic</td><td>Mechanical Technician – Mro</td><td>Staverton +1</td><td>2026-12-02</td></tr>
+<tr><td>Roche</td><td>Field Service Engineer - Gloucester</td><td>Gloucester +2</td><td>2026-12-02</td></tr>
+<tr><td>Arjo AB</td><td>Field Service Engineer - Aberdeen, Uk</td><td>Aberdeen +1</td><td>2026-12-02</td></tr>
+<tr><td>Arjo AB</td><td>Rental Technician - Sittingbourne</td><td>Sittingbourne +1</td><td>2026-12-02</td></tr>
+<tr><td>Tesco</td><td>Maintenance Technician 2 - Secondment</td><td>United Kingdom</td><td>2026-12-02</td></tr>
+<tr><td>Babcock International</td><td>Mechanical Technician</td><td>Plymouth +1</td><td>2026-12-02</td></tr>
+<tr><td>Lidl GB</td><td>Customer Assistant</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>IQVIA UK</td><td>Clinical Sales Associate – Medical Devices</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Hubbell Incorporated</td><td>Warehouse Associate (3rd Shift)</td><td>Londonderry</td><td>2026-12-02</td></tr>
+<tr><td>Skechers</td><td>Oxford Street- Part Time - Sales Associate</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>HUGO BOSS AG</td><td>Sales Associate (8 Hours - Temporary) - Wembley</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>HUGO BOSS AG</td><td>Sales Associate (16hrs Temporary) - Edinburgh St James</td><td>Edinburgh</td><td>2026-12-02</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>Evri</td><td>Administrator: Transport & Warehouse</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>United Media</td><td>Management Consulting Event Volunteer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>United Media</td><td>Event Coordinator Volunteer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>United Media</td><td>Corporate Finance Event Volunteer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>United Media</td><td>Corporate Finance Conference Volunteer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>RecTech Media</td><td>Private Equity Investor Relations Event Volunteer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>RecTech Media</td><td>Private Equity Investor Event Volunteer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>RecTech Media</td><td>Private Equity Investment Event Volunteer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>RecTech Media</td><td>Private Equity Industry Event Volunteer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>RecTech Media</td><td>Management Consulting Event Volunteer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>RecTech Media</td><td>Event Coordinator Volunteer</td><td>London</td><td>2026-12-02</td></tr>
 </table>
