@@ -10859,4 +10859,77 @@ _No archived roles yet._
 <tr><td>RecTech Media</td><td>Private Equity Industry Event Volunteer</td><td>London</td><td>2026-12-02</td></tr>
 <tr><td>RecTech Media</td><td>Management Consulting Event Volunteer</td><td>London</td><td>2026-12-02</td></tr>
 <tr><td>RecTech Media</td><td>Event Coordinator Volunteer</td><td>London</td><td>2026-12-02</td></tr>
+<tr><td>AXA XL</td><td>Intern (underwriting)</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>AXA XL</td><td>Intern (underwriting And Claims)</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>AXA XL</td><td>Intern (reinsurance, Underwriting And Pricing)</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Columbia Records</td><td>A&r Academy - Rca Records</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Columbia Records</td><td>A&r Academy - Columbia Records</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>AXA XL</td><td>Intern (energy Transition And Digital Infrastructure)</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>AXA XL</td><td>Intern (pricing & Analytics)</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Millennium Space Systems</td><td>Information Security Advisor - Boeing Defence Uk</td><td>Bristol +1</td><td>2026-12-03</td></tr>
+<tr><td>Financial Conduct Authority</td><td>Agentic Payments Technical Specialist</td><td>London +2</td><td>2026-12-03</td></tr>
+<tr><td>DARKTRACE AUSTRALIA PTY</td><td>Specialist Software Engineer (typescript, React & Python)</td><td>Cambridge +1</td><td>2026-12-03</td></tr>
+<tr><td>SS&C Technologies</td><td>Software Engineer, Automation</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>JPMorgan Chase</td><td>Software Engineer Ii - Data Engineering</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>ITV</td><td>Junior Security Operations Analyst</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Millennium Management</td><td>Software Engineer - Rapid Application Development - Commodities</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Millennium Management</td><td>Software Engineer - Market Data</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Citi Handlowy</td><td>Agentic Ai Engineer - Assistant Vice President</td><td>United Kingdom</td><td>2026-12-03</td></tr>
+<tr><td>Global Payments</td><td>Data Analyst - Revenue Governance - 12 Month Fixed Term</td><td>Manchester +1</td><td>2026-12-03</td></tr>
+<tr><td>M&G</td><td>Customer Rca & Contact Insight Analyst</td><td>Stirling +1</td><td>2026-12-03</td></tr>
+<tr><td>Barclays</td><td>Ai Delivery Analyst</td><td>London +1</td><td>2026-12-03</td></tr>
+<tr><td>Splunk</td><td>Ai/software Engineer</td><td>Oeiras +1</td><td>2026-12-03</td></tr>
+<tr><td>Lloyds Banking Group</td><td>Machine Learning & Ai Engineer</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Pfizer Inc</td><td>Associate, Ai Engineering</td><td>Walton Oaks</td><td>2026-12-03</td></tr>
+<tr><td>Roche</td><td>Analytical Data Scientist Programmer In Early Development</td><td>Welwyn</td><td>2026-12-03</td></tr>
+<tr><td>Babcock International</td><td>Enterprise Data And Intelligence Analyst</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Jobgether</td><td>Nlp Engineer</td><td>United Kingdom</td><td>2026-12-03</td></tr>
+<tr><td>Transformer Circuits</td><td>Research Engineer, Ai Monitoring</td><td>London +1</td><td>2026-12-03</td></tr>
+<tr><td>ExxonMobil</td><td>Placement - Global Trading - Quantitative Analyst - London 2027</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Royal London</td><td>Actuarial Trainee</td><td>Alderley Edge</td><td>2026-12-03</td></tr>
+<tr><td>Citi Handlowy</td><td>Markets Analyst - Prime Intelligence, Equities Front Office</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Baker Hughes</td><td>Financial Control Analyst</td><td>United Kingdom</td><td>2026-12-03</td></tr>
+<tr><td>Vanguard</td><td>Technology Risk Analyst</td><td>Manchester +3</td><td>2026-12-03</td></tr>
+<tr><td>Deutsche Bank</td><td>Quantitative Strategist</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Cadent Gas Ltd</td><td>Regulatory Analyst</td><td>Ansty +1</td><td>2026-12-03</td></tr>
+<tr><td>Refinitiv</td><td>Analyst, Repoclear First Line Risk</td><td>London +1</td><td>2026-12-03</td></tr>
+<tr><td>Baxter</td><td>Sales Operations & Business Analyst</td><td>Reading</td><td>2026-12-03</td></tr>
+<tr><td>NEXT plc</td><td>Finance Accountant - Travel & Expenses</td><td>Leicester +2</td><td>2026-12-03</td></tr>
+<tr><td>Manchester City Council</td><td>Complaints And Information Compliance Officer</td><td>Manchester +1</td><td>2026-12-03</td></tr>
+<tr><td>CGI</td><td>Operations Support Analyst</td><td>Any</td><td>2026-12-03</td></tr>
+<tr><td>Citi</td><td>Front Office Quantitative Analyst - Equity Derivatives, Vp</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>PwC</td><td>Advancing Social Mobility programme 2027 - Audit, Accounting, Tax and Finance</td><td>London +2</td><td>2026-12-03</td></tr>
+<tr><td>PwC</td><td>Women in Business Programme 2027 - Audit, Accounting, Tax and Finance</td><td>London +7</td><td>2026-12-03</td></tr>
+<tr><td>Legal & General Group</td><td>Finance Analyst - Workplace Savings - 12-Month FTC</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>TSYS</td><td>Implementation-conversion Analyst I</td><td>Newcastle Upon Tyne +1</td><td>2026-12-03</td></tr>
+<tr><td>Verisk Analytics</td><td>System Configuration & Support Analyst</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Champion Data</td><td>Business Analyst</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>West Midlands</td><td>2026-12-03</td></tr>
+<tr><td>Candy Home</td><td>Trainee Field Service Engineer</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Fountain Tire</td><td>Retread Technician (london)</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Costa Coffee</td><td>Field Service Engineer - Twickenham</td><td>Twickenham</td><td>2026-12-03</td></tr>
+<tr><td>NoteMachine (A Brink's Company)</td><td>Field Service Engineer</td><td>South West London</td><td>2026-12-03</td></tr>
+<tr><td>Light & Wonder Inc</td><td>Field Service Technician- Hertfordshire/ Bedfordshire</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Nestle SA</td><td>Maintenance Engineer</td><td>Dalston</td><td>2026-12-03</td></tr>
+<tr><td>KION North America Corporation</td><td>Field Service Engineer</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Evolv Technology Solutions</td><td>Field Service Technician, United Kingdom</td><td>London +1</td><td>2026-12-03</td></tr>
+<tr><td>Schneider Electric</td><td>Electrical Biased Multi-skilled Maintenance Engineer</td><td>England</td><td>2026-12-03</td></tr>
+<tr><td>Timberland Com Tr</td><td>Sales Associate - Timberland</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Aurora Health Care</td><td>Materials Attendant</td><td>South Shore</td><td>2026-12-03</td></tr>
+<tr><td>Free People (URBN)</td><td>Anthropologie Sales Associate - Oxford, Uk</td><td>Oxford</td><td>2026-12-03</td></tr>
+<tr><td>BlackRock</td><td>Associate, Sales And Relationship Management – Cachematrix</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Evri</td><td>Warehouse Operative 16 Hours Per Week</td><td>Ryton On Dunsmore</td><td>2026-12-03</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Fresenius Medical Care</td><td>Healthcare Assistant</td><td>Barnstaple +1</td><td>2026-12-03</td></tr>
+<tr><td>Vestas</td><td>Fleet Coordinator</td><td>Warrington +1</td><td>2026-12-03</td></tr>
+<tr><td>LGT Wealth Management UK LLP</td><td>Administrative Assistant</td><td>London +6</td><td>2026-12-03</td></tr>
+<tr><td>RTX (formerly Raytheon Technologies)</td><td>Receptionist/administrative Assistant 1 Year Fixed Term Contract</td><td>Kilkeel</td><td>2026-12-03</td></tr>
+<tr><td>Pinnacle Group</td><td>Helpdesk Administrator Exeter, United Kingdom £25000 - £26500 Fixed Term Apply By 25 December, 2026 Posted On 23 November, 2026</td><td>Exeter +1</td><td>2026-12-03</td></tr>
+<tr><td>Hilton</td><td>Casual Conference And Events Assistant</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Hilton Worldwide</td><td>Casual Conference And Events Assistant</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>Americold</td><td>Administrative Assistant</td><td>Cardiff</td><td>2026-12-03</td></tr>
+<tr><td>United Media</td><td>Private Equity Investor Relations Event Volunteer</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>United Media</td><td>Private Equity Investor Event Volunteer</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>United Media</td><td>Private Equity Investment Event Volunteer</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>United Media</td><td>Private Equity Industry Event Volunteer</td><td>London</td><td>2026-12-03</td></tr>
 </table>
