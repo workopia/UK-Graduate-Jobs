@@ -10932,4 +10932,98 @@ _No archived roles yet._
 <tr><td>United Media</td><td>Private Equity Investor Event Volunteer</td><td>London</td><td>2026-12-03</td></tr>
 <tr><td>United Media</td><td>Private Equity Investment Event Volunteer</td><td>London</td><td>2026-12-03</td></tr>
 <tr><td>United Media</td><td>Private Equity Industry Event Volunteer</td><td>London</td><td>2026-12-03</td></tr>
+<tr><td>M&G</td><td>Technology Internship</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>IVC</td><td>Veterinary Internship - Surgery</td><td>Derby +1</td><td>2026-12-04</td></tr>
+<tr><td>Millennium Space Systems</td><td>Test & Evaluation Intern 2027 - 12 Month Placement</td><td>Lossiemouth</td><td>2026-12-04</td></tr>
+<tr><td>Christie’s</td><td>Assistant(e) Département Handbags - Stage 6 Mois</td><td>Paris</td><td>2026-12-04</td></tr>
+<tr><td>Christie’s</td><td>Spanish Speaking Intern, Post War & Contemporary Art</td><td>London +1</td><td>2026-12-04</td></tr>
+<tr><td>Louis Vuitton</td><td>Client Development & Events Intern</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>AJG United Kingdom</td><td>Total Rewards Intern</td><td>2850 Golf Road</td><td>2026-12-04</td></tr>
+<tr><td>Sky</td><td>Commercial Strategy Internship</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Schneider Electric</td><td>Human Resources Intern</td><td>London +2</td><td>2026-12-04</td></tr>
+<tr><td>TikTok</td><td>Product Operations & Ai Enablement Intern - 2027 Start (bs/ms) - Project Intern (global Monetization Product And Technology) - 2027 Start</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Airbus</td><td>Export Control Placement (12 Months)</td><td>Portsmouth +1</td><td>2026-12-04</td></tr>
+<tr><td>EBRD</td><td>Intern</td><td>London +1</td><td>2026-12-04</td></tr>
+<tr><td>Honeywell 2</td><td>Legal Intern - Pa&t Commercial - Europe</td><td>Bracknell +1</td><td>2026-12-04</td></tr>
+<tr><td>Thermo Fisher Scientific</td><td>Intern - Quality Control Microbiology</td><td>Covingham</td><td>2026-12-04</td></tr>
+<tr><td>Welsh Water</td><td>Scientific Delivery Internship</td><td>Cardiff +1</td><td>2026-12-04</td></tr>
+<tr><td>AXA XL</td><td>Intern (mid Market Distribution)</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>DHL Group</td><td>Finance Intern</td><td>Libreville +1</td><td>2026-12-04</td></tr>
+<tr><td>Dŵr Cymru Cyf</td><td>Scientific Delivery Internship</td><td>Cardiff +1</td><td>2026-12-04</td></tr>
+<tr><td>YLD</td><td>Golang Engineer - Uk</td><td>UK</td><td>2026-12-04</td></tr>
+<tr><td>Tunstall Nordic AB</td><td>Technical Customer Support Analyst</td><td>UK</td><td>2026-12-04</td></tr>
+<tr><td>GSK plc</td><td>Engineer I, Full Stack Engineer</td><td>Uk +1</td><td>2026-12-04</td></tr>
+<tr><td>Paddle</td><td>Software Engineer (go)</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Siemens Healthineers</td><td>Software Technical Support Rep</td><td>Cey Bo</td><td>2026-12-04</td></tr>
+<tr><td>ESCO Group LLC</td><td>Ciso Analyst</td><td>Glasgow +1</td><td>2026-12-04</td></tr>
+<tr><td>Deliveroo</td><td>Software Engineer Ii (full-stack) - Consumer Order Experience</td><td>London +1</td><td>2026-12-04</td></tr>
+<tr><td>CI&T</td><td>[job-32770] Junior It Support Analyst</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home - Part-time Coverage Support Specialist</td><td>Surrey</td><td>2026-12-04</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home - Policy Services Specialist</td><td>Waukegan</td><td>2026-12-04</td></tr>
+<tr><td>Amazon</td><td>Software Development Engineer, DFG: Guidance</td><td>Edinburgh</td><td>2026-12-04</td></tr>
+<tr><td>Robinhood</td><td>Software Engineer, Prime</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Metso</td><td>Software Engineer</td><td>Newcastle Upon Tyne</td><td>2026-12-04</td></tr>
+<tr><td>Jobgether</td><td>Konsultant Wsparcia Technicznego Sap</td><td>United Kingdom</td><td>2026-12-04</td></tr>
+<tr><td>Willis Towers Watson</td><td>C# Software Engineer</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>THALES</td><td>2027 Machine Learning Apprentice - Level 6 Ai Engineer</td><td>Templecombe</td><td>2026-12-04</td></tr>
+<tr><td>Citi</td><td>Ai Engineer - Vice President</td><td>United Kingdom</td><td>2026-12-04</td></tr>
+<tr><td>Sportradar</td><td>Bi Analyst, Market Intelligence - Fixed Term Contract</td><td>London +1</td><td>2026-12-04</td></tr>
+<tr><td>Schneider Electric</td><td>Pricing And Data Analyst</td><td>England</td><td>2026-12-04</td></tr>
+<tr><td>Citi</td><td>Agentic Ai Engineer - Assistant Vice President</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>AJG United Kingdom</td><td>Ai Application Support Analyst</td><td>12th Floor</td><td>2026-12-04</td></tr>
+<tr><td>WPP</td><td>Iam Engineer - Sso</td><td>United Kingdom</td><td>2026-12-04</td></tr>
+<tr><td>it-generation.gov.ua</td><td>Аналітик Даних</td><td>Kyiv</td><td>2026-12-04</td></tr>
+<tr><td>GSK plc</td><td>Ai/ml Engineer (agentic Engineering) - Ai For Portfolio Strategy</td><td>London +1</td><td>2026-12-04</td></tr>
+<tr><td>Sony Semiconductor Solutions</td><td>Data Scientist (maternity Cover)</td><td>Weybridge +1</td><td>2026-12-04</td></tr>
+<tr><td>Mars</td><td>International Benefits Analyst</td><td>Berkshire +1</td><td>2026-12-04</td></tr>
+<tr><td>RT Specialty</td><td>Capital Management Specialist</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Elanco</td><td>Herd Health & Performance Analyst</td><td>UK +1</td><td>2026-12-04</td></tr>
+<tr><td>Publix Serving (Civica)</td><td>Emerging Market Trader, Equities</td><td>United Kingdom</td><td>2026-12-04</td></tr>
+<tr><td>Publix Serving (Civica)</td><td>Junior Markets Operations Analyst</td><td>Belfast</td><td>2026-12-04</td></tr>
+<tr><td>TSYS</td><td>Reconciliations Analyst</td><td>Manchester +1</td><td>2026-12-04</td></tr>
+<tr><td>Bupa UK</td><td>Performance Analyst</td><td>Salford Quays</td><td>2026-12-04</td></tr>
+<tr><td>Anglian Water</td><td>Group Consolidation Accountant</td><td>Huntingdon +1</td><td>2026-12-04</td></tr>
+<tr><td>Wärtsilä</td><td>Operations Analyst</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Mars Inc</td><td>International Benefits Analyst</td><td>Slough +1</td><td>2026-12-04</td></tr>
+<tr><td>Maximus</td><td>Change Planning Analyst</td><td>United Kingdom</td><td>2026-12-04</td></tr>
+<tr><td>Citi</td><td>Emerging Market Trader, Equities</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Citi</td><td>Junior Markets Operations Analyst</td><td>Belfast +1</td><td>2026-12-04</td></tr>
+<tr><td>Statkraft</td><td>Asset Performance Analyst</td><td>London +1</td><td>2026-12-04</td></tr>
+<tr><td>InPost</td><td>Financial Analyst</td><td>Edinburgh +1</td><td>2026-12-04</td></tr>
+<tr><td>PwC</td><td>Women in Business Programme 2027 - Audit and Assurance</td><td>London +14</td><td>2026-12-04</td></tr>
+<tr><td>Millennium Management</td><td>Quantitative Researcher - Commodities</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>ENGIE ENERGIE SERVICES</td><td>Algo Trading Quant - Power And Gas</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Centrica</td><td>Commodity Trading Accountant</td><td>Greater London</td><td>2026-12-04</td></tr>
+<tr><td>BASF</td><td>Compliance Specialist - Global Compliance Program (m/f/d)</td><td>Bukarest</td><td>2026-12-04</td></tr>
+<tr><td>Deckers</td><td>Customer Operations Analyst</td><td>London +1</td><td>2026-12-04</td></tr>
+<tr><td>BMI Healthcare (Circle)</td><td>Healthcare Assistant - Oncology (bank)</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Veolia UK</td><td>Mechanical Technician</td><td>Chilton</td><td>2026-12-04</td></tr>
+<tr><td>Millennium Space Systems</td><td>Mro Fixed Wing Mechanical Maintenance Technician - Lossiemouth</td><td>Lossiemouth</td><td>2026-12-04</td></tr>
+<tr><td>Rehlko</td><td>Diesel Field Service Engineer</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Greystar (International)</td><td>Maintenance Technician</td><td>Momento Staines</td><td>2026-12-04</td></tr>
+<tr><td>Greystar (International)</td><td>Maintenance Technician - Pt (20 Hours)</td><td>Chapter Lewisham</td><td>2026-12-04</td></tr>
+<tr><td>Case IH</td><td>Field Service Technician - South Of England</td><td>South Of England</td><td>2026-12-04</td></tr>
+<tr><td>Formlabs</td><td>Field Service Engineer - Uk Remote</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>CNH</td><td>Field Service Technician - South Of England</td><td>South Of England</td><td>2026-12-04</td></tr>
+<tr><td>Halfords Group</td><td>Master Commercial Tyre Technician - Plaistow</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Sales Associate - Borehamwood (new Store)</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate (16hrs)</td><td>Oxford</td><td>2026-12-04</td></tr>
+<tr><td>Ebury</td><td>Fx Sales Associate</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>LKQ Europe</td><td>Warehouse Assistant - 20hrs</td><td>Glasgow</td><td>2026-12-04</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n135141)</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n135142)</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Vs Seasonal Sales Associate - Stratford (n135086)</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Armani</td><td>Sales Associate</td><td>Oxford</td><td>2026-12-04</td></tr>
+<tr><td>Tiffany</td><td>Seasonal Ambassador</td><td>Manchester</td><td>2026-12-04</td></tr>
+<tr><td>Throwbackpacks</td><td>Seasonal Sales Associate, Tommy Hilfiger Oxford</td><td>Oxford</td><td>2026-12-04</td></tr>
+<tr><td>Mountain Warehouse</td><td>Uk Sales Assistant (chain 1)</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Royal Mail</td><td>Parcelforce Warehouse Sorter - Inverness (iv1 1ad)</td><td>Inverness</td><td>2026-12-04</td></tr>
+<tr><td>Evri</td><td>Warehouse Operative Twilights</td><td>Swindon +1</td><td>2026-12-04</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>Sanctuary Housing Association</td><td>Support Assistant</td><td>Liverpool</td><td>2026-12-04</td></tr>
+<tr><td>Spire Healthcare</td><td>Healthcare Assistant</td><td>Edinburgh</td><td>2026-12-04</td></tr>
+<tr><td>LADbible Group</td><td>Executive Assistant</td><td>London +1</td><td>2026-12-04</td></tr>
+<tr><td>DHL Group</td><td>Crew Turnaround Coordinator</td><td>East Midlands Airport +1</td><td>2026-12-04</td></tr>
+<tr><td>MS</td><td>Central Administration Assistant</td><td>London</td><td>2026-12-04</td></tr>
+<tr><td>newjob</td><td>Service Administrator (family Group Conference And Lifelong Links) Lbhf624881</td><td>Hammersmith</td><td>2026-12-04</td></tr>
 </table>
