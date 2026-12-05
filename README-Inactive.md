@@ -11026,4 +11026,74 @@ _No archived roles yet._
 <tr><td>DHL Group</td><td>Crew Turnaround Coordinator</td><td>East Midlands Airport +1</td><td>2026-12-04</td></tr>
 <tr><td>MS</td><td>Central Administration Assistant</td><td>London</td><td>2026-12-04</td></tr>
 <tr><td>newjob</td><td>Service Administrator (family Group Conference And Lifelong Links) Lbhf624881</td><td>Hammersmith</td><td>2026-12-04</td></tr>
+<tr><td>Astorg</td><td>Private Equity Internship - Astorg (London) - MidCap Business Services</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Inspiring Vet Care</td><td>Veterinary Internship - Internal Medicine</td><td>Ringwood +2</td><td>2026-12-05</td></tr>
+<tr><td>EXL</td><td>DATA & AI INTERNSHIP 2027</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Hubspotjobs</td><td>Hubspot Software Engineer Co-op Placement & Industrial Placement Program (uk)</td><td>United Kingdom</td><td>2026-12-05</td></tr>
+<tr><td>Amazon</td><td>IT Support Technician</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>G-Research</td><td>Platform Software Engineer</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Hologic Careers</td><td>Commercial Managed Services Specialist - 12 Months Contract</td><td>Manchester +2</td><td>2026-12-05</td></tr>
+<tr><td>Jobgether</td><td>Middle L1 Technical Support Specialist</td><td>United Kingdom</td><td>2026-12-05</td></tr>
+<tr><td>Proofpoint</td><td>Software Engineer Iii</td><td>Belfast</td><td>2026-12-05</td></tr>
+<tr><td>Leidos</td><td>Software Engineer</td><td>UK</td><td>2026-12-05</td></tr>
+<tr><td>Clarion Housing Group</td><td>Software Engineer</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>HCLTech UK</td><td>C++ Technical Specialist</td><td>United Kingdom</td><td>2026-12-05</td></tr>
+<tr><td>Lubrizol</td><td>Data Scientist Intern (phd Level)</td><td>Hazelwood</td><td>2026-12-05</td></tr>
+<tr><td>Penguin Random House</td><td>Data Scientist (12-month Ftc)</td><td>London +1</td><td>2026-12-05</td></tr>
+<tr><td>British American Tobacco Ltd</td><td>Data Scientist Ii</td><td>Southampton +1</td><td>2026-12-05</td></tr>
+<tr><td>Argus Media</td><td>Ai Delivery Coordinator</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>ElevenLabs</td><td>Data Scientist - Product Analytics</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>J. Murphy & Sons Ltd</td><td>Job Title: Ai - Data Scientist</td><td>Kentish Town</td><td>2026-12-05</td></tr>
+<tr><td>Amazon</td><td>Business Intelligence Engineer, Retail SupplyChain Initiative (RSI)</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>BT Group</td><td>Ai Governance Specialists</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Thales Group</td><td>Agentic Ai Engineer</td><td>Crawley +5</td><td>2026-12-05</td></tr>
+<tr><td>Siemens AG</td><td>Ai Engineer</td><td>Congleton +2</td><td>2026-12-05</td></tr>
+<tr><td>Citi</td><td>Banking, Investment Banking - Financial Institution Group (fig), Summer Analyst, London, United Kingdom 2027</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Citi</td><td>Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Citi</td><td>Banking, Investment Banking, Full Time Analyst, London – United Kingdom 2027 - (applicable For 2026 Citi Summer Interns Only)</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Lubrizol</td><td>Regulatory Chemical Compliance Student Placement</td><td>Hazelwood</td><td>2026-12-05</td></tr>
+<tr><td>Deloitte</td><td>Audit & Assurance - Industrial Placement - London</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Aon Corporation</td><td>Aon Graduate Programme 2027 - Insurance Actuarial Consulting & Reinsurance Analytics</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Gartner Inc</td><td>Managing Partner, Tmt Strategy & Consulting</td><td>London +1</td><td>2026-12-05</td></tr>
+<tr><td>Thales Group</td><td>Trade Compliance Officer</td><td>Glasgow +1</td><td>2026-12-05</td></tr>
+<tr><td>Citi</td><td>Repo’s Clearing Technology Business Analyst (vp)</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Vanguard</td><td>Third Party Risk Specialist</td><td>London +1</td><td>2026-12-05</td></tr>
+<tr><td>Vanguard</td><td>Business Analyst</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Quilter</td><td>Transfer Analyst</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Aberdeenplc</td><td>Audit Specialist</td><td>Edinburgh +1</td><td>2026-12-05</td></tr>
+<tr><td>EBRD</td><td>Analyst, Fund Investments</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Superdrug</td><td>Finance Analyst Trading</td><td>Croydon +1</td><td>2026-12-05</td></tr>
+<tr><td>Superdrug</td><td>Business Analyst</td><td>Croydon +1</td><td>2026-12-05</td></tr>
+<tr><td>Nestle Ltd</td><td>Pec &amp; Reporting Accountant</td><td>Ukraine</td><td>2026-12-05</td></tr>
+<tr><td>Nestle Ltd</td><td>Junior T&amp;e Accountant</td><td>Lviv +1</td><td>2026-12-05</td></tr>
+<tr><td>ICGam</td><td>Analyst, Internal Audit</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Bupa UK</td><td>Care Assistant - Bank</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Bupa UK</td><td>Care Assistant</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>Oxfordshire</td><td>2026-12-05</td></tr>
+<tr><td>Jabil</td><td>Технік З Експлуатації Та Ремонту Устаткування</td><td>Uzhhorod</td><td>2026-12-05</td></tr>
+<tr><td>Rolls-Royce</td><td>Maintenance Engineer - Multi Skilled</td><td>Trentham</td><td>2026-12-05</td></tr>
+<tr><td>Allianz Technology SE</td><td>Field Service Applications Software Expert_d-3489</td><td>UK</td><td>2026-12-05</td></tr>
+<tr><td>Ecolab</td><td>Service Technician - London/se England</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>PHS Group</td><td>Washrooms Service Technician</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Yokogawa</td><td>Pci Service Engineer</td><td>Runcorn +1</td><td>2026-12-05</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate (32 Hours, Fix Term, Brent Cross)</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Nike Inc</td><td>Sales Associate 8h Pt</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>IOM</td><td>Project Associate (Displacement Tracking Matrix (DTM) - Analytics Knowledge and Output (AKO)) (P) - Call for Applications</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>The Estée Lauder Companies Inc.</td><td>Marketing Coordinator, Makeup / Travel Retail West (based London)</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Waythrough</td><td>Recovery Coordinator</td><td>County Durham</td><td>2026-12-05</td></tr>
+<tr><td>Recovery Focus</td><td>Recovery Coordinator</td><td>County Durham +2</td><td>2026-12-05</td></tr>
+<tr><td>Circle Health Group</td><td>Healthcare Assistant - Theatres</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Caterpillar Inc.</td><td>Logistics Planning Support Technician X 2</td><td>Desford</td><td>2026-12-05</td></tr>
+<tr><td>Mid and East Antrim Borough Council</td><td>Administrative Assistant - Ballymena</td><td>Belfast</td><td>2026-12-05</td></tr>
+<tr><td>Westinghouse Air Brake Technologies</td><td>Transport & Logistics Co-ordinator</td><td>Burton On Trent +2</td><td>2026-12-05</td></tr>
+<tr><td>Bechtel</td><td>Contract Specialist</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>SSE Airtricity</td><td>Project Co-ordinator</td><td>Inverness +2</td><td>2026-12-05</td></tr>
+<tr><td>Formula 1</td><td>Event Operations Administrator</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Terex</td><td>Sales Order Processing & Logistics Co-ordinator</td><td>Omagh</td><td>2026-12-05</td></tr>
+<tr><td>Heidrick & Struggles</td><td>Executive Assistant</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Ramsay Health Care UK</td><td>Bank Bookings Admin Assistant</td><td>Birmingham</td><td>2026-12-05</td></tr>
+<tr><td>Sodexo UK & Ireland</td><td>Administration Assistant</td><td>Doncaster +1</td><td>2026-12-05</td></tr>
+<tr><td>North Northamptonshire Council</td><td>Business Support Assistant North Northamptonshire (live Sites) , United Kingdom £28153 - £28608 Full Time Apply By 1 January, 2027 Job Posted Date 24 November, 2026</td><td>North Northamptonshire</td><td>2026-12-05</td></tr>
+<tr><td>Rapport Guest Services</td><td>Events Coordinator London, United Kingdom £36,000 Per Annum Full Time - Permanent Apply By No Expiry Date Posted On 24 November, 2026</td><td>London</td><td>2026-12-05</td></tr>
 </table>
