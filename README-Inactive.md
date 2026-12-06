@@ -11096,4 +11096,79 @@ _No archived roles yet._
 <tr><td>Sodexo UK & Ireland</td><td>Administration Assistant</td><td>Doncaster +1</td><td>2026-12-05</td></tr>
 <tr><td>North Northamptonshire Council</td><td>Business Support Assistant North Northamptonshire (live Sites) , United Kingdom £28153 - £28608 Full Time Apply By 1 January, 2027 Job Posted Date 24 November, 2026</td><td>North Northamptonshire</td><td>2026-12-05</td></tr>
 <tr><td>Rapport Guest Services</td><td>Events Coordinator London, United Kingdom £36,000 Per Annum Full Time - Permanent Apply By No Expiry Date Posted On 24 November, 2026</td><td>London</td><td>2026-12-05</td></tr>
+<tr><td>Verisk</td><td>2027 Summer Internship Program - Integration Analyst Intern</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Schneider Electric</td><td>Methods Engineering & Quality Intern</td><td>Korea</td><td>2026-12-06</td></tr>
+<tr><td>AXA XL</td><td>Intern (ceded Reinsurance Operations)</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>AXA XL</td><td>Intern (risk)</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>AXA XL</td><td>Intern (internal Audit)</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>HP</td><td>Placement Year - UK&I PS Category Intern</td><td>Reading +1</td><td>2026-12-06</td></tr>
+<tr><td>Airbusgroup</td><td>Filton Plant Production Support Placement (12.5 months)</td><td>Bristol</td><td>2026-12-06</td></tr>
+<tr><td>Airbusgroup</td><td>General Facility Services and Business Operations Broughton Placement (12.5 months)</td><td>Chester +1</td><td>2026-12-06</td></tr>
+<tr><td>Mediobanca</td><td>M&A FIG Internship</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>TPT Retirement Solutions</td><td>Investment Internship</td><td>London +1</td><td>2026-12-06</td></tr>
+<tr><td>TPT Retirement Solutions</td><td>Client Relations & Services Internship</td><td>Leeds +1</td><td>2026-12-06</td></tr>
+<tr><td>TPT Retirement Solutions</td><td>Finance Internship</td><td>Leeds +1</td><td>2026-12-06</td></tr>
+<tr><td>Wells Fargo</td><td>Technology Internship Program</td><td>City Of London</td><td>2026-12-06</td></tr>
+<tr><td>Cloudflare</td><td>People Team Internship</td><td>London +1</td><td>2026-12-06</td></tr>
+<tr><td>Richemont</td><td>Watches Manager Assistant - Internship</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>HPE</td><td>Communications & Programmes Intern - Placement Year</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Inspiring Vet Care</td><td>Veterinary Internship - Equine</td><td>Lichfield +2</td><td>2026-12-06</td></tr>
+<tr><td>IVC Evidensia</td><td>Veterinary Internship - Equine</td><td>Lichfield +2</td><td>2026-12-06</td></tr>
+<tr><td>BCI</td><td>Private Debt Off-Cycle Internship</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>SAS</td><td>Technical Support Intern / Careerstart Internship Program 2027</td><td>London +1</td><td>2026-12-06</td></tr>
+<tr><td>Harbour Energy</td><td>Graduate Cyber Security Analyst</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Wise</td><td>Software Engineer - Recurring Payin</td><td>London +1</td><td>2026-12-06</td></tr>
+<tr><td>Endava</td><td>Junior Software Engineer — Agentic Delivery</td><td>London +1</td><td>2026-12-06</td></tr>
+<tr><td>Endava</td><td>Software Engineer — Agentic Delivery</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Juniper Training Ltd</td><td>Student Support Specialist</td><td>Leicester +3</td><td>2026-12-06</td></tr>
+<tr><td>JPMorgan Chase</td><td>Software Engineer Iii - Global Banking Platform</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Currys</td><td>London Ai Enablement Specialist</td><td>London +1</td><td>2026-12-06</td></tr>
+<tr><td>CoCounsel</td><td>Legal Engineer, Ai Adoption</td><td>London +1</td><td>2026-12-06</td></tr>
+<tr><td>Aberdeenplc</td><td>Eus Security Iam Engineer</td><td>Edinburgh +1</td><td>2026-12-06</td></tr>
+<tr><td>Barclays</td><td>Business Intelligence Developer</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Avanade</td><td>Azure Agentic Ai Engineer</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>NielsenIQ</td><td>Data Operations Analyst - Rd (reference Data)</td><td>Kyiv</td><td>2026-12-06</td></tr>
+<tr><td>GSK plc</td><td>Ai/ml Engineer - Ai For Portfolio Strategy</td><td>London +1</td><td>2026-12-06</td></tr>
+<tr><td>Iberdrolainternacional</td><td>Data + Reporting Analyst</td><td>Glasgow +1</td><td>2026-12-06</td></tr>
+<tr><td>Cobham</td><td>Actuarial Placement Student</td><td>Salford Quays</td><td>2026-12-06</td></tr>
+<tr><td>Deloitte</td><td>Audit & Assurance - Full-Time Graduate - London</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Pinnacle Group</td><td>Service Charge Accountant Chancery Lane, London, United Kingdom £43000 - £48000 Permanent Apply By 4 January, 2027 Posted On 30 November, 2026</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Intertek</td><td>Group Fp&a & It Finance Analyst</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>FDM Group</td><td>Business Analyst- London</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>U.S. Bancorp</td><td>Loan Agency Operations Analyst</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Footballjobboard</td><td>Casual Nvq Level 2 & 3 Spectator Safety Assessor</td><td>St Mary'S Stadium</td><td>2026-12-06</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Business Analyst (data)</td><td>United Kingdom</td><td>2026-12-06</td></tr>
+<tr><td>Zurich Insurance UK</td><td>Business Analyst (data)</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>International SOS</td><td>Crisis & Resilience Practice Leader, Consulting International</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Citi</td><td>Western Europe/nam Public Sector Credit Officer</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>createyourowncareer</td><td>Żerniki Operations Analyst</td><td>Wyszukiwanie WedłUg Lokalizacji</td><td>2026-12-06</td></tr>
+<tr><td>Sony Global</td><td>Partner And Business Development Analyst</td><td>Weybridge +1</td><td>2026-12-06</td></tr>
+<tr><td>Unum</td><td>Actuary - Nearly/newly Qualified</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Roche</td><td>Business Analyst</td><td>Welwyn</td><td>2026-12-06</td></tr>
+<tr><td>Millennium Management</td><td>Compliance Analyst</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Citi Handlowy</td><td>Repo’s Clearing Technology Business Analyst (vp)</td><td>United Kingdom</td><td>2026-12-06</td></tr>
+<tr><td>Circle Health Group</td><td>Registered Nurse</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>BMI Healthcare (Circle)</td><td>Registered Nurse - Dermatology</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Greystar Australia Pty Ltd</td><td>Maintenance Technician</td><td>Fleet Royal Albert Wharf +1</td><td>2026-12-06</td></tr>
+<tr><td>Travelodge Hotels Limited</td><td>Maintenance Engineer</td><td>Oxford +1</td><td>2026-12-06</td></tr>
+<tr><td>TOMRA</td><td>Field Service Engineer - Glasgow</td><td>Glasgow +1</td><td>2026-12-06</td></tr>
+<tr><td>Allianz SE</td><td>Field Service Applications Software Expert_d-3489</td><td>Guildford +1</td><td>2026-12-06</td></tr>
+<tr><td>Greystar Australia Pty Ltd</td><td>Customer Service Associate</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Sainsbury’s</td><td>Customer Assistant</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n135385)</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n135380)</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n135381)</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n135379)</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n135387)</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Hubbell Incorporated</td><td>Warehouse Associate (1st Shift)</td><td>Londonderry</td><td>2026-12-06</td></tr>
+<tr><td>Reformation</td><td>Temporary Sales Associate, Part-time - Chelsea, London Uk</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Levi Strauss & Co.</td><td>Sales Representative / Week Availability-1</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Gianni Versace</td><td>Sales Associate</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>Oxford</td><td>2026-12-06</td></tr>
+<tr><td>Bupa UK</td><td>Healthcare Assistant - Level 3</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Morrisons</td><td>Manufacturing Operative - Administration</td><td>Leeds</td><td>2026-12-06</td></tr>
+<tr><td>ASOS</td><td>Sourcing Admin Assistant</td><td>London +1</td><td>2026-12-06</td></tr>
+<tr><td>Severn Trent Plc</td><td>Fleet Co-ordinator</td><td>Coventry +1</td><td>2026-12-06</td></tr>
+<tr><td>Gorgias</td><td>Associate Event Specialist</td><td>London</td><td>2026-12-06</td></tr>
+<tr><td>Allied Pharmacies</td><td>Graduate Entry Exec PA</td><td>St Helens +1</td><td>2026-12-06</td></tr>
 </table>
