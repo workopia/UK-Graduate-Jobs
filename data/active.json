@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-06",
- "count": 922,
+ "asOf": "2026-12-07",
+ "count": 917,
  "jobs": {
   "9fe22b7ff5eabff057f082482f533130": {
    "id": "9fe22b7ff5eabff057f082482f533130",
@@ -18,6 +18,24 @@
    "id": "8b3cae04464eb0d5ae55da16a8458d91",
    "company": "lactalisexperience",
    "role": "Sensory Intern (12 Months)",
+   "location": "London"
+  },
+  "85b7b4e3f3b6746eba164dcfe5b0c2a2": {
+   "id": "85b7b4e3f3b6746eba164dcfe5b0c2a2",
+   "company": "G-Research",
+   "role": "Machine Learning Engineer Internship",
+   "location": "London"
+  },
+  "96b3db68be5296cbdc4dde78a790e307": {
+   "id": "96b3db68be5296cbdc4dde78a790e307",
+   "company": "G-Research",
+   "role": "HR Placement Year",
+   "location": "London"
+  },
+  "04705997e509da45cf75245b33a7d761": {
+   "id": "04705997e509da45cf75245b33a7d761",
+   "company": "G-Research",
+   "role": "Natural Language Processing Internship",
    "location": "London"
   },
   "87b015cb6bef252475174eebcb7ba409": {
@@ -55,24 +73,6 @@
    "company": "SAS",
    "role": "Insurance Industry Consultant Intern/ Careerstart Internship Program 2027",
    "location": "Reading"
-  },
-  "85b7b4e3f3b6746eba164dcfe5b0c2a2": {
-   "id": "85b7b4e3f3b6746eba164dcfe5b0c2a2",
-   "company": "G-Research",
-   "role": "Machine Learning Engineer Internship",
-   "location": "London"
-  },
-  "96b3db68be5296cbdc4dde78a790e307": {
-   "id": "96b3db68be5296cbdc4dde78a790e307",
-   "company": "G-Research",
-   "role": "HR Placement Year",
-   "location": "London"
-  },
-  "04705997e509da45cf75245b33a7d761": {
-   "id": "04705997e509da45cf75245b33a7d761",
-   "company": "G-Research",
-   "role": "Natural Language Processing Internship",
-   "location": "London"
   },
   "targetjobs:0fea37ce-f7be-40c8-8e7f-6b412c4dfdb4": {
    "id": "targetjobs:0fea37ce-f7be-40c8-8e7f-6b412c4dfdb4",
@@ -1310,6 +1310,12 @@
    "role": "Software Engineering Full-time Campus Hire - London",
    "location": "London"
   },
+  "3be341ba57a51583dc4bc1851d97b08d": {
+   "id": "3be341ba57a51583dc4bc1851d97b08d",
+   "company": "Ao Ds",
+   "role": "Coverage Support Specialist - Work From Home",
+   "location": "Waukegan"
+  },
   "e1b5487b552e95678a8e6be2572f0976": {
    "id": "e1b5487b552e95678a8e6be2572f0976",
    "company": "VIE-INDIA",
@@ -1321,36 +1327,6 @@
    "company": "BT Group",
    "role": "Soc Analyst",
    "location": "Maidenhead +1"
-  },
-  "f6b0ff57345cde3a95784c6335b30c2c": {
-   "id": "f6b0ff57345cde3a95784c6335b30c2c",
-   "company": "Advanced Micro Devices (AMD)",
-   "role": "Software Development Engineer",
-   "location": "Cambridge"
-  },
-  "eccae73a8dbd24721389a80870b70bf9": {
-   "id": "eccae73a8dbd24721389a80870b70bf9",
-   "company": "Jobgether",
-   "role": "Backend Engineer: Retail Media",
-   "location": "United Kingdom"
-  },
-  "d45b542eb206d994ac2ca22af5ba7fc3": {
-   "id": "d45b542eb206d994ac2ca22af5ba7fc3",
-   "company": "Ao Ds",
-   "role": "Work From Home - Part-time Coverage Support Specialist",
-   "location": "Waukesha"
-  },
-  "71bb82be1b2affa1833d72bde2bec294": {
-   "id": "71bb82be1b2affa1833d72bde2bec294",
-   "company": "Wise",
-   "role": "Software Engineer - Gbp",
-   "location": "Tallinn"
-  },
-  "3d4e9b287e925e884f7db05334616d4d": {
-   "id": "3d4e9b287e925e884f7db05334616d4d",
-   "company": "Qualcomm Technologies International Ltd",
-   "role": "Software Engineer - Qualcomm - Cambridge, Uk",
-   "location": "Cambridge"
   },
   "3d51ce93e68daf1b1ff871a06820fb32": {
    "id": "3d51ce93e68daf1b1ff871a06820fb32",
@@ -1399,6 +1375,36 @@
    "company": "G-Research",
    "role": "C++ Software Engineer",
    "location": "London"
+  },
+  "f6b0ff57345cde3a95784c6335b30c2c": {
+   "id": "f6b0ff57345cde3a95784c6335b30c2c",
+   "company": "Advanced Micro Devices (AMD)",
+   "role": "Software Development Engineer",
+   "location": "Cambridge"
+  },
+  "eccae73a8dbd24721389a80870b70bf9": {
+   "id": "eccae73a8dbd24721389a80870b70bf9",
+   "company": "Jobgether",
+   "role": "Backend Engineer: Retail Media",
+   "location": "United Kingdom"
+  },
+  "d45b542eb206d994ac2ca22af5ba7fc3": {
+   "id": "d45b542eb206d994ac2ca22af5ba7fc3",
+   "company": "Ao Ds",
+   "role": "Work From Home - Part-time Coverage Support Specialist",
+   "location": "Waukesha"
+  },
+  "71bb82be1b2affa1833d72bde2bec294": {
+   "id": "71bb82be1b2affa1833d72bde2bec294",
+   "company": "Wise",
+   "role": "Software Engineer - Gbp",
+   "location": "Tallinn"
+  },
+  "3d4e9b287e925e884f7db05334616d4d": {
+   "id": "3d4e9b287e925e884f7db05334616d4d",
+   "company": "Qualcomm Technologies International Ltd",
+   "role": "Software Engineer - Qualcomm - Cambridge, Uk",
+   "location": "Cambridge"
   },
   "06afcf07a6874c7da3efad057d2f9e75": {
    "id": "06afcf07a6874c7da3efad057d2f9e75",
@@ -1784,12 +1790,6 @@
    "role": "Security Reporting And Governance Analyst",
    "location": "London +1"
   },
-  "2c09c63885014e7c2f793065987070f3": {
-   "id": "2c09c63885014e7c2f793065987070f3",
-   "company": "Atos SE",
-   "role": "Full Stack Engineer",
-   "location": "London +1"
-  },
   "c007fedc524a98f4f3215aa08a0a5b9c": {
    "id": "c007fedc524a98f4f3215aa08a0a5b9c",
    "company": "Engelhart",
@@ -1988,11 +1988,17 @@
    "role": "Advisory - Mergers & Acquisitions Analytics - Full Time Graduate - London",
    "location": "London"
   },
-  "f366a3e6ffc91b4482e477c09cb6f6b7": {
-   "id": "f366a3e6ffc91b4482e477c09cb6f6b7",
-   "company": "FDM Group",
-   "role": "Graduate Ai Engineer - Glasgow",
-   "location": "Glasgow"
+  "4418dd90087f9f6f59defd6e5185d05c": {
+   "id": "4418dd90087f9f6f59defd6e5185d05c",
+   "company": "G-Research",
+   "role": "Applied AI Engineer",
+   "location": "London"
+  },
+  "25e4d8fa7d9c0ddcd497d9d723d57bf7": {
+   "id": "25e4d8fa7d9c0ddcd497d9d723d57bf7",
+   "company": "G-Research",
+   "role": "Core AI Engineer",
+   "location": "London"
   },
   "234bc707718482908d8961761df1a248": {
    "id": "234bc707718482908d8961761df1a248",
@@ -2065,18 +2071,6 @@
    "company": "TransUnion",
    "role": "Data & Product Governance Analyst",
    "location": "Leeds +1"
-  },
-  "4418dd90087f9f6f59defd6e5185d05c": {
-   "id": "4418dd90087f9f6f59defd6e5185d05c",
-   "company": "G-Research",
-   "role": "Applied AI Engineer",
-   "location": "London"
-  },
-  "25e4d8fa7d9c0ddcd497d9d723d57bf7": {
-   "id": "25e4d8fa7d9c0ddcd497d9d723d57bf7",
-   "company": "G-Research",
-   "role": "Core AI Engineer",
-   "location": "London"
   },
   "efe2f6d29665a8df9bda087db9e77474": {
    "id": "efe2f6d29665a8df9bda087db9e77474",
@@ -3134,12 +3128,6 @@
    "role": "Financial Operations Graduate",
    "location": "London"
   },
-  "7b23e28739b0252f58f16c87e9f5b098": {
-   "id": "7b23e28739b0252f58f16c87e9f5b098",
-   "company": "Unum",
-   "role": "Apprentice Operations Support Analyst",
-   "location": "London"
-  },
   "12c144c22362e8867cf408e27bbb7a95": {
    "id": "12c144c22362e8867cf408e27bbb7a95",
    "company": "Chase de Vere",
@@ -3163,6 +3151,30 @@
    "company": "Zurich Insurance UK",
    "role": "Specialist Risk Engineer - Heavy Industries (molten Metals, Pulp & Paper)",
    "location": "London +1"
+  },
+  "e66cdde3f0b392f28ae28dea86486852": {
+   "id": "e66cdde3f0b392f28ae28dea86486852",
+   "company": "G-Research",
+   "role": "Security Operations and Risk Analyst",
+   "location": "London"
+  },
+  "0050cf6de4181867039371d2a39ded2a": {
+   "id": "0050cf6de4181867039371d2a39ded2a",
+   "company": "G-Research",
+   "role": "Quantitative Researcher – Experienced",
+   "location": "London"
+  },
+  "78945e25f6a902e53497cc93a9d2be24": {
+   "id": "78945e25f6a902e53497cc93a9d2be24",
+   "company": "G-Research",
+   "role": "Quantitative Developer",
+   "location": "London"
+  },
+  "b653c06fb1324f5130229e7288edfa44": {
+   "id": "b653c06fb1324f5130229e7288edfa44",
+   "company": "G-Research",
+   "role": "Quantitative Researcher – Fundamental Equity Research",
+   "location": "London"
   },
   "6892984c88bf44da479b987ee1428f72": {
    "id": "6892984c88bf44da479b987ee1428f72",
@@ -3264,30 +3276,6 @@
    "id": "9a90642d437e23337dcf81304308921a",
    "company": "Rothschild & Co UK",
    "role": "Financial Analyst",
-   "location": "London"
-  },
-  "e66cdde3f0b392f28ae28dea86486852": {
-   "id": "e66cdde3f0b392f28ae28dea86486852",
-   "company": "G-Research",
-   "role": "Security Operations and Risk Analyst",
-   "location": "London"
-  },
-  "0050cf6de4181867039371d2a39ded2a": {
-   "id": "0050cf6de4181867039371d2a39ded2a",
-   "company": "G-Research",
-   "role": "Quantitative Researcher – Experienced",
-   "location": "London"
-  },
-  "78945e25f6a902e53497cc93a9d2be24": {
-   "id": "78945e25f6a902e53497cc93a9d2be24",
-   "company": "G-Research",
-   "role": "Quantitative Developer",
-   "location": "London"
-  },
-  "b653c06fb1324f5130229e7288edfa44": {
-   "id": "b653c06fb1324f5130229e7288edfa44",
-   "company": "G-Research",
-   "role": "Quantitative Researcher – Fundamental Equity Research",
    "location": "London"
   },
   "f1d300fb87acfcc45c00580a3ce5f008": {
@@ -4076,23 +4064,11 @@
    "role": "Gastroenterologist / Hepatologist - Physician",
    "location": "London"
   },
-  "c4199801b40a9c24ee63d927e35f6de7": {
-   "id": "c4199801b40a9c24ee63d927e35f6de7",
-   "company": "Avery Healthcare Group",
-   "role": "Care Assistant - Bank Wimbledon Common Care Home, 6 Victoria Drive, London, United Kingdom £13.85 Per Hour Bank Apply By 28 October, 2026 Posted On 7 October, 2026",
-   "location": "London"
-  },
-  "1d2ce3052d7a46b5f75df35573e518e5": {
-   "id": "1d2ce3052d7a46b5f75df35573e518e5",
-   "company": "Cobham",
-   "role": "Staff Nurse - Medical",
-   "location": "London"
-  },
-  "56734b5f87ecf667f7702c8c0c4b4f23": {
-   "id": "56734b5f87ecf667f7702c8c0c4b4f23",
-   "company": "Sanctuary Housing Association",
-   "role": "Care Assistant Nights",
-   "location": "London"
+  "f60d14371e93c97e2117dd2a76904327": {
+   "id": "f60d14371e93c97e2117dd2a76904327",
+   "company": "Danish Crown UK",
+   "role": "Maintenance Engineer (multi-skilled)",
+   "location": "Bugle"
   },
   "fc099d9dfebb973bbedd89f2680206f2": {
    "id": "fc099d9dfebb973bbedd89f2680206f2",
@@ -4567,12 +4543,6 @@
    "company": "TOMRA",
    "role": "Field Service Engineer - Derby",
    "location": "Derby +1"
-  },
-  "4b332e4c6e52a01f159eb3a23ab75a4d": {
-   "id": "4b332e4c6e52a01f159eb3a23ab75a4d",
-   "company": "TOMRA",
-   "role": "Field Service Engineer - Kent",
-   "location": "Kent"
   },
   "b0e81e4fee03d2e45b8b9f54c4f6e4a8": {
    "id": "b0e81e4fee03d2e45b8b9f54c4f6e4a8",
@@ -5054,6 +5024,12 @@
    "role": "Sales Associate - V S Oxford Street (n135386)",
    "location": "London"
   },
+  "0a58dbddc8f1b41e6ab4231d29773139": {
+   "id": "0a58dbddc8f1b41e6ab4231d29773139",
+   "company": "Mountain Warehouse",
+   "role": "Uk Sales Assistant (chain 3)",
+   "location": "Tenby"
+  },
   "965152e6a35923af4342907177654fac": {
    "id": "965152e6a35923af4342907177654fac",
    "company": "Iceland Foods",
@@ -5101,12 +5077,6 @@
    "company": "SCOR",
    "role": "Executive Assistant - Sbs Ceo - Sbs (scor Business Solutions)",
    "location": "London"
-  },
-  "61afe7a991ca10ca77ee7cdbf64a42b0": {
-   "id": "61afe7a991ca10ca77ee7cdbf64a42b0",
-   "company": "Mountain Warehouse",
-   "role": "Uk Sales Assistant (chain 3)",
-   "location": "Basingstoke"
   },
   "40ff831d668715fe69c58fad6a4425c5": {
    "id": "40ff831d668715fe69c58fad6a4425c5",

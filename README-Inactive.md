@@ -11171,4 +11171,12 @@ _No archived roles yet._
 <tr><td>Severn Trent Plc</td><td>Fleet Co-ordinator</td><td>Coventry +1</td><td>2026-12-06</td></tr>
 <tr><td>Gorgias</td><td>Associate Event Specialist</td><td>London</td><td>2026-12-06</td></tr>
 <tr><td>Allied Pharmacies</td><td>Graduate Entry Exec PA</td><td>St Helens +1</td><td>2026-12-06</td></tr>
+<tr><td>Atos SE</td><td>Full Stack Engineer</td><td>London +1</td><td>2026-12-07</td></tr>
+<tr><td>FDM Group</td><td>Graduate Ai Engineer - Glasgow</td><td>Glasgow</td><td>2026-12-07</td></tr>
+<tr><td>Unum</td><td>Apprentice Operations Support Analyst</td><td>London</td><td>2026-12-07</td></tr>
+<tr><td>Avery Healthcare Group</td><td>Care Assistant - Bank Wimbledon Common Care Home, 6 Victoria Drive, London, United Kingdom £13.85 Per Hour Bank Apply By 28 October, 2026 Posted On 7 October, 2026</td><td>London</td><td>2026-12-07</td></tr>
+<tr><td>Cobham</td><td>Staff Nurse - Medical</td><td>London</td><td>2026-12-07</td></tr>
+<tr><td>Sanctuary Housing Association</td><td>Care Assistant Nights</td><td>London</td><td>2026-12-07</td></tr>
+<tr><td>TOMRA</td><td>Field Service Engineer - Kent</td><td>Kent</td><td>2026-12-07</td></tr>
+<tr><td>Mountain Warehouse</td><td>Uk Sales Assistant (chain 3)</td><td>Basingstoke</td><td>2026-12-07</td></tr>
 </table>
