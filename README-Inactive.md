@@ -11179,4 +11179,29 @@ _No archived roles yet._
 <tr><td>Sanctuary Housing Association</td><td>Care Assistant Nights</td><td>London</td><td>2026-12-07</td></tr>
 <tr><td>TOMRA</td><td>Field Service Engineer - Kent</td><td>Kent</td><td>2026-12-07</td></tr>
 <tr><td>Mountain Warehouse</td><td>Uk Sales Assistant (chain 3)</td><td>Basingstoke</td><td>2026-12-07</td></tr>
+<tr><td>Warner Bros. Discovery</td><td>Cnn London Features Video Editor Intern</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>Dyer & Butler Ltd</td><td>Administrator (6 Week Internship)</td><td>United Kingdom</td><td>2026-12-08</td></tr>
+<tr><td>Verisk Analytics</td><td>2027 Summer Internship Program - Integration Analyst Intern</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>Cummins Inc.</td><td>Placement Student- Business Development Support Specialist</td><td>Sandwich</td><td>2026-12-08</td></tr>
+<tr><td>Willis Towers Watson</td><td>Security Reporting And Governance Analyst</td><td>London +1</td><td>2026-12-08</td></tr>
+<tr><td>Cummins Inc.</td><td>Placement Student - Data Analyst</td><td>Sandwich</td><td>2026-12-08</td></tr>
+<tr><td>Sainsbury’s Supermarkets Ltd</td><td>Data Scientist</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>Cummins Inc.</td><td>Placement Student- Finance Analyst</td><td>Sandwich</td><td>2026-12-08</td></tr>
+<tr><td>TD</td><td>2027 Graduate Programme - Investment Banking Analyst</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>Lendable</td><td>Financial Operations Graduate</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>Fidelity International</td><td>Credit Research Analyst- Ig Corporates</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>M&G</td><td>Business Analyst</td><td>London +1</td><td>2026-12-08</td></tr>
+<tr><td>M&G</td><td>Business Analyst - 12mth Ftc</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>UBS</td><td>Pqa Quant</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>Computershare</td><td>Global Accountant</td><td>Bristol +1</td><td>2026-12-08</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>Northamptonshire</td><td>2026-12-08</td></tr>
+<tr><td>Rolls-Royce Motor Cars</td><td>Maintenance Engineer - Multi Skilled</td><td>Trentham</td><td>2026-12-08</td></tr>
+<tr><td>Sartorius</td><td>Service Technician</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>Dyer & Butler Ltd</td><td>Mechanical Technician</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>Manchester Airport Plc</td><td>Motor Transport Technician</td><td>East Midlands Airport</td><td>2026-12-08</td></tr>
+<tr><td>TOMRA</td><td>Field Service Engineer - Derby</td><td>Derby +1</td><td>2026-12-08</td></tr>
+<tr><td>Lidl GB</td><td>Customer Assistant</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>WSP</td><td>Business Support Administrator</td><td>Cambridge</td><td>2026-12-08</td></tr>
+<tr><td>Lincolnshire Co-op</td><td>Customer Services Assistant</td><td>All Locations</td><td>2026-12-08</td></tr>
+<tr><td>Estée Lauder</td><td>Marketing Coordinator, Makeup / Travel Retail West (based London)</td><td>London</td><td>2026-12-08</td></tr>
 </table>
