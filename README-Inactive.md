@@ -11204,4 +11204,79 @@ _No archived roles yet._
 <tr><td>WSP</td><td>Business Support Administrator</td><td>Cambridge</td><td>2026-12-08</td></tr>
 <tr><td>Lincolnshire Co-op</td><td>Customer Services Assistant</td><td>All Locations</td><td>2026-12-08</td></tr>
 <tr><td>Estée Lauder</td><td>Marketing Coordinator, Makeup / Travel Retail West (based London)</td><td>London</td><td>2026-12-08</td></tr>
+<tr><td>lactalisexperience</td><td>Sensory Intern (12 Months)</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Warner Bros. Discovery</td><td>Cnn London News Desk Reporting Intern</td><td>London +1</td><td>2026-12-09</td></tr>
+<tr><td>Warner Bros. Discovery</td><td>Cnn London Global Productions Intern</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Warner Bros. Discovery</td><td>Cnn London Style Intern</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Warner Bros. Discovery</td><td>Cnn London News Desk Video Intern</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Warner Bros. Discovery</td><td>Cnn London Digital Video Intern</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Bauer Systems KG</td><td>Technology And Engineering Apprentice</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Siemens</td><td>Project Management Degree Apprentice (Level 6)</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Dmgmedia</td><td>Journalism Apprentice</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Indra</td><td>It Support Engineer</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>EssenceMediacom Holdings Limited</td><td>Software Engineer - Web Platform</td><td>Manchester</td><td>2026-12-09</td></tr>
+<tr><td>Lightspeed Commerce</td><td>German Speaking Support Specialist</td><td>London +1</td><td>2026-12-09</td></tr>
+<tr><td>Google</td><td>Software Engineer Ii, Publife Acquisitions, Google Ads</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Qube Research And Technology</td><td>Software Engineer – Risk</td><td>London +1</td><td>2026-12-09</td></tr>
+<tr><td>NatWest Group</td><td>Software Engineer</td><td>Edinburgh</td><td>2026-12-09</td></tr>
+<tr><td>Light & Wonder Inc</td><td>Software Engineer</td><td>Manchester +1</td><td>2026-12-09</td></tr>
+<tr><td>PwC Sweden</td><td>Eloqua Technical Support Specialist</td><td>Lviv</td><td>2026-12-09</td></tr>
+<tr><td>Standard Chartered Bank</td><td>Assoc, Backend Eng, Wrb Tech</td><td>Bukit Jalil</td><td>2026-12-09</td></tr>
+<tr><td>GSK plc</td><td>Ai/ml Engineer - Ai For Strategic Decision-making</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Allianz SE</td><td>Forward Deployed Engineer_3657</td><td>Guildford +1</td><td>2026-12-09</td></tr>
+<tr><td>Jobgether</td><td>Forward Deployed Engineer (ai & Digital Experience Platforms)</td><td>United Kingdom</td><td>2026-12-09</td></tr>
+<tr><td>ITV</td><td>Junior Data Analyst</td><td>White City</td><td>2026-12-09</td></tr>
+<tr><td>University of Edinburgh School of Engineering</td><td>Seosaw Office Data Scientist</td><td>Edinburgh +1</td><td>2026-12-09</td></tr>
+<tr><td>WTW (Willis Towers Watson)</td><td>Ai Solutions Engineer</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>BBC</td><td>Ai & Automation Practitioner - Level 4 - Bbc Studios - London</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Grant Thornton UK</td><td>Private Capital Audit 12 Month Placement Programme (Summer 2027)</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Deloitte</td><td>Enterprise Applications Consulting - Enterprise Resource Planning - Industrial Placement - London</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Deloitte</td><td>Technology Strategy Consulting - Technology Strategy & Transformation - Industrial Placement - London</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>MUFG Oceania</td><td>2027 Mufg Uk Summer Analyst Programme: Global Markets – Markets Engineering</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Bupa UK</td><td>Compliance Analyst</td><td>Salford Quays</td><td>2026-12-09</td></tr>
+<tr><td>Hyperion Group</td><td>Business Analyst</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Speedy Hire</td><td>Management Accountant Haydock, United Kingdom Competitive Full Time (permanent) Apply By 31 January, 2027 Posted On 2 December, 2026</td><td>Haydock +1</td><td>2026-12-09</td></tr>
+<tr><td>Lincolninternational</td><td>Experienced Analyst, Portfolio Valuations</td><td>London +1</td><td>2026-12-09</td></tr>
+<tr><td>Lincolninternational</td><td>Experienced Analyst, Asset-backed Finance</td><td>London +1</td><td>2026-12-09</td></tr>
+<tr><td>Vitality Corporate Services Ltd</td><td>R&d Actuarial Analyst</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Evelyn Partners</td><td>Analyst Fund Operations 6 Months Ftc</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Monzo Bank</td><td>Anaplan Support Analyst</td><td>London +1</td><td>2026-12-09</td></tr>
+<tr><td>it-generation.gov.ua</td><td>Бухгалтер Сектору Обліку Розрахунків З Постачальниками Товарів, Робіт Та Послуг</td><td>Lviv</td><td>2026-12-09</td></tr>
+<tr><td>Delta Capita</td><td>Acd Business Analyst</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>BBVA</td><td>High Yield Bond Origination & Leveraged Finance, Md</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Cushman & Wakefield</td><td>Cushman & Wakefield Transition Uk</td><td>United Kingdom</td><td>2026-12-09</td></tr>
+<tr><td>Just Eat Takeaway</td><td>Product Analyst</td><td>London +1</td><td>2026-12-09</td></tr>
+<tr><td>Manchester City Council</td><td>Service Operations Analyst</td><td>Manchester +1</td><td>2026-12-09</td></tr>
+<tr><td>U.S. Bank</td><td>Loan Agency Operations Analyst</td><td>London +1</td><td>2026-12-09</td></tr>
+<tr><td>Cobham</td><td>Care Assistant</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Medpace</td><td>Gastroenterologist / Hepatologist - Physician</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Smart Managed Solutions</td><td>Electrical General Maintenance Operative</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Equinor</td><td>Operations & Maintenance Technician – Offshore Wind</td><td>Port Of Tyne</td><td>2026-12-09</td></tr>
+<tr><td>Brenntag</td><td>Maintenance Engineer - Bristol</td><td>Bristol +1</td><td>2026-12-09</td></tr>
+<tr><td>Johnson Matthey Catalysts GmbH</td><td>Site Services Technician</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Lidl GB</td><td>Customer Assistant</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Samsonite</td><td>Sales Associate</td><td>Oxford</td><td>2026-12-09</td></tr>
+<tr><td>Tumi</td><td>Sales Associate</td><td>Oxford</td><td>2026-12-09</td></tr>
+<tr><td>VF Corporation</td><td>Sales Associate - The North Face</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>The North Face</td><td>Sales Associate - The North Face</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Vs Seasonal Sales Associate - Edinburgh (n135350)</td><td>Edinburgh</td><td>2026-12-09</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Vs Seasonal Sales Associate - Edinburgh (n135348)</td><td>Edinburgh</td><td>2026-12-09</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Vs Seasonal Sales Associate - Edinburgh (n135343)</td><td>Edinburgh</td><td>2026-12-09</td></tr>
+<tr><td>JPMorgan Chase</td><td>Trading Support Associate</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n135386)</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Circle Health Group</td><td>Healthcare Assistant</td><td>Nottingham</td><td>2026-12-09</td></tr>
+<tr><td>Spire Healthcare</td><td>Healthcare Assistant</td><td>Edinburgh</td><td>2026-12-09</td></tr>
+<tr><td>Boden</td><td>Brand Admin Assistant</td><td>North Acton +1</td><td>2026-12-09</td></tr>
+<tr><td>Boden</td><td>Buying Admin Assistant</td><td>Home</td><td>2026-12-09</td></tr>
+<tr><td>TSYS</td><td>Executive Assistant</td><td>London +1</td><td>2026-12-09</td></tr>
+<tr><td>Southampton Football Club</td><td>Academy Transport And Logistics Coordinator</td><td>Staplewood Campus</td><td>2026-12-09</td></tr>
+<tr><td>689</td><td>Executive Assistant, Emea Compliance</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Burberry</td><td>Executive Assistant To Company Secretary And Board</td><td>London</td><td>2026-12-09</td></tr>
+<tr><td>Marks & Spencer Group</td><td>Project Coordinator - 6 Month Fixed Term Contract</td><td>United Kingdom</td><td>2026-12-09</td></tr>
+<tr><td>CARDIFF UNION SERVICES Ltd</td><td>General Admin Assistant [project - Incomplete Evidence]</td><td>Cardiff</td><td>2026-12-09</td></tr>
+<tr><td>ABB Ltd</td><td>Warehouse/internal Logistics Operator</td><td>Nottingham +1</td><td>2026-12-09</td></tr>
+<tr><td>Bottomlinetechnologies</td><td>Project Co-ordinator</td><td>Uk</td><td>2026-12-09</td></tr>
+<tr><td>Tunstall Nordic AB</td><td>Project Coordinator</td><td>Whitley Lodge +1</td><td>2026-12-09</td></tr>
+<tr><td>pladis Global</td><td>Labour Co-ordinator</td><td>Carlisle +1</td><td>2026-12-09</td></tr>
+<tr><td>Nuffield Health</td><td>Healthcare Assistant</td><td>Newcastle Upon Tyne</td><td>2026-12-09</td></tr>
 </table>
