@@ -11279,4 +11279,54 @@ _No archived roles yet._
 <tr><td>Tunstall Nordic AB</td><td>Project Coordinator</td><td>Whitley Lodge +1</td><td>2026-12-09</td></tr>
 <tr><td>pladis Global</td><td>Labour Co-ordinator</td><td>Carlisle +1</td><td>2026-12-09</td></tr>
 <tr><td>Nuffield Health</td><td>Healthcare Assistant</td><td>Newcastle Upon Tyne</td><td>2026-12-09</td></tr>
+<tr><td>Warner Bros. Discovery</td><td>Cnn London News Programming (current Affairs) Intern</td><td>London +1</td><td>2026-12-10</td></tr>
+<tr><td>Warner Bros. Discovery</td><td>Cnn London Planning (interviews & Guest Booking) Intern</td><td>London +1</td><td>2026-12-10</td></tr>
+<tr><td>Britvic plc</td><td>Engineering Apprentice</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Two Sigma</td><td>Software Engineering Full-time Campus Hire - London</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Deliveroo</td><td>Software Engineer - Global Memberships Platform</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Kraken</td><td>Software Engineer Ii - Customer Entities</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Cadence Design Systems</td><td>Software Engineer Ii</td><td>Edinburgh</td><td>2026-12-10</td></tr>
+<tr><td>Light & Wonder Inc</td><td>It Support Analyst</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Bupa UK</td><td>Procurement - Support Specialist</td><td>Salford Quays</td><td>2026-12-10</td></tr>
+<tr><td>HP Inc</td><td>Backend Developer- Python</td><td>Cambridge</td><td>2026-12-10</td></tr>
+<tr><td>HKA</td><td>Ai Engineer</td><td>London +1</td><td>2026-12-10</td></tr>
+<tr><td>WPP</td><td>Junior Forward Deployed Engineer (agentic & Eco-system)</td><td>London +1</td><td>2026-12-10</td></tr>
+<tr><td>Pandora Jewellery</td><td>Merchandising Data Analyst - Ftc 6 Months</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Unilever Com Br</td><td>Automation Engineer</td><td>Leeds +1</td><td>2026-12-10</td></tr>
+<tr><td>Accenture</td><td>Data & Ai Engineer</td><td>Glasgow +1</td><td>2026-12-10</td></tr>
+<tr><td>Islington Council</td><td>Data Analyst (complaints)</td><td>Address 1</td><td>2026-12-10</td></tr>
+<tr><td>Forvis Mazars</td><td>Audit - Social Sector - School Leaver - Sutton - September 2027</td><td>Sutton</td><td>2026-12-10</td></tr>
+<tr><td>Informa PLC</td><td>Vat Accountant</td><td>Colchester +1</td><td>2026-12-10</td></tr>
+<tr><td>Costa Coffee</td><td>Procurement Operations Analyst</td><td>Verulam Point</td><td>2026-12-10</td></tr>
+<tr><td>Exxon Mobil</td><td>Trading Market Risk Advisor - Eame Crude</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Exxon Mobil</td><td>Valuation And Structuring Quantitative Analyst, Gas And Power</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>AJG United Kingdom</td><td>Analyst - Operations Management</td><td>Delta</td><td>2026-12-10</td></tr>
+<tr><td>Fiserv Com</td><td>Financial Analyst</td><td>Milwaukee</td><td>2026-12-10</td></tr>
+<tr><td>Rothschild & Co UK</td><td>Media & Communications Investment Banking, Analyst, Ldn, Global Advisory</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Morgan Stanley UK</td><td>Investment Banking Division - Vice President, Industrials (london)</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Lloyds Banking Group</td><td>Financial Risk Analyst</td><td>Cardiff +5</td><td>2026-12-10</td></tr>
+<tr><td>BMI Healthcare (Circle)</td><td>Registered Nurse - Wards</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>Staffordshire</td><td>2026-12-10</td></tr>
+<tr><td>BP Plc</td><td>Maintenance Technician</td><td>Offshore</td><td>2026-12-10</td></tr>
+<tr><td>Sunbelt Rentals Ltd</td><td>Mechanical Technician</td><td>Location</td><td>2026-12-10</td></tr>
+<tr><td>Sunbelt Rentals Ltd</td><td>Tools Technician</td><td>Location</td><td>2026-12-10</td></tr>
+<tr><td>Sunbelt Rentals Ltd</td><td>Mobile Mechanical Technician</td><td>Location</td><td>2026-12-10</td></tr>
+<tr><td>Tata Steel UK</td><td>Mechanical Technician</td><td>Shotton</td><td>2026-12-10</td></tr>
+<tr><td>SGL Carbon</td><td>Shift Maintenance Technician</td><td>Muir Of Ord</td><td>2026-12-10</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - Vs Trafford (n135618)</td><td>Manchester</td><td>2026-12-10</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Sales Associate - Vs Trafford (n135619)</td><td>Manchester</td><td>2026-12-10</td></tr>
+<tr><td>Throwbackpacks</td><td>Seasonal Sales Associate, Tommy Hilfiger Edinburgh</td><td>Edinburgh</td><td>2026-12-10</td></tr>
+<tr><td>Estée Lauder</td><td>Le Labo - Sales Associate 7.5 Hours Battersea Power Station</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Estée Lauder</td><td>Le Labo - Sales Associate 37.5 Hours Monmouth Street</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Fortinet</td><td>Sales Associate</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>The Estée Lauder Companies Inc.</td><td>Le Labo - Sales Associate 37.5 Hours Monmouth Street</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>VF Corporation</td><td>Sales Associate - Timberland</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Gianni Versace</td><td>Sales Associate- Temp- Stratford- 24 Hours</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Skechers U.S.A., Inc</td><td>Sales Associate - Borehamwood (new Store)</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Waythrough</td><td>Recovery Coordinator</td><td>HMP Deerbolt</td><td>2026-12-10</td></tr>
+<tr><td>Priory Group</td><td>Healthcare Assistant</td><td>Nottingham</td><td>2026-12-10</td></tr>
+<tr><td>GSMA</td><td>Was Event Registration Executive</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Barclays Bank PLC</td><td>Executive Assistant - Global Markets</td><td>London</td><td>2026-12-10</td></tr>
+<tr><td>Pan Macmillan</td><td>Rights Assistant</td><td>London +1</td><td>2026-12-10</td></tr>
+<tr><td>Nomura International PLC</td><td>Team Assistant (6-month Contract)</td><td>London</td><td>2026-12-10</td></tr>
 </table>
