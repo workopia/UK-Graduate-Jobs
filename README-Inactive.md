@@ -11428,4 +11428,74 @@ _No archived roles yet._
 <tr><td>Mrporter</td><td>Buying Administration Assistant</td><td>London</td><td>2026-12-11</td></tr>
 <tr><td>nationalgas</td><td>Design Co-ordinator</td><td>Livingston +1</td><td>2026-12-11</td></tr>
 <tr><td>Carlsberg Britvic</td><td>Logistics Administrator</td><td>West Thurrock</td><td>2026-12-11</td></tr>
+<tr><td>JLL</td><td>Capital Markets Intern - London (July 2027 Start)</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>JLL</td><td>Engineering Operations Intern - London (July 2027 Start)</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Adobe</td><td>2027 Intern - Pr & Communications Intern</td><td>London +1</td><td>2026-12-12</td></tr>
+<tr><td>Engelhart</td><td>Treasury & Fp&a Intern (sandwich Placement Year)</td><td>London +1</td><td>2026-12-12</td></tr>
+<tr><td>Engelhart</td><td>Trading Operations Intern (sandwich Placement Year)</td><td>London +1</td><td>2026-12-12</td></tr>
+<tr><td>Tempur Sealy International</td><td>Marketing Apprentice</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>MBDA</td><td>Test, Calibration & Maintenance Engineering Level 6 Degree Apprenticeship 2027</td><td>Manchester</td><td>2026-12-12</td></tr>
+<tr><td>MBDA</td><td>It Consultant Level 6 Degree Apprenticeship 2027</td><td>Manchester</td><td>2026-12-12</td></tr>
+<tr><td>MBDA</td><td>Business Level 6 Degree Apprenticeship 2027</td><td>Manchester</td><td>2026-12-12</td></tr>
+<tr><td>Hyperion Group</td><td>Credit & Political Risk Insurance Operations Apprenticeship Programme 2027 - London</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>DV Group Ltd</td><td>Graduate Software Engineer (dv Commodities)</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>NatWest Group</td><td>Front End Engineer</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Leonardo Worldwide</td><td>Gradudate Software Engineer</td><td>Basildon +1</td><td>2026-12-12</td></tr>
+<tr><td>Barclays Bank PLC</td><td>Automation Software Engineering</td><td>Glasgow +1</td><td>2026-12-12</td></tr>
+<tr><td>JPMorgan Chase</td><td>Software Engineer Iii - Java Full Stack - Treasury Liquidity Platform</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Nestlé Ltd</td><td>Buyer Support Services Specialist</td><td>Lviv +1</td><td>2026-12-12</td></tr>
+<tr><td>JPMorgan Chase</td><td>Software Engineer Ii</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Condé Nast</td><td>Software Engineer 2 ( 6 Month - Ftc )</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>G-Research</td><td>Rust Software Engineer (Contract)</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Nomura International PLC</td><td>Software Engineer (java), Prime Technology</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Siemens AG</td><td>Intelligence Center X Engineer</td><td>United Kingdom</td><td>2026-12-12</td></tr>
+<tr><td>CI&T</td><td>[29753] - Tableau Specialist - Contract Uk</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Artefact</td><td>Junior Ai Engineer</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Ryan Specialty</td><td>Data Scientist</td><td>London +1</td><td>2026-12-12</td></tr>
+<tr><td>Spellman High Voltage Electronics Corporation</td><td>Test Data Statistical Analyst</td><td>Uk</td><td>2026-12-12</td></tr>
+<tr><td>DARKTRACE AUSTRALIA PTY</td><td>Software Engineer, Ai Engineering</td><td>Cambridge +1</td><td>2026-12-12</td></tr>
+<tr><td>NEXT plc</td><td>Data Analyst - Product Operations</td><td>Leicester +1</td><td>2026-12-12</td></tr>
+<tr><td>ENGIE</td><td>Data Analyst</td><td>Northwich +1</td><td>2026-12-12</td></tr>
+<tr><td>Citi</td><td>Internal Audit - Full-time Analyst, London, 2027(applicable For 2026 Citi Summer Interns Only)</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Aon Corporation</td><td>Aon Industrial Placement Programme 2027 - Actuarial Consulting - Pensions</td><td>Epsom</td><td>2026-12-12</td></tr>
+<tr><td>Aon Corporation</td><td>Aon Graduate Programme 2027 - Insurance Actuarial Consulting & Reinsurance Analytics</td><td>London +1</td><td>2026-12-12</td></tr>
+<tr><td>Pfizer Inc</td><td>Ds Coe Finance Analyst</td><td>Walton Oaks</td><td>2026-12-12</td></tr>
+<tr><td>Moody’s Corporation</td><td>Modelling Services Analyst - Natural Catastrophe</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Rothschild & Co UK</td><td>Financial Analyst</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>John Lewis Partnership</td><td>General Merchandise Regulatory Compliance Specialist</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>William Grant & Sons Ltd</td><td>Commercial Finance Analyst - Global Travel Retail Richmond, United Kingdom Competitive Salary And Benefits Full Time Apply By 18 December, 2026 Posted On 4 December, 2026</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>DP World</td><td>Information Security & Risk Specialist</td><td>London Gateway</td><td>2026-12-12</td></tr>
+<tr><td>Pinnacle Group</td><td>Complaints Officer 8th Floor, Holborn Tower, 137-144 High Holborn, London, United Kingdom £38000 - £38000 Permanent Apply By 1 January, 2027 Posted On 4 December, 2026</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Severn Trent</td><td>Dsear Compliance Specialist</td><td>Midlands</td><td>2026-12-12</td></tr>
+<tr><td>Aberdeenplc</td><td>Investment Risk Analyst - Real Estate & Infrastructure</td><td>Edinburgh +1</td><td>2026-12-12</td></tr>
+<tr><td>Jll Com Au</td><td>Performance Analyst</td><td>Cheshire</td><td>2026-12-12</td></tr>
+<tr><td>SAP SE</td><td>Services Engagement Expert</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>International SOS</td><td>Global Crisis Management Practice Leader (m/f/d), Consulting International</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Radfield Home Care</td><td>Care Assistant</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>Cheshire</td><td>2026-12-12</td></tr>
+<tr><td>Astreya</td><td>Field Service Technician I</td><td>London +1</td><td>2026-12-12</td></tr>
+<tr><td>Travelodge Hotels Limited</td><td>Emergency Maintenance Engineer</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Ball Corporation</td><td>Maintenance Mechanic</td><td>Milton Keynes +1</td><td>2026-12-12</td></tr>
+<tr><td>Wandsworth Council, Rosendale Nursing Home</td><td>Maintenance Person Wandsworth, London, United Kingdom £16.50 Per Hour Permanent – Full Time (36 Hours) Apply By 4 December, 2026 Posted On 27 November, 2026</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Bestway National Chemist Ltd</td><td>Relief Technician Fife , United Kingdom (incl. Northern Ireland) £13.85 - £13.4 Permanent - Full Time Apply By 27 December, 2026 Posted On 27 November, 2026</td><td>Fife</td><td>2026-12-12</td></tr>
+<tr><td>ALSTOM TRANSPORT SA</td><td>Maintenance Assistant</td><td>Edinburgh Polmadie +1</td><td>2026-12-12</td></tr>
+<tr><td>Tunstall Nordic AB</td><td>Field Service Engineer - Devon</td><td>Devon</td><td>2026-12-12</td></tr>
+<tr><td>Cubic Defense</td><td>Its Field Technician</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Alliance UniChem IP Ltd</td><td>Associate Operator, Warehouse Operations</td><td>Wemea +2</td><td>2026-12-12</td></tr>
+<tr><td>Skechers</td><td>Sales Associate Oxford</td><td>Oxford</td><td>2026-12-12</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Temporary Sales Associate</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Skechers U.S.A.</td><td>Sales Associate</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Alphasights</td><td>Associate, Client Service, Portuguese Speaker, 2027</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Salomon</td><td>Copy Of Sales Associate Battersea - 12h/week</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Smith & Nephew Inc</td><td>Sales Associate - Awm London</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Skechers</td><td>Sales Associate - Borehamwood (new Store)</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>New Addington</td><td>2026-12-12</td></tr>
+<tr><td>Evri</td><td>Administrator: Transport & Warehouse</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>PPD (Thermo Fisher) UK</td><td>Quality Coordinator</td><td>Brighton</td><td>2026-12-12</td></tr>
+<tr><td>PPD (Thermo Fisher) UK</td><td>Client Services Project Support Associate</td><td>Horsham +1</td><td>2026-12-12</td></tr>
+<tr><td>Hogan Lovells</td><td>Team Assistant (ftc 12 Months)</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>Nike Digital</td><td>Retail Assistant (athlete) Pt 8h - Teesside</td><td>Stockton +1</td><td>2026-12-12</td></tr>
+<tr><td>PwC Sweden</td><td>Software Licence Coordinator</td><td>Lviv</td><td>2026-12-12</td></tr>
+<tr><td>Isomorphic Labs</td><td>Executive Assistant, London</td><td>London</td><td>2026-12-12</td></tr>
+<tr><td>BMT Group</td><td>Supply Chain Coordinator (group)</td><td>Bath +1</td><td>2026-12-12</td></tr>
 </table>
