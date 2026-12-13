@@ -11498,4 +11498,39 @@ _No archived roles yet._
 <tr><td>PwC Sweden</td><td>Software Licence Coordinator</td><td>Lviv</td><td>2026-12-12</td></tr>
 <tr><td>Isomorphic Labs</td><td>Executive Assistant, London</td><td>London</td><td>2026-12-12</td></tr>
 <tr><td>BMT Group</td><td>Supply Chain Coordinator (group)</td><td>Bath +1</td><td>2026-12-12</td></tr>
+<tr><td>JLL</td><td>Quantity Surveying Intern - Manchester (July 2027 Start)</td><td>Manchester</td><td>2026-12-13</td></tr>
+<tr><td>JLL</td><td>Commercial Surveying Intern - London (July 2027 Start)</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>McDermott International</td><td>Electrical Designer (apprentice)</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Neat</td><td>Ai Product &amp; Software Engineer</td><td>Cambridge</td><td>2026-12-13</td></tr>
+<tr><td>Trustpilot</td><td>Trust Tech - Software Engineer Ii</td><td>Edinburgh +1</td><td>2026-12-13</td></tr>
+<tr><td>Trustpilot</td><td>Trust Tech - Software Engineer Iii</td><td>Edinburgh +1</td><td>2026-12-13</td></tr>
+<tr><td>Brightflag</td><td>Working Student Software Engineer</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Qube Research And Technology</td><td>Software Engineer - Data Platform</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>John Lewis Partnership</td><td>Waitrose Fulfilment Insight And Reporting Analyst</td><td>Bracknell +1</td><td>2026-12-13</td></tr>
+<tr><td>Artefact</td><td>Ai Applied Engineer</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Artefact</td><td>Ai Context Engineer</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>AJG United Kingdom</td><td>Trainee- Risk Analytics</td><td>Keonics IT Park2nd Floor</td><td>2026-12-13</td></tr>
+<tr><td>SitusAMC</td><td>Analyst</td><td>London +1</td><td>2026-12-13</td></tr>
+<tr><td>TP ICAP Group</td><td>Global Technical Accountant</td><td>London +1</td><td>2026-12-13</td></tr>
+<tr><td>AXA XL</td><td>Capital Actuary</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Citi</td><td>Markets Treasury & Fixed Income Finance Quant</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Kedrion S.p.A</td><td>Analyst</td><td>Elstree</td><td>2026-12-13</td></tr>
+<tr><td>Bupa UK</td><td>Care Assistant - Bank</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Avery Healthcare Group</td><td>Care Assistant Chertsey Parklands Manor Care Home, Parklands Drive, Chertsey, Surrey, United Kingdom £13.50 Per Hour Part Time Apply By 2 November, 2026 Posted On 12 October, 2026</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>BMI Healthcare (Circle)</td><td>Registered Nurse</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>BMI Healthcare (Circle)</td><td>Healthcare Assistant - Wards (bank)</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Cobham</td><td>Registered Nurse</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Bupa Group</td><td>Registered Nurse</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>bupa.co.uk</td><td>Registered Nurse - Bank</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Building Engines</td><td>Mechanical Maintenance Technician</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Marken, UPS Healthcare Precision Logistics</td><td>Shipping Associate</td><td>LONDON (FELTHAM) +1</td><td>2026-12-13</td></tr>
+<tr><td>DePuy Synthes (Johnson & Johnson)</td><td>Sales Associate- Endomech & Energy /johnson & Johnson Medtech / Surgery/ London (12 Months Fixed Term)</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>NEXT plc</td><td>Bath And Body Works Fragrance Associate - Stratford Westfield (n135827)</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Vs Seasonal Sales Associate - Stratford (n127207)</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Waythrough</td><td>Recovery Coordinator</td><td>Horden</td><td>2026-12-13</td></tr>
+<tr><td>Greene King</td><td>Leadership Team Assistant</td><td>Burton +1</td><td>2026-12-13</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Customer Service Coordinator</td><td>Glasgow</td><td>2026-12-13</td></tr>
+<tr><td>HSBC</td><td>Executive Assistant, International Client Group Europe</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>On Board Experiential</td><td>Event Producer</td><td>London</td><td>2026-12-13</td></tr>
 </table>
