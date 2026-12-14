@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-13",
- "count": 917,
+ "asOf": "2026-12-14",
+ "count": 909,
  "jobs": {
-  "9fe22b7ff5eabff057f082482f533130": {
-   "id": "9fe22b7ff5eabff057f082482f533130",
-   "company": "Kerry Group",
-   "role": "Kerry Internship Programme 2027 - Research, Development & Application (rda)",
-   "location": "Portbury"
+  "ec7a2721a4ffe498641f809647d016bb": {
+   "id": "ec7a2721a4ffe498641f809647d016bb",
+   "company": "WME (Endeavor)",
+   "role": "Intern, Contemporary Music",
+   "location": "London"
   },
   "d88affd95e54395cbc821dd596d28550": {
    "id": "d88affd95e54395cbc821dd596d28550",
@@ -476,6 +476,24 @@
    "role": "Building Surveying Intern - Birmingham (July 2027 Start)",
    "location": "Birmingham"
   },
+  "a2cd98f21f5d21af55dc81eb4d1945b8": {
+   "id": "a2cd98f21f5d21af55dc81eb4d1945b8",
+   "company": "Jacobs Engineering",
+   "role": "Civil Engineering Apprentice (manchester)",
+   "location": "Manchester"
+  },
+  "cf534f34412ea8c2374fe5290fe6270f": {
+   "id": "cf534f34412ea8c2374fe5290fe6270f",
+   "company": "Jacobs Engineering",
+   "role": "Mechanical Engineering Apprentice (manchester)",
+   "location": "Manchester"
+  },
+  "9d151b002a4da81a493aa80e16a9c808": {
+   "id": "9d151b002a4da81a493aa80e16a9c808",
+   "company": "Jacobs Engineering",
+   "role": "Electrical Engineering Apprentice (manchester)",
+   "location": "Manchester"
+  },
   "ed150b3f145bc0b2b2df0f86b9672560": {
    "id": "ed150b3f145bc0b2b2df0f86b9672560",
    "company": "Specsavers Optical Group Ltd",
@@ -938,24 +956,6 @@
    "role": "Consumer Financial Services Professional Apprenticeship Programme - London",
    "location": "London"
   },
-  "targetjobs:b6528108-079f-41d8-9085-ac60b5cf3608": {
-   "id": "targetjobs:b6528108-079f-41d8-9085-ac60b5cf3608",
-   "company": "Freshfields",
-   "role": "Solicitor Apprenticeship Programme",
-   "location": "London"
-  },
-  "23dc36221a2cb9a1756ee6dad1c9c5db": {
-   "id": "23dc36221a2cb9a1756ee6dad1c9c5db",
-   "company": "Bis Web Ltd",
-   "role": "Customer Service Apprentice -access Islington",
-   "location": "London"
-  },
-  "108f124a527795230079a5fb1e952508": {
-   "id": "108f124a527795230079a5fb1e952508",
-   "company": "Retirement World",
-   "role": "Apprentice - Capital Markets Operations",
-   "location": "London"
-  },
   "34b58179d78722657d729ee4e5e3d177": {
    "id": "34b58179d78722657d729ee4e5e3d177",
    "company": "Bristish Broadcasting Corporation",
@@ -1292,11 +1292,23 @@
    "role": "Graduate Test Software Engineer",
    "location": "Edinburgh"
   },
-  "targetjobs:d9b2c6bd-86b8-4818-a467-58db03faf6d6": {
-   "id": "targetjobs:d9b2c6bd-86b8-4818-a467-58db03faf6d6",
-   "company": "Calnex Solutions",
-   "role": "Graduate Software Engineer/Developer",
-   "location": "Belfast"
+  "f41d29bea18f5caa52de3292be7ca88a": {
+   "id": "f41d29bea18f5caa52de3292be7ca88a",
+   "company": "HCLTech UK",
+   "role": "Technical Specialist",
+   "location": "Unknown"
+  },
+  "3d51ce93e68daf1b1ff871a06820fb32": {
+   "id": "3d51ce93e68daf1b1ff871a06820fb32",
+   "company": "G-Research",
+   "role": "Security Operations Analyst",
+   "location": "London"
+  },
+  "f42ed0e9a558868c9be20dc7ec223de4": {
+   "id": "f42ed0e9a558868c9be20dc7ec223de4",
+   "company": "G-Research",
+   "role": "Contract Software Engineer &#8211; TAG",
+   "location": "London"
   },
   "d6fb54f856028c3fd731312f3f7289b1": {
    "id": "d6fb54f856028c3fd731312f3f7289b1",
@@ -1332,18 +1344,6 @@
    "id": "71fdc500fff3ae8b50a89d9084edaee2",
    "company": "Rightmove",
    "role": "Security Operations Analyst",
-   "location": "London"
-  },
-  "3d51ce93e68daf1b1ff871a06820fb32": {
-   "id": "3d51ce93e68daf1b1ff871a06820fb32",
-   "company": "G-Research",
-   "role": "Security Operations Analyst",
-   "location": "London"
-  },
-  "f42ed0e9a558868c9be20dc7ec223de4": {
-   "id": "f42ed0e9a558868c9be20dc7ec223de4",
-   "company": "G-Research",
-   "role": "Contract Software Engineer &#8211; TAG",
    "location": "London"
   },
   "107b8e7668ef2ac9d051152302a09dcf": {
@@ -1772,12 +1772,6 @@
    "role": ".net Software Engineer",
    "location": "Bristol"
   },
-  "51584f66811be18c4f98fc77bb1f8529": {
-   "id": "51584f66811be18c4f98fc77bb1f8529",
-   "company": "Ford Europe",
-   "role": "Software Engineer",
-   "location": "Dunton"
-  },
   "087b620f49b7f81851716bb0c771077b": {
    "id": "087b620f49b7f81851716bb0c771077b",
    "company": "Newmark Group",
@@ -1855,12 +1849,6 @@
    "company": "TikTok",
    "role": "Data Analysis & Insights Project Intern (tiktok Shop) - 2026 Start - 2027 Start",
    "location": "London"
-  },
-  "targetjobs:bc688c47-efde-4db3-823c-93b8449957b7": {
-   "id": "targetjobs:bc688c47-efde-4db3-823c-93b8449957b7",
-   "company": "Phillips 66",
-   "role": "Digital & AI Analyst Placement",
-   "location": "South Killingholme"
   },
   "709f13f9b0b96e985662fb90679145a7": {
    "id": "709f13f9b0b96e985662fb90679145a7",
@@ -2816,18 +2804,6 @@
    "role": "Actuarial (general Insurance) Industrial Placement Programme 2027",
    "location": "London"
   },
-  "a06fca0b87e65c5792e79e4c20ce1d31": {
-   "id": "a06fca0b87e65c5792e79e4c20ce1d31",
-   "company": "Citi",
-   "role": "Markets, Quantitative Analysis, Off Cycle Placement , London, Uk, 2027",
-   "location": "London"
-  },
-  "5c0c16441f312b83bde4a441bec11295": {
-   "id": "5c0c16441f312b83bde4a441bec11295",
-   "company": "Rolls-Royce Motor Cars",
-   "role": "Parts Operations And Data Analysis - Placement Year",
-   "location": "Goodwood"
-  },
   "d2e0c0040474b1d93a24af7f0510e0bd": {
    "id": "d2e0c0040474b1d93a24af7f0510e0bd",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -3140,16 +3116,10 @@
    "role": "Audit - Asset Management - Graduate - London - September 2027",
    "location": "London"
   },
-  "targetjobs:b345114b-c1df-4658-9f2e-6148e1561aef": {
-   "id": "targetjobs:b345114b-c1df-4658-9f2e-6148e1561aef",
-   "company": "WTW",
-   "role": "2027 Corporate Risk & Broking – Actuarial Graduate Analyst, London",
-   "location": "London"
-  },
-  "targetjobs:aac56532-73af-4d19-819a-0ed6302d76fb": {
-   "id": "targetjobs:aac56532-73af-4d19-819a-0ed6302d76fb",
-   "company": "National Audit Office (NAO)",
-   "role": "Graduate Audit Associate (ACA Training Scheme) September 2027 - London",
+  "f1199ee9cea7d5ee64abfe4875fc9fbb": {
+   "id": "f1199ee9cea7d5ee64abfe4875fc9fbb",
+   "company": "Nomura International PLC",
+   "role": "Fixed Income Trade Surveillance Analyst (6 Months Contract)",
    "location": "London"
   },
   "2cb5daf964dac9551b698c55556896bd": {
@@ -3626,12 +3596,6 @@
    "role": "Finance Analyst",
    "location": "London +1"
   },
-  "4ca30140f46592de7c90c5c32646d8d4": {
-   "id": "4ca30140f46592de7c90c5c32646d8d4",
-   "company": "Red Bull",
-   "role": "Financial Analyst",
-   "location": "Kyiv"
-  },
   "7e4589a205d43ce2f4468a36a0ff60ac": {
    "id": "7e4589a205d43ce2f4468a36a0ff60ac",
    "company": "Bupa UK",
@@ -4050,18 +4014,6 @@
    "id": "d12551c3e9c414a8630e5ad75be735d6",
    "company": "Spire Healthcare",
    "role": "Bank Specialist Physiotherapist - Pelvic Health",
-   "location": "London"
-  },
-  "5ac6fa7a761ee9014a5afbf1ddb8d86a": {
-   "id": "5ac6fa7a761ee9014a5afbf1ddb8d86a",
-   "company": "ICON Strategic Solutions",
-   "role": "Clinical Trial Associate",
-   "location": "Regional Great Britain"
-  },
-  "9eaeb11b5d3422a4c8ec4ba449a54a40": {
-   "id": "9eaeb11b5d3422a4c8ec4ba449a54a40",
-   "company": "bupa.co.uk",
-   "role": "Care Assistant",
    "location": "London"
   },
   "73ba56a9308789e871b99408f1d2cae4": {
@@ -4544,6 +4496,12 @@
    "role": "Technicians Assistant",
    "location": "Burghead"
   },
+  "93f69bd501c5f1ae6f843a0c0421ca0a": {
+   "id": "93f69bd501c5f1ae6f843a0c0421ca0a",
+   "company": "NEXT plc",
+   "role": "Gap Seasonal Sales Associate - Wembley Outlet (n136186)",
+   "location": "London"
+  },
   "fc8e5169f825793cad41cf819ead54d1": {
    "id": "fc8e5169f825793cad41cf819ead54d1",
    "company": "Mountain Warehouse",
@@ -4758,12 +4716,6 @@
    "id": "9034b06c8581131ad2765cf5e5f577a6",
    "company": "Samsonite",
    "role": "Sales Associate",
-   "location": "London"
-  },
-  "93f69bd501c5f1ae6f843a0c0421ca0a": {
-   "id": "93f69bd501c5f1ae6f843a0c0421ca0a",
-   "company": "NEXT plc",
-   "role": "Gap Seasonal Sales Associate - Wembley Outlet (n136186)",
    "location": "London"
   },
   "841a705e890bf8f82465246cfad7e807": {
@@ -5024,8 +4976,8 @@
    "role": "Sales Associate, Multrees Walk, Edinburgh",
    "location": "Edinburgh"
   },
-  "736b2b051053a540f72f902290317993": {
-   "id": "736b2b051053a540f72f902290317993",
+  "5399f547bf9809445549de3c84b22eed": {
+   "id": "5399f547bf9809445549de3c84b22eed",
    "company": "Iceland Foods",
    "role": "Retail Assistant (inside M25)",
    "location": "London"

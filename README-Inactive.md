@@ -11533,4 +11533,19 @@ _No archived roles yet._
 <tr><td>Johnson Controls OpenBlue</td><td>Customer Service Coordinator</td><td>Glasgow</td><td>2026-12-13</td></tr>
 <tr><td>HSBC</td><td>Executive Assistant, International Client Group Europe</td><td>London</td><td>2026-12-13</td></tr>
 <tr><td>On Board Experiential</td><td>Event Producer</td><td>London</td><td>2026-12-13</td></tr>
+<tr><td>Kerry Group</td><td>Kerry Internship Programme 2027 - Research, Development & Application (rda)</td><td>Portbury</td><td>2026-12-14</td></tr>
+<tr><td>Freshfields</td><td>Solicitor Apprenticeship Programme</td><td>London</td><td>2026-12-14</td></tr>
+<tr><td>Bis Web Ltd</td><td>Customer Service Apprentice -access Islington</td><td>London</td><td>2026-12-14</td></tr>
+<tr><td>Retirement World</td><td>Apprentice - Capital Markets Operations</td><td>London</td><td>2026-12-14</td></tr>
+<tr><td>Calnex Solutions</td><td>Graduate Software Engineer/Developer</td><td>Belfast</td><td>2026-12-14</td></tr>
+<tr><td>Ford Europe</td><td>Software Engineer</td><td>Dunton</td><td>2026-12-14</td></tr>
+<tr><td>Phillips 66</td><td>Digital & AI Analyst Placement</td><td>South Killingholme</td><td>2026-12-14</td></tr>
+<tr><td>Citi</td><td>Markets, Quantitative Analysis, Off Cycle Placement , London, Uk, 2027</td><td>London</td><td>2026-12-14</td></tr>
+<tr><td>Rolls-Royce Motor Cars</td><td>Parts Operations And Data Analysis - Placement Year</td><td>Goodwood</td><td>2026-12-14</td></tr>
+<tr><td>WTW</td><td>2027 Corporate Risk & Broking – Actuarial Graduate Analyst, London</td><td>London</td><td>2026-12-14</td></tr>
+<tr><td>National Audit Office (NAO)</td><td>Graduate Audit Associate (ACA Training Scheme) September 2027 - London</td><td>London</td><td>2026-12-14</td></tr>
+<tr><td>Red Bull</td><td>Financial Analyst</td><td>Kyiv</td><td>2026-12-14</td></tr>
+<tr><td>ICON Strategic Solutions</td><td>Clinical Trial Associate</td><td>Regional Great Britain</td><td>2026-12-14</td></tr>
+<tr><td>bupa.co.uk</td><td>Care Assistant</td><td>London</td><td>2026-12-14</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-14</td></tr>
 </table>
