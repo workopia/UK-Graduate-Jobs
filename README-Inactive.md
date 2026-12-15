@@ -11548,4 +11548,39 @@ _No archived roles yet._
 <tr><td>ICON Strategic Solutions</td><td>Clinical Trial Associate</td><td>Regional Great Britain</td><td>2026-12-14</td></tr>
 <tr><td>bupa.co.uk</td><td>Care Assistant</td><td>London</td><td>2026-12-14</td></tr>
 <tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-14</td></tr>
+<tr><td>JLL</td><td>Quantity Surveying Intern - London (July 2027 Start)</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>JLL</td><td>Building Surveying Intern - Birmingham (July 2027 Start)</td><td>Birmingham</td><td>2026-12-15</td></tr>
+<tr><td>Lloyds Banking Group</td><td>Consumer Financial Services Professional Apprenticeship Programme - London</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>Citi Handlowy</td><td>Fullstack Engineer (java/react)</td><td>United Kingdom</td><td>2026-12-15</td></tr>
+<tr><td>Autoglass and Laddaw</td><td>It Support Engineer</td><td>Cardington +1</td><td>2026-12-15</td></tr>
+<tr><td>Just Eat Takeaway</td><td>.net Software Engineer</td><td>Bristol</td><td>2026-12-15</td></tr>
+<tr><td>John Lewis Partnership</td><td>Commercial Reporting Analyst</td><td>Bracknell +1</td><td>2026-12-15</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Actuarial (general Insurance) Industrial Placement Programme 2027</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>Forvis Mazars</td><td>Audit - Mid Market - Graduate - Glasgow - September 2027</td><td>Glasgow</td><td>2026-12-15</td></tr>
+<tr><td>Forvis Mazars</td><td>Audit - Industry & Services - Graduate - London - September 2027</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>Forvis Mazars</td><td>Audit - Insurance - Graduate - London - September 2027</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>Forvis Mazars</td><td>Audit - Asset Management - Graduate - London - September 2027</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>Hastings Direct</td><td>Internal Assurance Analyst</td><td>Bexhill +1</td><td>2026-12-15</td></tr>
+<tr><td>Deutsche Bank</td><td>Non-linear Rates & Structured Notes Strat</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>Barclays Bank PLC</td><td>Fx Markets Quantitative Analyst - Avp</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>Markel</td><td>Actuary</td><td>London +1</td><td>2026-12-15</td></tr>
+<tr><td>Pernod Ricard</td><td>Finance Analyst - Operations (ftc Up To 12 Months)</td><td>Glasgow +1</td><td>2026-12-15</td></tr>
+<tr><td>Euronext Technologies SaS</td><td>Quantitative Analyst</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>ERM</td><td>Consulting Associate - Political Risk Advisory</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>Sotheby’s</td><td>Finance Analyst</td><td>London +1</td><td>2026-12-15</td></tr>
+<tr><td>Spire Healthcare</td><td>Bank Specialist Physiotherapist - Pelvic Health</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>Avon</td><td>2026-12-15</td></tr>
+<tr><td>SMT Nederland</td><td>Field Service Engineer - North - Sennebogen</td><td>England +2</td><td>2026-12-15</td></tr>
+<tr><td>Celeros Flow Technology</td><td>Fitter And Field Service Engineer</td><td>Glasgow +1</td><td>2026-12-15</td></tr>
+<tr><td>GE HealthCare Technologies</td><td>Service – Field Service Engineer – X-ray Multi-vendor Services – North England</td><td>M62 Corridor</td><td>2026-12-15</td></tr>
+<tr><td>Diageo PLC</td><td>Technicians Assistant</td><td>Burghead</td><td>2026-12-15</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Sales Associate</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>Jimmy Choo</td><td>Sales Associate</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>Capri Holdings Limited</td><td>Sales Associate, Multrees Walk, Edinburgh</td><td>Edinburgh</td><td>2026-12-15</td></tr>
+<tr><td>Ecolab</td><td>Executive Assistant</td><td>England +1</td><td>2026-12-15</td></tr>
+<tr><td>Grant Thornton UK</td><td>Uk Executive Assistant</td><td>Reading +1</td><td>2026-12-15</td></tr>
+<tr><td>Veolia UK</td><td>Logistics Coordinator</td><td>St Leonard'S On Sea</td><td>2026-12-15</td></tr>
+<tr><td>FRESENIUS MEDICAL CARE</td><td>Healthcare Assistant</td><td>Aston Cross</td><td>2026-12-15</td></tr>
+<tr><td>M&G</td><td>Executive Assistant</td><td>London</td><td>2026-12-15</td></tr>
+<tr><td>dorsetcouncil</td><td>Administrator For Beechcroft St Paul's Ce Primary School</td><td>St Paul'S</td><td>2026-12-15</td></tr>
 </table>
