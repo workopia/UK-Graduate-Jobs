@@ -11583,4 +11583,70 @@ _No archived roles yet._
 <tr><td>FRESENIUS MEDICAL CARE</td><td>Healthcare Assistant</td><td>Aston Cross</td><td>2026-12-15</td></tr>
 <tr><td>M&G</td><td>Executive Assistant</td><td>London</td><td>2026-12-15</td></tr>
 <tr><td>dorsetcouncil</td><td>Administrator For Beechcroft St Paul's Ce Primary School</td><td>St Paul'S</td><td>2026-12-15</td></tr>
+<tr><td>JLL</td><td>Building Surveying Intern - Manchester (July 2027 Start)</td><td>Manchester</td><td>2026-12-16</td></tr>
+<tr><td>JLL</td><td>Building Surveying Intern - Bristol (July 2027 Start)</td><td>Bristol</td><td>2026-12-16</td></tr>
+<tr><td>JLL</td><td>Building Surveying Intern - Glasgow (July 2027 Start)</td><td>Glasgow</td><td>2026-12-16</td></tr>
+<tr><td>Amazon</td><td>Finance Apprentice (42-month fixed term contract)</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Checkout</td><td>2027 NextGen Finance Degree Apprenticeship</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>NiCE</td><td>Software Engineer</td><td>Southampton +1</td><td>2026-12-16</td></tr>
+<tr><td>Genius Sports</td><td>Software Engineer Iii</td><td>London +1</td><td>2026-12-16</td></tr>
+<tr><td>Deliveroo</td><td>Software Engineer - Ai Tooling Core + Applications</td><td>London +1</td><td>2026-12-16</td></tr>
+<tr><td>Verkada</td><td>Technical Support Engineer - Bilingual German/english</td><td>London +1</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Advisory - Mergers & Acquisitions Analytics - Full Time Graduate - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>University of Edinburgh School of Engineering</td><td>Reader In Natural Language Processing</td><td>United Kingdom</td><td>2026-12-16</td></tr>
+<tr><td>Google</td><td>Agent Swarm Research Scientist, Deepmind</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Financial Conduct Authority</td><td>Ai Security Testing And Red Team Specialist</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Jobgether</td><td>Ai Engineer (ftc)</td><td>United Kingdom</td><td>2026-12-16</td></tr>
+<tr><td>FitFlop</td><td>Business Intelligence Analyst (ftc)</td><td>London +1</td><td>2026-12-16</td></tr>
+<tr><td>Jobgether</td><td>Ai Research Lab Co-founder / Cto</td><td>United Kingdom</td><td>2026-12-16</td></tr>
+<tr><td>BGIS</td><td>Cafm Analyst</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Hastings Direct</td><td>Data Scientist</td><td>London +2</td><td>2026-12-16</td></tr>
+<tr><td>Depop</td><td>Marketing Data Scientist</td><td>London +1</td><td>2026-12-16</td></tr>
+<tr><td>EY</td><td>Audit Summer Internship Programmes - July 2027</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Risk and Controls Consulting – Internal Audit & Change - Industrial Placement - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Risk and Controls Consulting – Controls Advisory - Industrial Placement - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Advisory - Monitor Deloitte - Full Time Graduate - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Financial Risk - Full Time Graduate - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Deal Transformation & Post Merger Integration - Mergers & Acquisitions - Full Time Graduate - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Technology Strategy Consulting - Technology Strategy & Transformation - Full Time Graduate - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Risk and Controls Consulting – Internal Audit & Change - Full Time Graduate - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Risk & Controls Consulting - Strategy & Transformation - Full Time Graduate - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Risk & Controls Consulting - Reputation, Crisis & Resilience - Full Time Graduate - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Risk & Controls Consulting - Extended Enterprise - Full Time Graduate - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Risk & Controls Consulting - Defense & Resilience - Full Time Graduate - London</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Deloitte</td><td>Enterprise Applications Consulting - Enterprise Resource Planning - Manchester</td><td>Manchester</td><td>2026-12-16</td></tr>
+<tr><td>EBRD</td><td>Analyst, Banking, Natural Resources</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Willis Towers Watson</td><td>Catastrophe Risk Analyst</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>CGI</td><td>Business Analyst</td><td>Belfast</td><td>2026-12-16</td></tr>
+<tr><td>dorsetcouncil</td><td>Contact Officer - Office Of The Police And Crime Commissioner</td><td>Winfrith</td><td>2026-12-16</td></tr>
+<tr><td>Amazon</td><td>Financial Analyst, Amazon Leo</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Chase de Vere</td><td>Business Analyst</td><td>Manchester</td><td>2026-12-16</td></tr>
+<tr><td>Zurich Insurance Company Ltd</td><td>Specialist Risk Engineer - Heavy Industries (molten Metals, Pulp &amp; Paper)</td><td>United Kingdom</td><td>2026-12-16</td></tr>
+<tr><td>Swiss Re</td><td>Pricing & Portfolio Management Actuary (80 - 100% Working Degree)</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Zurich Insurance UK</td><td>Specialist Risk Engineer - Heavy Industries (molten Metals, Pulp & Paper)</td><td>London +1</td><td>2026-12-16</td></tr>
+<tr><td>G-Research</td><td>Security Operations and Risk Analyst</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>G-Research</td><td>Quantitative Researcher – Experienced</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>G-Research</td><td>Quantitative Developer</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>G-Research</td><td>Quantitative Researcher – Fundamental Equity Research</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Sanctuary Housing Association</td><td>Care Assistant</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>Oxfordshire</td><td>2026-12-16</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Service Engineer</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Cennox</td><td>Bank Equipment Technician</td><td>Milwaukee</td><td>2026-12-16</td></tr>
+<tr><td>Morrisons</td><td>Maintenance Engineer - Mechanical</td><td>Holbeach Road</td><td>2026-12-16</td></tr>
+<tr><td>AALTO HAPS Ltd</td><td>Line Maintenance Technician - Ground Control Systems</td><td>Nanyuki</td><td>2026-12-16</td></tr>
+<tr><td>GE HealthCare Technologies</td><td>Engineer 2 - Field Services_hc</td><td>M62 Corridor</td><td>2026-12-16</td></tr>
+<tr><td>Biffa Waste Services</td><td>Multi Skilled Maintenance Engineer - Electrically Biased</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Expro Group</td><td>Field Service Technician Ii, Level 2</td><td>Aberdeen +1</td><td>2026-12-16</td></tr>
+<tr><td>SMT Nederland</td><td>Field Service Engineer - South - Sennebogen</td><td>England +2</td><td>2026-12-16</td></tr>
+<tr><td>Sainsbury’s</td><td>Customer Assistant</td><td>Manchester</td><td>2026-12-16</td></tr>
+<tr><td>Evri</td><td>Administrator: Transport & Warehouse</td><td>Dartford +1</td><td>2026-12-16</td></tr>
+<tr><td>Mountain Warehouse</td><td>Merchandising Admin Assistant</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Sanctuary Housing Association</td><td>Support Assistant</td><td>Sheffield</td><td>2026-12-16</td></tr>
+<tr><td>Toll Holdings Limited</td><td>Ocean Export Coordinator</td><td>Gateway House</td><td>2026-12-16</td></tr>
+<tr><td>Elsevier</td><td>Executive Administrative Assistant V</td><td>London Wall</td><td>2026-12-16</td></tr>
+<tr><td>Operose Health Ltd</td><td>Administrative Assistant Home Working - With Occasional Travel When Required , United Kingdom £26000 - £28000 Permanent - Full Time Apply By 20 December, 2026 Job Posted Date 3 December, 2026</td><td>Unknown +1</td><td>2026-12-16</td></tr>
+<tr><td>TFG London</td><td>Buying Admin Assistant</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Travelex India Pvt Ltd</td><td>Executive Assistant</td><td>London</td><td>2026-12-16</td></tr>
+<tr><td>Specsavers Optical Group Ltd</td><td>Admin/call Centre Assistant - Morningside</td><td>Morningside</td><td>2026-12-16</td></tr>
+<tr><td>Case Law Reporter</td><td>Executive Administrative Assistant V</td><td>London Wall</td><td>2026-12-16</td></tr>
 </table>
