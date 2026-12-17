@@ -11649,4 +11649,68 @@ _No archived roles yet._
 <tr><td>Travelex India Pvt Ltd</td><td>Executive Assistant</td><td>London</td><td>2026-12-16</td></tr>
 <tr><td>Specsavers Optical Group Ltd</td><td>Admin/call Centre Assistant - Morningside</td><td>Morningside</td><td>2026-12-16</td></tr>
 <tr><td>Case Law Reporter</td><td>Executive Administrative Assistant V</td><td>London Wall</td><td>2026-12-16</td></tr>
+<tr><td>Azets</td><td>Audit Summer Intern, Leeds, 2027</td><td>Leeds +1</td><td>2026-12-17</td></tr>
+<tr><td>Atos</td><td>Marketing And Communications Intern</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>JLL</td><td>Residential Surveying Intern - London (July 2027 Start)</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>JLL</td><td>Building Surveying Intern - London (July 2027 Start)</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Willis Towers Watson</td><td>Early Careers Recruitment Apprentice</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Sanctuary Housing Association</td><td>Apprentice Care And Support Assistant</td><td>Manchester</td><td>2026-12-17</td></tr>
+<tr><td>WTW / Willis Towers Watson</td><td>2027 Level 3 Pensions Administration Apprenticeship Programme, Redhill</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>AECOM UK</td><td>Highways Civil Engineering Apprentice - Manchester (2027 Starts)</td><td>Manchester</td><td>2026-12-17</td></tr>
+<tr><td>Capgemini UK Plc</td><td>Digital & Technology Solutions Degree Apprenticeship - Consulting</td><td>Manchester</td><td>2026-12-17</td></tr>
+<tr><td>Checkout</td><td>2027 Finance Degree Apprenticeship</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Computershare</td><td>Software Engineer</td><td>Edinburgh</td><td>2026-12-17</td></tr>
+<tr><td>Pearson PLC</td><td>Software Engineer</td><td>United Kingdom</td><td>2026-12-17</td></tr>
+<tr><td>FirstPort Group</td><td>Property Services Specialist</td><td>All Locations</td><td>2026-12-17</td></tr>
+<tr><td>PRICEWATERHOUSECOOPERS</td><td>Eis Data & Ai Agentic (md)</td><td>London +1</td><td>2026-12-17</td></tr>
+<tr><td>Mitsubishi UFJ Financial Group</td><td>Internal Audit Data Analyst</td><td>London +1</td><td>2026-12-17</td></tr>
+<tr><td>Virgin Atlantic</td><td>Digital Analyst</td><td>Crawley +1</td><td>2026-12-17</td></tr>
+<tr><td>Lloyds Clinical Ltd</td><td>Planner & Mi Reporting Analyst</td><td>Town</td><td>2026-12-17</td></tr>
+<tr><td>Ellison Institute of Technology</td><td>Automation Specialist - Generative Biology Institute</td><td>Oxford +1</td><td>2026-12-17</td></tr>
+<tr><td>Willis Towers Watson</td><td>Ai Solutions Engineer</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Trustpilot</td><td>Data Analyst - Trust</td><td>Edinburgh +1</td><td>2026-12-17</td></tr>
+<tr><td>TikTok</td><td>Tiktok Shop - Data Scientist - Governance And Experience Data Science</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Accenture</td><td>Forward Deployed Ai Engineer / Anthropic & Claude</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>educationdevelopmenttrust</td><td>Data Insights Analyst</td><td>Reading +1</td><td>2026-12-17</td></tr>
+<tr><td>S&P Global Ratings</td><td>S&p Global Ratings Analytical Internship Program, London</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Financial Conduct Authority</td><td>Product Analyst</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Entain</td><td>Real Time Risk Analyst - In Play</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>TD Bank Group</td><td>Tds Operations Analyst Iii</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Citi</td><td>Credit Officer</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Corpay</td><td>Regulatory Compliance Analyst</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Veolia UK</td><td>Compliance Supervisor</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Nuffield Health</td><td>Quantitative Researcher</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Euronext Technologies SaS</td><td>Fx Quant Analyst</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>CIBC US</td><td>Analyst, Investment Banking</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>James Fisher and Sons PLC</td><td>Finance Analyst</td><td>Inchinnan +2</td><td>2026-12-17</td></tr>
+<tr><td>Genpact</td><td>Business Analyst - Lean Digital Transformation 4b</td><td>United Kingdom</td><td>2026-12-17</td></tr>
+<tr><td>KBR Inc.</td><td>Assistant Risk Practitioner</td><td>Cumbria</td><td>2026-12-17</td></tr>
+<tr><td>Jabil Inc.</td><td>Fixed Asset Accountant / Консультант З Питань Обліку Основних Засобів</td><td>Uzhhorod</td><td>2026-12-17</td></tr>
+<tr><td>Deloitte</td><td>Risk and Controls Consulting – Internal Audit & Change - Summer Vacation Scheme - Manchester</td><td>Manchester</td><td>2026-12-17</td></tr>
+<tr><td>Deloitte</td><td>EEnterprise Applications Consulting - Human Capital - Summer Vacation Scheme - London</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>Leicestershire</td><td>2026-12-17</td></tr>
+<tr><td>TOMRA</td><td>Field Service Engineers - London</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Siemens AG</td><td>Outstation Technician - London</td><td>London City Of +2</td><td>2026-12-17</td></tr>
+<tr><td>SMT Nederland</td><td>Field Service Engineer - Road Equipment</td><td>South Of England</td><td>2026-12-17</td></tr>
+<tr><td>Arjo AB</td><td>West Region Uk, Field Based (g Rental Technician Bridgend Wale</td><td>Bridgend +2</td><td>2026-12-17</td></tr>
+<tr><td>Power Electronics</td><td>Field Service Technician / Uk</td><td>Gb</td><td>2026-12-17</td></tr>
+<tr><td>Alfa Laval</td><td>Field Service Engineer</td><td>Camberley +3</td><td>2026-12-17</td></tr>
+<tr><td>Husqvarna Forest and Garden</td><td>Field Technician - Scotland</td><td>Newton Aycliffe +1</td><td>2026-12-17</td></tr>
+<tr><td>Spire Healthcare</td><td>Stores Assistant</td><td>Methley Park</td><td>2026-12-17</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n135998)</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Jimmy Choo</td><td>Sales Associate, Bicester Village, Uk</td><td>Oxford</td><td>2026-12-17</td></tr>
+<tr><td>MANGO</td><td>Stockroom Assistant (32 Hours, Fix Term, Stratford)</td><td>Stratford +1</td><td>2026-12-17</td></tr>
+<tr><td>Spire Healthcare</td><td>Healthcare Assistant</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Nestlé SA</td><td>Executive Assistant To Sales Leadership Team</td><td>Crawley +2</td><td>2026-12-17</td></tr>
+<tr><td>Cadent Gas</td><td>Executive Assistant</td><td>North West</td><td>2026-12-17</td></tr>
+<tr><td>Christie's</td><td>Executive Assistant & Client Liaison</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Bupa UK</td><td>Healthcare Assistant - Level 3</td><td>Harley Street +1</td><td>2026-12-17</td></tr>
+<tr><td>Cushman & Wakefield</td><td>Facilities Coordinator</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Oxygen House Ltd</td><td>Facilities Coordinator</td><td>Exeter +1</td><td>2026-12-17</td></tr>
+<tr><td>SCOR</td><td>Executive Assistant - Sbs Ceo - Sbs (scor Business Solutions)</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>The Acorn Group</td><td>Facilities Coordinator</td><td>Bromley</td><td>2026-12-17</td></tr>
+<tr><td>Private Equity Insights</td><td>Corporate Finance Conference Volunteer</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>RecTech Media</td><td>Event Coordinator Volunteer</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Bmwramsey</td><td>Administration Assistant</td><td>Bournemouth</td><td>2026-12-17</td></tr>
+<tr><td>Man Group</td><td>Executive Assistant</td><td>London</td><td>2026-12-17</td></tr>
 </table>
