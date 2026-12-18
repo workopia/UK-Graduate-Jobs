@@ -11713,4 +11713,98 @@ _No archived roles yet._
 <tr><td>RecTech Media</td><td>Event Coordinator Volunteer</td><td>London</td><td>2026-12-17</td></tr>
 <tr><td>Bmwramsey</td><td>Administration Assistant</td><td>Bournemouth</td><td>2026-12-17</td></tr>
 <tr><td>Man Group</td><td>Executive Assistant</td><td>London</td><td>2026-12-17</td></tr>
+<tr><td>Motorola Solutions</td><td>Cybersecurity & Ai Analyst Intern - Intern Placement 12 Months - Summer 27</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Bosch Group</td><td>Undergraduate Placement Year 2027 Fleet & Field Administrator (internship)</td><td>Worcester +1</td><td>2026-12-18</td></tr>
+<tr><td>Apple</td><td>Internship - Character Animation With Neural Networks</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>The Coca-Cola Company</td><td>Coca-cola Ignite Intern, People & Culture</td><td>London +1</td><td>2026-12-18</td></tr>
+<tr><td>Ardian</td><td>Legal Intern - July 2027 / London</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>SAS</td><td>Customer Success Intern / Careerstart Internship Program 2027</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>SAS</td><td>Insurance Industry Consultant Intern/ Careerstart Internship Program 2027</td><td>Reading</td><td>2026-12-18</td></tr>
+<tr><td>Semtech</td><td>Product Engineer Internship</td><td>Bristol</td><td>2026-12-18</td></tr>
+<tr><td>IVC</td><td>Veterinary Internship - Neurology</td><td>Ringwood +1</td><td>2026-12-18</td></tr>
+<tr><td>IVC Evidensia</td><td>Veterinary Internship - Neurology</td><td>Ringwood</td><td>2026-12-18</td></tr>
+<tr><td>Verisk</td><td>2027 Summer Internship Program - Integration Analyst Intern</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>ARU Temps</td><td>ARU Winter Internship: Social Media and Content Co-ordinator Internship</td><td>Cambridge +1</td><td>2026-12-18</td></tr>
+<tr><td>ARU Temps</td><td>ARU Winter Internship: Reach for the Stars Internship</td><td>Chelmsford +1</td><td>2026-12-18</td></tr>
+<tr><td>Bosch Group</td><td>Undergraduate Placement Year 2027 – Finance & Controlling Intern</td><td>Worcester +1</td><td>2026-12-18</td></tr>
+<tr><td>M&G</td><td>Life Investment Office Internship</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>M&G Plc</td><td>Life Investment Office Internship</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Phillips Auctioneers LLC</td><td>Design Internship</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>JPMC</td><td>2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Internship</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Henkel</td><td>Future Ready Internships - Sales & eCommerce</td><td>Hemel Hempstead +1</td><td>2026-12-18</td></tr>
+<tr><td>Method, A GlobalLogic Company</td><td>Residency Internship Program - Design</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Clifford Chance</td><td>SPARK Intern</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Moody’s Corporation</td><td>Coastal Flood Modeling & Machine Learning Intern</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Branding Assistant Intern</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Baker Hughes</td><td>Intern – Gts Commercial Finance – 2026 (m/f/d)</td><td>United Kingdom</td><td>2026-12-18</td></tr>
+<tr><td>Leonardo Worldwide</td><td>Industrial Placement Test Software Engineer</td><td>Edinburgh</td><td>2026-12-18</td></tr>
+<tr><td>Leonardo Worldwide</td><td>Industrial Placement Software Engineer</td><td>Edinburgh</td><td>2026-12-18</td></tr>
+<tr><td>Leonardo Worldwide</td><td>Summer Placement Test Software Engineer</td><td>Edinburgh</td><td>2026-12-18</td></tr>
+<tr><td>Leonardo Worldwide</td><td>Summer Placement Software Engineer</td><td>Edinburgh</td><td>2026-12-18</td></tr>
+<tr><td>Leonardo Worldwide</td><td>Graduate Test Software Engineer</td><td>Edinburgh</td><td>2026-12-18</td></tr>
+<tr><td>Motorola Solutions</td><td>Software Engineer</td><td>Glasgow +1</td><td>2026-12-18</td></tr>
+<tr><td>Lloyds Banking Group</td><td>Backend Software Engineer (golang)</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Lloyds Banking Group</td><td>Technical Application Specialist - Mfa</td><td>Leeds +3</td><td>2026-12-18</td></tr>
+<tr><td>Citi</td><td>Fullstack Engineer (java/react)</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Citi</td><td>Legal Support Specialist – Technology, Intellectual Property & Data Privacy - Officer</td><td>Belfast +1</td><td>2026-12-18</td></tr>
+<tr><td>SAP SE</td><td>Forward Deployed Ai Engineer</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Citi</td><td>Ai Engineer - Vice President</td><td>London +1</td><td>2026-12-18</td></tr>
+<tr><td>Sainsbury's</td><td>Metadata & Data Quality Analyst</td><td>London +1</td><td>2026-12-18</td></tr>
+<tr><td>Wipro</td><td>DATA ANALYST L4(CONTRACT)</td><td>London +1</td><td>2026-12-18</td></tr>
+<tr><td>KBR Inc.</td><td>Reporting Analyst</td><td>Cumbria</td><td>2026-12-18</td></tr>
+<tr><td>UK Atomic Energy Authority</td><td>It Asset And Data Analyst</td><td>Abingdon +1</td><td>2026-12-18</td></tr>
+<tr><td>Shieldpay</td><td>It Operations &amp; Automation Engineer</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>IFS</td><td>Forward Deployed Ai Engineer</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Severn Trent</td><td>Data Management Analyst</td><td>Coventry +1</td><td>2026-12-18</td></tr>
+<tr><td>SILHRMS</td><td>Ict Engineer</td><td>Gb</td><td>2026-12-18</td></tr>
+<tr><td>Millennium Management</td><td>Data Operations Analyst - Systematic Trading</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>American Express</td><td>Campus - Internship Programme - Undergraduate - Staff Auditor - 2027 (uk - London)</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Man Group</td><td>Analyst, Market Data</td><td>London +1</td><td>2026-12-18</td></tr>
+<tr><td>it-generation.gov.ua</td><td>Бухгалтер</td><td>Kyiv</td><td>2026-12-18</td></tr>
+<tr><td>Canary Wharf Group</td><td>Compliance And Permit Officer</td><td>Canary Wharf +1</td><td>2026-12-18</td></tr>
+<tr><td>M&G</td><td>Business Data Analyst</td><td>Edinburgh +1</td><td>2026-12-18</td></tr>
+<tr><td>Thermo Fisher Scientific</td><td>Statutory Accountant (fully Qualified)</td><td>Glasgow</td><td>2026-12-18</td></tr>
+<tr><td>BNY Mellon</td><td>Associate, Fraud Detection/surveillance</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Swissport</td><td>Hr Compliance Administrator</td><td>Edinburgh +1</td><td>2026-12-18</td></tr>
+<tr><td>Nestle Ltd</td><td>Pec &amp; Reporting Accountant</td><td>Ukraine</td><td>2026-12-18</td></tr>
+<tr><td>Primark</td><td>Insight Analyst</td><td>Reading +1</td><td>2026-12-18</td></tr>
+<tr><td>DRW</td><td>Execution Trader - Commodities</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Moody's Corporation</td><td>Avp-investor Management</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Tussell Ltd</td><td>Revenue Operations Analyst</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>British Council</td><td>E+ Compliance Officer</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Avnet</td><td>Business Analyst</td><td>Leeds</td><td>2026-12-18</td></tr>
+<tr><td>Anglian Water</td><td>Sap Business Analyst</td><td>Huntingdon +1</td><td>2026-12-18</td></tr>
+<tr><td>Jobgether</td><td>Accountant - Payables</td><td>United Kingdom</td><td>2026-12-18</td></tr>
+<tr><td>The Bank of New York Mellon</td><td>Associate – Regulatory Reporting Production Accountant, Emea</td><td>Manchester +1</td><td>2026-12-18</td></tr>
+<tr><td>eClerx</td><td>Junior Product Analyst</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>InPost</td><td>Partner Operations Associate</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>AXA UK</td><td>Live Operations Analyst</td><td>Tunbridge Wells +1</td><td>2026-12-18</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>South Yorkshire</td><td>2026-12-18</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Service Engineer</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>PPD (Thermo Fisher) UK</td><td>Apprentice Maintenance Engineer</td><td>Paisley +1</td><td>2026-12-18</td></tr>
+<tr><td>Severn Trent</td><td>Maintenance Technician</td><td>Nottinghamshire</td><td>2026-12-18</td></tr>
+<tr><td>International Flavors & Fragrances</td><td>Maintenance Engineer</td><td>Beaminster</td><td>2026-12-18</td></tr>
+<tr><td>Ontic</td><td>Oe Technician</td><td>Manchester</td><td>2026-12-18</td></tr>
+<tr><td>Biffa Waste Services</td><td>Maintenance Technician - Mobile</td><td>Edinburgh +1</td><td>2026-12-18</td></tr>
+<tr><td>Encirc Ltd</td><td>Is Maintenance Fitter Elton, Cheshire, United Kingdom (incl. Northern Ireland) £42000 - £48500 Permanent Apply By 1 January, 2027 Posted On 2 December, 2026</td><td>Elton</td><td>2026-12-18</td></tr>
+<tr><td>Beckman Coulter</td><td>Field Service Engineer (northumbria)</td><td>Newcastle Upon Tyne +1</td><td>2026-12-18</td></tr>
+<tr><td>Selfridges Group</td><td>Sales Associate - Ralph Lauren Childrenswear London, United Kingdom Competitive Plus Benefits Permanent Apply By 30 December, 2026 Posted On 30 November, 2026</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Swissport</td><td>London Gatwick Cargo Warehouse Agent</td><td>London +1</td><td>2026-12-18</td></tr>
+<tr><td>current-positions</td><td>Pa To Executive Board</td><td>United Kingdom</td><td>2026-12-18</td></tr>
+<tr><td>Wolverine World Wide</td><td>Retail Store Assistant</td><td>Reading</td><td>2026-12-18</td></tr>
+<tr><td>SharkNinjaoperatingllc</td><td>Reverse Logistics Coordinator</td><td>Leeds +1</td><td>2026-12-18</td></tr>
+<tr><td>Trustpilot</td><td>Executive Assistant To Cco & Cpo (12 Month Ftc)</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>AWE (Atomic Weapons Est.)</td><td>Contract Specialist</td><td>Reading</td><td>2026-12-18</td></tr>
+<tr><td>EOSITS</td><td>Graduate Project Administrator</td><td>Banbridge +1</td><td>2026-12-18</td></tr>
+<tr><td>Octopus Australia</td><td>Executive Assistant</td><td>London +1</td><td>2026-12-18</td></tr>
+<tr><td>Circle Health Group</td><td>Healthcare Assistant</td><td>Park Hospital</td><td>2026-12-18</td></tr>
+<tr><td>Terex</td><td>Logistics Coordinator</td><td>Omagh</td><td>2026-12-18</td></tr>
+<tr><td>Hyperion Group</td><td>Project Administrator</td><td>Bristol +1</td><td>2026-12-18</td></tr>
+<tr><td>current-positions</td><td>Facilities Coordinator</td><td>United Kingdom</td><td>2026-12-18</td></tr>
+<tr><td>Pearson PLC</td><td>Associate, Administrative Support</td><td>Sheffield</td><td>2026-12-18</td></tr>
+<tr><td>Specsavers Optical Group Ltd</td><td>Customer Service Admin Assistant - Rustington</td><td>Brighton</td><td>2026-12-18</td></tr>
+<tr><td>The Blandford School</td><td>Data And Exams Administrative Assistant - The Blandford School</td><td>Blandford +1</td><td>2026-12-18</td></tr>
+<tr><td>Marks & Spencer Group</td><td>Design Admin Assistant Kidswear</td><td>United Kingdom</td><td>2026-12-18</td></tr>
+<tr><td>Amazon</td><td>Executive Assistant - Tax, International Stores Tax</td><td>London</td><td>2026-12-18</td></tr>
+<tr><td>Mountain Warehouse</td><td>Uk Sales Assistant (chain 3)</td><td>Tenby</td><td>2026-12-18</td></tr>
 </table>
