@@ -11807,4 +11807,69 @@ _No archived roles yet._
 <tr><td>Marks & Spencer Group</td><td>Design Admin Assistant Kidswear</td><td>United Kingdom</td><td>2026-12-18</td></tr>
 <tr><td>Amazon</td><td>Executive Assistant - Tax, International Stores Tax</td><td>London</td><td>2026-12-18</td></tr>
 <tr><td>Mountain Warehouse</td><td>Uk Sales Assistant (chain 3)</td><td>Tenby</td><td>2026-12-18</td></tr>
+<tr><td>Entrust</td><td>Applied Science Intern - London, Uk</td><td>London (Onfido)</td><td>2026-12-19</td></tr>
+<tr><td>G-Research</td><td>Machine Learning Engineer Internship</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>G-Research</td><td>HR Placement Year</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>G-Research</td><td>Natural Language Processing Internship</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Baker Hughes</td><td>Intern – Finance – 2027</td><td>Gb</td><td>2026-12-19</td></tr>
+<tr><td>BlackRock</td><td>2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Willis Towers Watson</td><td>2027 Level 3 Pensions Administration Apprenticeship Programme, Redhill</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>AUTODESK CONSTRUCTION CLOUD</td><td>Intern, Software Engineer</td><td>Cambridge</td><td>2026-12-19</td></tr>
+<tr><td>Identosphere</td><td>Software Engineer, New Grad - Query Engines</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>UK AI Security Institute</td><td>Software Engineer - Science Of Evaluation</td><td>London +1</td><td>2026-12-19</td></tr>
+<tr><td>Creditspring Ltd</td><td>Software Engineer, Loan Servicing</td><td>London +1</td><td>2026-12-19</td></tr>
+<tr><td>Magentus</td><td>It Support Engineer</td><td>Manchester +1</td><td>2026-12-19</td></tr>
+<tr><td>Trustly</td><td>Full-stack Engineer, Global Customer Experience</td><td>London +1</td><td>2026-12-19</td></tr>
+<tr><td>Roche Holding AG</td><td>Full-stack Software Engineer (scientific R&d & Ai)</td><td>Welwyn +1</td><td>2026-12-19</td></tr>
+<tr><td>Cancer Research UK</td><td>Software Engineer</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>AWE (Atomic Weapons Est.)</td><td>Independent Oversight Surveillance Analyst</td><td>Reading Area</td><td>2026-12-19</td></tr>
+<tr><td>Wise</td><td>Graduate Data Scientist</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>British American Tobacco Ltd</td><td>People Analytics Analyst (fixed Term)</td><td>London +1</td><td>2026-12-19</td></tr>
+<tr><td>Jobgether</td><td>Founding Engineer, Inference</td><td>United Kingdom</td><td>2026-12-19</td></tr>
+<tr><td>Jobgether</td><td>Founding Engineer, Speech Model Training</td><td>United Kingdom</td><td>2026-12-19</td></tr>
+<tr><td>Depop</td><td>Product Data Scientist (12 Month Ftc)</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Deloitte</td><td>Finance Transformation Consulting – Business Analyst - Industrial Placement - London</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Deloitte</td><td>Business Transformation Consulting - Supply Chain & Network Operations - Industrial Placement - London</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Deloitte</td><td>Business Transformation Consulting - Marketing & Commerce -Industrial Placement - London</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Deloitte</td><td>Finance Transformation Consulting – Business Analyst - Full Time Graduate - London</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Deloitte</td><td>Enterprise Applications Consulting - ServiceNow - Full Time Graduate - London</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Deloitte</td><td>Business Transformation Consulting - Supply Chain & Network Operations - Full Time Graduate - London</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Deloitte</td><td>Business Transformation Consulting - Marketing & Commerce - Full Time Graduate - London</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Deloitte</td><td>Actuarial - Capital Markets Group - Full Time Graduate - London</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Forvis Mazars</td><td>Audit - Public Sector - Graduate - London - September 2027</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Forvis Mazars</td><td>Audit - Mid Market - Graduate - Sutton - September 2027</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Funding Circle</td><td>Revenue Operations Analyst</td><td>London +1</td><td>2026-12-19</td></tr>
+<tr><td>Syngenta Group</td><td>Finance Services Accountant</td><td>Guildford +1</td><td>2026-12-19</td></tr>
+<tr><td>Morgan Stanley UK</td><td>Investment Banking Division - Consumer Retail Group - Associate</td><td>London +1</td><td>2026-12-19</td></tr>
+<tr><td>PRICEWATERHOUSECOOPERS</td><td>People Lifecycle Adviser - 12 Month Fixed Term Opportunity</td><td>Birmingham +1</td><td>2026-12-19</td></tr>
+<tr><td>Avisbudgetgroup</td><td>Revenue Management Analyst</td><td>Bracknell +2</td><td>2026-12-19</td></tr>
+<tr><td>RS Group</td><td>Group Finance Systems Accountant - Onestream</td><td>London +1</td><td>2026-12-19</td></tr>
+<tr><td>Wipro</td><td>Vulnerability Management Analyst</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Morrisons</td><td>Accountant - Gadbrook Manufacturing</td><td>Hilmore House</td><td>2026-12-19</td></tr>
+<tr><td>openwork</td><td>Business Analyst – 2plan</td><td>All Locations</td><td>2026-12-19</td></tr>
+<tr><td>Electronic Arts</td><td>Anti Cheat Operations Analyst</td><td>United Kingdom</td><td>2026-12-19</td></tr>
+<tr><td>Veolia UK</td><td>Compliance Coordinator</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>petsathomejobs</td><td>It Risk &amp; Controls Analyst</td><td>Handforth</td><td>2026-12-19</td></tr>
+<tr><td>PPD (Thermo Fisher) UK</td><td>Statutory Accountant (fully Qualified)</td><td>Paisley +1</td><td>2026-12-19</td></tr>
+<tr><td>Bank Pekao</td><td>Ekspert / Ekspertka Ds. Analiz Biznesowych I Raportowania</td><td>Wyszukiwanie Wed</td><td>2026-12-19</td></tr>
+<tr><td>Bank Pekao</td><td>Ekspert / Ekspertka Ds. Klientów Biznesowych</td><td>Wyszukiwanie +1</td><td>2026-12-19</td></tr>
+<tr><td>Deutsche Bank</td><td>Ceemea (emerging Markets) Investment Banking Associate</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Lookers Motor Group Limited</td><td>Divisional Accountant</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Sitel</td><td>Continuous Improvement Analyst</td><td>Newcastle Upon Tyne</td><td>2026-12-19</td></tr>
+<tr><td>Bupa UK</td><td>Msk Physiotherapist</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Bupa Group</td><td>Care Assistant - Part Time (hourly)</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Mars</td><td>Electrical & Controls Technician</td><td>Leicestershire</td><td>2026-12-19</td></tr>
+<tr><td>Lookers Motor Group Limited</td><td>Jaguar Landrover Mechanical Technician</td><td>Milton Keynes</td><td>2026-12-19</td></tr>
+<tr><td>Crown Holdings</td><td>Tool Care Technician</td><td>Botcherby</td><td>2026-12-19</td></tr>
+<tr><td>Veolia UK</td><td>Mechanical Technician</td><td>Mobile</td><td>2026-12-19</td></tr>
+<tr><td>KONE Corporation</td><td>Lift Service/call-out/repair Engineer</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Biffa Waste Services</td><td>Maintenance Engineer - Electrical</td><td>Great Blakenham</td><td>2026-12-19</td></tr>
+<tr><td>Lidl GB</td><td>Warehouse Maintenance Operative 1</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Boeing Defence United Kingdom Limited</td><td>Mro Avionic Technician - Middle Wallop</td><td>Middle Wallop</td><td>2026-12-19</td></tr>
+<tr><td>Lidl GB</td><td>Customer Assistant</td><td>Edinburgh</td><td>2026-12-19</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>UPS Healthcare - Marken</td><td>Cell And Gene Control Tower Logistics Coordinator</td><td>LONDON (FELTHAM) +1</td><td>2026-12-19</td></tr>
+<tr><td>Priory Group</td><td>Healthcare Assistant</td><td>Birmingham</td><td>2026-12-19</td></tr>
+<tr><td>Whg</td><td>Admin Assistant - Hse Hatherton Street, United Kingdom £27,122 - £28,836 Per Annum Permanent - Full Time Apply By 23 December, 2026 Posted On 9 December, 2026</td><td>Birmingham</td><td>2026-12-19</td></tr>
+<tr><td>ZS Associates Inc</td><td>Junior Executive Team Administrative Assistant - London</td><td>London</td><td>2026-12-19</td></tr>
 </table>
