@@ -11872,4 +11872,64 @@ _No archived roles yet._
 <tr><td>Priory Group</td><td>Healthcare Assistant</td><td>Birmingham</td><td>2026-12-19</td></tr>
 <tr><td>Whg</td><td>Admin Assistant - Hse Hatherton Street, United Kingdom £27,122 - £28,836 Per Annum Permanent - Full Time Apply By 23 December, 2026 Posted On 9 December, 2026</td><td>Birmingham</td><td>2026-12-19</td></tr>
 <tr><td>ZS Associates Inc</td><td>Junior Executive Team Administrative Assistant - London</td><td>London</td><td>2026-12-19</td></tr>
+<tr><td>Infraspeak</td><td>M&amp;a Intern</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>VANGUARD AUSTRALIA</td><td>Investment Management Internship</td><td>London +1</td><td>2026-12-20</td></tr>
+<tr><td>Apple</td><td>Internship - Applied Machine Learning - Developer Publications Intelligence</td><td>United Kingdom</td><td>2026-12-20</td></tr>
+<tr><td>Lloyds Banking Group</td><td>Digital & Technology Solutions Degree Apprenticeship - Manchester</td><td>Manchester</td><td>2026-12-20</td></tr>
+<tr><td>Leonardo Worldwide</td><td>Industrial Placement Sofware Engineer</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Sierra</td><td>Software Engineer, Agent (new Grad)</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Graphcore</td><td>Graduate Software Engineer, Analysis Tools 2027</td><td>Bristol</td><td>2026-12-20</td></tr>
+<tr><td>Graphcore</td><td>Graduate Software Engineer, Ai Compute Libraries & Performance 2027</td><td>Bristol</td><td>2026-12-20</td></tr>
+<tr><td>Graphcore</td><td>Graduate Software Engineer, Ai/ Ml Test Systems 2027</td><td>Bristol</td><td>2026-12-20</td></tr>
+<tr><td>Graphcore</td><td>Graduate Software Engineer, Frameworks 2027</td><td>Bristol</td><td>2026-12-20</td></tr>
+<tr><td>Experian</td><td>Software Engineer .net</td><td>Nottingham</td><td>2026-12-20</td></tr>
+<tr><td>Mercedes-Benz</td><td>Technical Support Specialist</td><td>Milton Keynes +1</td><td>2026-12-20</td></tr>
+<tr><td>Advanced Micro Devices (AMD)</td><td>Software Development Engineer 2</td><td>Cambridge</td><td>2026-12-20</td></tr>
+<tr><td>Bank Pekao</td><td>Specjalista / Specjalistka Ds. Wsparcia Technicznego Urządzeń Bankowych</td><td>Wyszukiwanie</td><td>2026-12-20</td></tr>
+<tr><td>Aberdeenplc</td><td>Technology Controls Assurance Analyst</td><td>Edinburgh +1</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Data Analyst Project Intern (tiktok Shop - User Product) - 2026 Start (bs/ms)</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Data Analyst Project Intern (tiktok Shop - Emea Data Science) - 2026 Start (bs/ms）</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Data Analyst Project Intern (tiktok Shop - Fmcg) - 2026 Start (bs/ms)</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Data Analyst Intern (tiktok-live) - 2027 Start</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Data Analysis & Insights Project Intern (tiktok Shop) - 2026 Start - 2027 Start</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>CGI</td><td>Technical Graduate - Data Analysis & Data Science 2027</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>CGI</td><td>Technical Graduate - Applied AI Engineering & Deployment 2027</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Jobgether</td><td>Artificial Intelligence Co-founder / Cpo</td><td>United Kingdom</td><td>2026-12-20</td></tr>
+<tr><td>Jobgether</td><td>(fde)/ Ai Solutions Engineer</td><td>United Kingdom</td><td>2026-12-20</td></tr>
+<tr><td>AXA UK</td><td>Associate Ai Engineer</td><td>13/F Vertical Square</td><td>2026-12-20</td></tr>
+<tr><td>TransUnion</td><td>Data & Product Governance Analyst</td><td>Leeds +1</td><td>2026-12-20</td></tr>
+<tr><td>iSoftStone</td><td>Data Analyst</td><td>Menlo Park +1</td><td>2026-12-20</td></tr>
+<tr><td>MUFG</td><td>2027 MUFG UK Summer Analyst Programme: Global Markets – Markets Engineering</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Business Analytics Project Intern (tiktok Shop) - 2026 Start (bs/ms)</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>TikTok</td><td>Business Analytics Project Intern (tiktok Shop) - 2026 Start</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Rolls-Royce</td><td>Audit and Regulatory Compliance Engineer</td><td>Bristol +1</td><td>2026-12-20</td></tr>
+<tr><td>Computershare</td><td>Vulnerability Remediation Management Analyst</td><td>Edinburgh +1</td><td>2026-12-20</td></tr>
+<tr><td>Computershare UK</td><td>Vulnerability Remediation Management Analyst</td><td>Edinburgh +1</td><td>2026-12-20</td></tr>
+<tr><td>Nomura International PLC</td><td>Fixed Income Trade Surveillance Analyst (6 Months Contract)</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Axis Capital</td><td>Syndicate Capital Actuary</td><td>London +1</td><td>2026-12-20</td></tr>
+<tr><td>Barclays Bank PLC</td><td>Credit Risk Strategy Analyst</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Millennium Management</td><td>Execution Quant Analyst - Commodities</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Funding Circle</td><td>Fraud Analyst</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>ICON Strategic Solutions</td><td>Clinical Research Associate</td><td>UK</td><td>2026-12-20</td></tr>
+<tr><td>Radfield Home Care</td><td>Female Care Assistant - Evening</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>BMI Healthcare (Circle)</td><td>Registered Nurse - Pre-assessment (bank)</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Bupa Group</td><td>Care Assistant - Bank</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Michelin Group</td><td>Field Service Provider & Tyre Operations Specialist – Southeast</td><td>Northfleet</td><td>2026-12-20</td></tr>
+<tr><td>Travelodge Hotels Limited</td><td>Maintenance Engineer</td><td>Exeter +1</td><td>2026-12-20</td></tr>
+<tr><td>ABB Inc</td><td>Field Service Engineer</td><td>Stockport +1</td><td>2026-12-20</td></tr>
+<tr><td>Priory Group</td><td>Maintenance Assistant</td><td>Folkestone +2</td><td>2026-12-20</td></tr>
+<tr><td>Amey Ltd</td><td>Maintenance Technician</td><td>Cumbernauld +2</td><td>2026-12-20</td></tr>
+<tr><td>Amazon</td><td>Reliability Maintenance Engineering Technician, AMZL</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Sainsbury's</td><td>Customer Assistant</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Lowes Companies Inc</td><td>Warehouse Part Time Days</td><td>Yukon</td><td>2026-12-20</td></tr>
+<tr><td>Coach (Tapestry, Inc.)</td><td>Sales Associate</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Coca-Cola Europacific Partners</td><td>Merchandiser, Field Sales - City, Soho & Holborn</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>American Express</td><td>Administration Assistant - Uk Aml Operations Team</td><td>Brighton</td><td>2026-12-20</td></tr>
+<tr><td>Manchester City Council</td><td>Ehcp Assistant</td><td>Manchester +1</td><td>2026-12-20</td></tr>
+<tr><td>Willis Towers Watson</td><td>Global Marketing Coordinator</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>WTW (Willis Towers Watson)</td><td>Global Marketing Coordinator</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>Securitas Group</td><td>Security Systems Specialist</td><td>Central London</td><td>2026-12-20</td></tr>
+<tr><td>JL</td><td>Facilities Management Coordinator</td><td>Burton On Trent</td><td>2026-12-20</td></tr>
+<tr><td>Deverell Smith Ltd</td><td>Team Assistant/EA</td><td>London</td><td>2026-12-20</td></tr>
 </table>
