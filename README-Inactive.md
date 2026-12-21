@@ -11932,4 +11932,18 @@ _No archived roles yet._
 <tr><td>Securitas Group</td><td>Security Systems Specialist</td><td>Central London</td><td>2026-12-20</td></tr>
 <tr><td>JL</td><td>Facilities Management Coordinator</td><td>Burton On Trent</td><td>2026-12-20</td></tr>
 <tr><td>Deverell Smith Ltd</td><td>Team Assistant/EA</td><td>London</td><td>2026-12-20</td></tr>
+<tr><td>STMicroelectronics</td><td>Digital Internship</td><td>Edinburgh +1</td><td>2026-12-21</td></tr>
+<tr><td>lactalisexperience</td><td>Sensory Intern (12 Months)</td><td>London +1</td><td>2026-12-21</td></tr>
+<tr><td>JPMorgan Chase</td><td>2027 – Equity Research – Off-cycle Internship Program – London (march-may)</td><td>London</td><td>2026-12-21</td></tr>
+<tr><td>Intropic</td><td>Equity L/s Client & Growth Intern</td><td>London</td><td>2026-12-21</td></tr>
+<tr><td>Leonardo UK Ltd</td><td>Summer Placement Test Software Engineer</td><td>Edinburgh</td><td>2026-12-21</td></tr>
+<tr><td>Leonardo UK Ltd</td><td>Graduate Test Software Engineer</td><td>Edinburgh</td><td>2026-12-21</td></tr>
+<tr><td>Industrial Inkjet Ltd</td><td>Graduate Technical Specialist</td><td>Swavesey</td><td>2026-12-21</td></tr>
+<tr><td>Citi Handlowy</td><td>Functions - Internal Audit, Summer Analyst - London, 2027</td><td>London</td><td>2026-12-21</td></tr>
+<tr><td>Altana Wealth</td><td>Internship - Credit Analyst - Hedge Fund</td><td>London</td><td>2026-12-21</td></tr>
+<tr><td>4C Associates</td><td>Consulting Analyst - 12 Month Placement 2027</td><td>London</td><td>2026-12-21</td></tr>
+<tr><td>Arcadis</td><td>Graduate Facilities Management Consultant</td><td>London</td><td>2026-12-21</td></tr>
+<tr><td>Avante Care & Support</td><td>Community Home Care Assistant - Evenings / Nights Bexley (belvedere Bexleyheath, United Kingdom £14.30 - £16.00 Relief/ Bank/ Casual Apply By 21 November, 2026 Posted On 22 October, 2026</td><td>London</td><td>2026-12-21</td></tr>
+<tr><td>Severn Trent Plc</td><td>Maintenance Technician - Single</td><td>Shropshire +2</td><td>2026-12-21</td></tr>
+<tr><td>Sainsbury’s</td><td>Customer Assistant</td><td>London</td><td>2026-12-21</td></tr>
 </table>

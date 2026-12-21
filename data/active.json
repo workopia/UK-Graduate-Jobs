@@ -1,7 +1,31 @@
 {
- "asOf": "2026-12-20",
- "count": 874,
+ "asOf": "2026-12-21",
+ "count": 866,
  "jobs": {
+  "eebcc9f63782349d3a127b8e037e5c82": {
+   "id": "eebcc9f63782349d3a127b8e037e5c82",
+   "company": "Neubauer Artists",
+   "role": "Intern, Img Licensing (corporate Brands)",
+   "location": "London"
+  },
+  "7ba2b0aab575ca4d8ff63c1a734bae3e": {
+   "id": "7ba2b0aab575ca4d8ff63c1a734bae3e",
+   "company": "Neubauer Artists",
+   "role": "Intern, Img Licensing (gaming & Entertainment)",
+   "location": "London"
+  },
+  "62ebf896e27b76b9e72cd5af93a033bb": {
+   "id": "62ebf896e27b76b9e72cd5af93a033bb",
+   "company": "Neubauer Artists",
+   "role": "Intern, Img Licensing (location-based Entertainment)",
+   "location": "London"
+  },
+  "3cec50ed3add2f98ed60f09463741c44": {
+   "id": "3cec50ed3add2f98ed60f09463741c44",
+   "company": "Neubauer Artists",
+   "role": "Intern, Tennis & Golf",
+   "location": "London"
+  },
   "be228daf27a66798b5da88ef22770ffe": {
    "id": "be228daf27a66798b5da88ef22770ffe",
    "company": "The Wall Group",
@@ -456,30 +480,6 @@
    "id": "60ecc599f531f7c5bffc11196f7b4e8d",
    "company": "Visa",
    "role": "Government Affairs Intern",
-   "location": "London"
-  },
-  "f8ec66bf118f8fbb06861731313b1251": {
-   "id": "f8ec66bf118f8fbb06861731313b1251",
-   "company": "STMicroelectronics",
-   "role": "Digital Internship",
-   "location": "Edinburgh +1"
-  },
-  "588318cb63101814b647eb7491ffca17": {
-   "id": "588318cb63101814b647eb7491ffca17",
-   "company": "lactalisexperience",
-   "role": "Sensory Intern (12 Months)",
-   "location": "London +1"
-  },
-  "be04950b0c0f175ab1c37605f3dc3829": {
-   "id": "be04950b0c0f175ab1c37605f3dc3829",
-   "company": "JPMorgan Chase",
-   "role": "2027 – Equity Research – Off-cycle Internship Program – London (march-may)",
-   "location": "London"
-  },
-  "9327903bce394259d49a5703b1ba5aea": {
-   "id": "9327903bce394259d49a5703b1ba5aea",
-   "company": "Intropic",
-   "role": "Equity L/s Client & Growth Intern",
    "location": "London"
   },
   "30bd72ff915347e9b805b706cdbd9baa": {
@@ -1088,12 +1088,6 @@
    "role": "Software Engineer - Student Placement (ulster University Only)",
    "location": "Belfast"
   },
-  "targetjobs:1af088fe-528a-4667-a473-8013eef6323d": {
-   "id": "targetjobs:1af088fe-528a-4667-a473-8013eef6323d",
-   "company": "Leonardo UK Ltd",
-   "role": "Summer Placement Test Software Engineer",
-   "location": "Edinburgh"
-  },
   "7528c06e55529b71d1e89e63a10c2b8a": {
    "id": "7528c06e55529b71d1e89e63a10c2b8a",
    "company": "Ciena Corporation",
@@ -1214,17 +1208,11 @@
    "role": "Software Engineer I (new Grad 2027) - Instruments Team",
    "location": "London"
   },
-  "targetjobs:982fa5ac-b63c-45df-b061-bb8d58bde4a5": {
-   "id": "targetjobs:982fa5ac-b63c-45df-b061-bb8d58bde4a5",
-   "company": "Leonardo UK Ltd",
-   "role": "Graduate Test Software Engineer",
-   "location": "Edinburgh"
-  },
-  "targetjobs:a7e0a873-17ba-45c6-9e82-021681d094e8": {
-   "id": "targetjobs:a7e0a873-17ba-45c6-9e82-021681d094e8",
-   "company": "Industrial Inkjet Ltd",
-   "role": "Graduate Technical Specialist",
-   "location": "Swavesey"
+  "f42ed0e9a558868c9be20dc7ec223de4": {
+   "id": "f42ed0e9a558868c9be20dc7ec223de4",
+   "company": "G-Research",
+   "role": "Contract Software Engineer &#8211; TAG",
+   "location": "London"
   },
   "d469e2102305c189a1e48f0e342009b0": {
    "id": "d469e2102305c189a1e48f0e342009b0",
@@ -1261,12 +1249,6 @@
    "company": "The Boeing Company",
    "role": "Software Engineer",
    "location": "Bristol"
-  },
-  "f42ed0e9a558868c9be20dc7ec223de4": {
-   "id": "f42ed0e9a558868c9be20dc7ec223de4",
-   "company": "G-Research",
-   "role": "Contract Software Engineer &#8211; TAG",
-   "location": "London"
   },
   "3d51ce93e68daf1b1ff871a06820fb32": {
    "id": "3d51ce93e68daf1b1ff871a06820fb32",
@@ -2630,24 +2612,6 @@
    "role": "Mba Equity Investment Analyst Summer Associate (europe)",
    "location": "London"
   },
-  "6b36e9a3b21431212097aaaecaa5004a": {
-   "id": "6b36e9a3b21431212097aaaecaa5004a",
-   "company": "Citi Handlowy",
-   "role": "Functions - Internal Audit, Summer Analyst - London, 2027",
-   "location": "London"
-  },
-  "targetjobs:01b4c4cd-6e4d-4393-b10a-1f89f949ab04": {
-   "id": "targetjobs:01b4c4cd-6e4d-4393-b10a-1f89f949ab04",
-   "company": "Altana Wealth",
-   "role": "Internship - Credit Analyst - Hedge Fund",
-   "location": "London"
-  },
-  "targetjobs:d318047c-dbfa-452e-98a9-1c37fa4c8ff1": {
-   "id": "targetjobs:d318047c-dbfa-452e-98a9-1c37fa4c8ff1",
-   "company": "4C Associates",
-   "role": "Consulting Analyst - 12 Month Placement 2027",
-   "location": "London"
-  },
   "d2e0c0040474b1d93a24af7f0510e0bd": {
    "id": "d2e0c0040474b1d93a24af7f0510e0bd",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -2863,12 +2827,6 @@
    "company": "Royal London",
    "role": "Senior Actuarial Trainee (bpa)",
    "location": "Alderley Edge"
-  },
-  "targetjobs:a610aa62-bffe-4a2d-802d-4c665c23b8a4": {
-   "id": "targetjobs:a610aa62-bffe-4a2d-802d-4c665c23b8a4",
-   "company": "Arcadis",
-   "role": "Graduate Facilities Management Consultant",
-   "location": "London"
   },
   "c4ef2f50712bd89ae3a8961c27b95504": {
    "id": "c4ef2f50712bd89ae3a8961c27b95504",
@@ -3800,11 +3758,11 @@
    "role": "Care Assistant",
    "location": "London"
   },
-  "eb69f4e9b1029d2ad99b1b80cdad87fa": {
-   "id": "eb69f4e9b1029d2ad99b1b80cdad87fa",
-   "company": "Avante Care & Support",
-   "role": "Community Home Care Assistant - Evenings / Nights Bexley (belvedere Bexleyheath, United Kingdom £14.30 - £16.00 Relief/ Bank/ Casual Apply By 21 November, 2026 Posted On 22 October, 2026",
-   "location": "London"
+  "babb93dabf113bcca785eed7c1edb66a": {
+   "id": "babb93dabf113bcca785eed7c1edb66a",
+   "company": "Amey Ltd",
+   "role": "Field Engineer 1",
+   "location": "Wainscott +4"
   },
   "7d3c83228c78df915de80bc7007e6e12": {
    "id": "7d3c83228c78df915de80bc7007e6e12",
@@ -4280,11 +4238,11 @@
    "role": "Maintenance Technician (electrical)",
    "location": "Conwy"
   },
-  "74808d5cfefc7fb02345ecadbe0ebebf": {
-   "id": "74808d5cfefc7fb02345ecadbe0ebebf",
-   "company": "Severn Trent Plc",
-   "role": "Maintenance Technician - Single",
-   "location": "Shropshire +2"
+  "04414695086c3a7b0d2c055806b89081": {
+   "id": "04414695086c3a7b0d2c055806b89081",
+   "company": "Sainsbury's",
+   "role": "Customer Assistant",
+   "location": "Oxford"
   },
   "993f996255d2e8bb0ebced5575b4323b": {
    "id": "993f996255d2e8bb0ebced5575b4323b",
@@ -4296,12 +4254,6 @@
    "id": "3241ef296d292d8b4ad5732672da4fa3",
    "company": "Bupa UK",
    "role": "Customer Support Assistant",
-   "location": "London"
-  },
-  "fccf3fbec409445a896c64ce3ab24d46": {
-   "id": "fccf3fbec409445a896c64ce3ab24d46",
-   "company": "Sainsbury’s",
-   "role": "Customer Assistant",
    "location": "London"
   },
   "4d64aedf4a1ea4f6b73394445024018c": {
