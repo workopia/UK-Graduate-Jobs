@@ -11946,4 +11946,46 @@ _No archived roles yet._
 <tr><td>Avante Care & Support</td><td>Community Home Care Assistant - Evenings / Nights Bexley (belvedere Bexleyheath, United Kingdom £14.30 - £16.00 Relief/ Bank/ Casual Apply By 21 November, 2026 Posted On 22 October, 2026</td><td>London</td><td>2026-12-21</td></tr>
 <tr><td>Severn Trent Plc</td><td>Maintenance Technician - Single</td><td>Shropshire +2</td><td>2026-12-21</td></tr>
 <tr><td>Sainsbury’s</td><td>Customer Assistant</td><td>London</td><td>2026-12-21</td></tr>
+<tr><td>University Of Lincoln</td><td>Graduate Project Officer Internship</td><td>Lincoln +1</td><td>2026-12-22</td></tr>
+<tr><td>Airbus</td><td>(HR/Business) Learning & Development Placement (12.5 months)</td><td>Broughton</td><td>2026-12-22</td></tr>
+<tr><td>Susquehanna International Group</td><td>Quantitative Strategy Developer Internship: Summer 2027</td><td>Dublin +1</td><td>2026-12-22</td></tr>
+<tr><td>Susquehanna International Group</td><td>Quantitative Trading Internship: Summer 2027</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Industrial Light & Magic</td><td>Undergraduate Technology Intern</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Pai Partners</td><td>UK Investment Team internship</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Geniant</td><td>Design Internship</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Microsoft</td><td>AI for Science Internship - AI for biomolecular modelling and simulation</td><td>Berlin +1</td><td>2026-12-22</td></tr>
+<tr><td>Allianz Global Investors</td><td>Intern - Infrastructure Direct</td><td>London +1</td><td>2026-12-22</td></tr>
+<tr><td>Institute of Strategic Dialogue</td><td>Information Operations Intern (uk)</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Ardian</td><td>Secondaries & Primaries Intern - March 2027 / London</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Visa</td><td>Government Affairs Intern</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Wise</td><td>Software Engineer - Gbp</td><td>Tallinn</td><td>2026-12-22</td></tr>
+<tr><td>Qualcomm Technologies International Ltd</td><td>Software Engineer - Qualcomm - Cambridge, Uk</td><td>Cambridge</td><td>2026-12-22</td></tr>
+<tr><td>Hermès</td><td>It Helpdesk Engineer - 18-month Ftc</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Meta</td><td>Research Engineer, Monetization Genai</td><td>London +1</td><td>2026-12-22</td></tr>
+<tr><td>GSK plc</td><td>Ai/ml Engineer, Responsible Ai - Biological Foundation Models</td><td>London +1</td><td>2026-12-22</td></tr>
+<tr><td>GSK plc</td><td>Ai/ml Engineer, Responsible Ai - Causal Deep Learning</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Marsh & McLennan Companies Inc</td><td>Marsh Actuarial Intern 2027</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Capital Partners Mortgage LLC</td><td>Mba Equity Investment Analyst Summer Associate (europe)</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Mace Group</td><td>Chartered Building Surveyor (consultancy)</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Tesco</td><td>Associate-group Excise & Custom</td><td>Bengaluru +1</td><td>2026-12-22</td></tr>
+<tr><td>Standard Life (Phoenix Group)</td><td>Prt Post-transaction Pricing (ptp) Actuary</td><td>London +1</td><td>2026-12-22</td></tr>
+<tr><td>Standard Life (Phoenix Group)</td><td>Pension Risk Transfer (prt) Deal Team Actuary</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Standard Life (Phoenix Group)</td><td>Pension Risk Transfer (prt) Business Development Analyst</td><td>London +1</td><td>2026-12-22</td></tr>
+<tr><td>HCRG Care Group</td><td>Healthcare Assistant Dartford, United Kingdom £25500 Permanent - Full Time Apply By 8 November, 2026 Posted On 23 October, 2026</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Bupa</td><td>Care Assistant</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Greystar Australia Property Manager</td><td>Maintenance Technician</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>West Sussex</td><td>2026-12-22</td></tr>
+<tr><td>Danish Crown UK</td><td>Maintenance Engineer (multi-skilled)</td><td>Bugle</td><td>2026-12-22</td></tr>
+<tr><td>Leadec HoldingBV & Co</td><td>Młodszy Automatyk Utrzymania Ruchu (k/m), Gliwice</td><td>Gliwice</td><td>2026-12-22</td></tr>
+<tr><td>Astreya</td><td>Field Technician Ii</td><td>London +1</td><td>2026-12-22</td></tr>
+<tr><td>Greystar Australia Pty Ltd</td><td>Maintenance Technician</td><td>Chapter Lewisham</td><td>2026-12-22</td></tr>
+<tr><td>Dŵr Cymru Welsh Water</td><td>Maintenance Technician (electrical)</td><td>Conwy</td><td>2026-12-22</td></tr>
+<tr><td>Lidl GB</td><td>Customer Assistant</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>Floor & Decor</td><td>Warehouse Associate</td><td>Tukwila</td><td>2026-12-22</td></tr>
+<tr><td>Lowes Companies Inc</td><td>Warehouse Part Time Overnight</td><td>Yukon</td><td>2026-12-22</td></tr>
+<tr><td>United Media</td><td>Event Coordinator Volunteer</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>RecTech Media</td><td>Corporate Finance Event Volunteer</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>RecTech Media</td><td>Private Equity Investor Relations Event Volunteer</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>RecTech Media</td><td>Corporate Finance Conference Volunteer</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>RecTech Media</td><td>Management Consulting Event Volunteer</td><td>London</td><td>2026-12-22</td></tr>
 </table>

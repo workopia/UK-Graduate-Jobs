@@ -1,7 +1,79 @@
 {
- "asOf": "2026-12-21",
- "count": 866,
+ "asOf": "2026-12-22",
+ "count": 864,
  "jobs": {
+  "f6b3215cec938d1dcd75b0d9060b916b": {
+   "id": "f6b3215cec938d1dcd75b0d9060b916b",
+   "company": "Travelport",
+   "role": "Sales Enablement Intern",
+   "location": "Langley"
+  },
+  "0e128f57a7a8803f58efb3c19f18ac2e": {
+   "id": "0e128f57a7a8803f58efb3c19f18ac2e",
+   "company": "Travelport",
+   "role": "Product Intern",
+   "location": "Langley"
+  },
+  "2c22d0f655f548081df70bb863c278b8": {
+   "id": "2c22d0f655f548081df70bb863c278b8",
+   "company": "Travelport",
+   "role": "Financial Planning& Reporting Intern",
+   "location": "Langley"
+  },
+  "930089a3e0180444ebe109e6b4d02f43": {
+   "id": "930089a3e0180444ebe109e6b4d02f43",
+   "company": "Travelport",
+   "role": "Tax Intern",
+   "location": "Langley +1"
+  },
+  "9599eccbc6681cded3c5b416405be944": {
+   "id": "9599eccbc6681cded3c5b416405be944",
+   "company": "Travelport",
+   "role": "Cloud Platform Intern",
+   "location": "Heathrow"
+  },
+  "8b6b3086416edcfc6c9987cac533da52": {
+   "id": "8b6b3086416edcfc6c9987cac533da52",
+   "company": "Travelport",
+   "role": "Analytics Intern",
+   "location": "Langley"
+  },
+  "6ffc78e7c1b985e186527758183f8ef9": {
+   "id": "6ffc78e7c1b985e186527758183f8ef9",
+   "company": "Oracle Autonomous Data Warehouse",
+   "role": "Oracle Heath Business Support Intern",
+   "location": "London +1"
+  },
+  "a7bb55649e9ad68997aca0ece2fb5598": {
+   "id": "a7bb55649e9ad68997aca0ece2fb5598",
+   "company": "Oracle Autonomous Data Warehouse",
+   "role": "Cloud Service Centre Site Reliability Developer Intern",
+   "location": "Reading +1"
+  },
+  "2a46da9dfc78a091eceff40dd51a2b79": {
+   "id": "2a46da9dfc78a091eceff40dd51a2b79",
+   "company": "Oracle Autonomous Data Warehouse",
+   "role": "Strategy & Operations Intern",
+   "location": "London +1"
+  },
+  "0efe203ec33d9ce0c56db6870de49924": {
+   "id": "0efe203ec33d9ce0c56db6870de49924",
+   "company": "Oracle Autonomous Data Warehouse",
+   "role": "Customer Success Services Delivery Intern",
+   "location": "London +1"
+  },
+  "9fcfeb76bdad50b2bba16f101400fb2f": {
+   "id": "9fcfeb76bdad50b2bba16f101400fb2f",
+   "company": "Oracle Autonomous Data Warehouse",
+   "role": "Account Cloud Engineer (ace) Intern",
+   "location": "London"
+  },
+  "cd67a469ef771e4a5170ee118616140c": {
+   "id": "cd67a469ef771e4a5170ee118616140c",
+   "company": "Oracle Autonomous Data Warehouse",
+   "role": "Business Operations Analyst Intern",
+   "location": "Reading"
+  },
   "eebcc9f63782349d3a127b8e037e5c82": {
    "id": "eebcc9f63782349d3a127b8e037e5c82",
    "company": "Neubauer Artists",
@@ -409,78 +481,6 @@
    "company": "University Of Lincoln",
    "role": "Graduate Infrastructure Analyst Intern",
    "location": "Lincoln"
-  },
-  "targetjobs:b5a7aae1-867c-4055-91c4-8adb911728cc": {
-   "id": "targetjobs:b5a7aae1-867c-4055-91c4-8adb911728cc",
-   "company": "University Of Lincoln",
-   "role": "Graduate Project Officer Internship",
-   "location": "Lincoln +1"
-  },
-  "targetjobs:9c0f0db8-da74-4335-b248-3f8012aaa1bb": {
-   "id": "targetjobs:9c0f0db8-da74-4335-b248-3f8012aaa1bb",
-   "company": "Airbus",
-   "role": "(HR/Business) Learning & Development Placement (12.5 months)",
-   "location": "Broughton"
-  },
-  "targetjobs:002bb434-9127-4b82-ad48-6e4df2ecfeac": {
-   "id": "targetjobs:002bb434-9127-4b82-ad48-6e4df2ecfeac",
-   "company": "Susquehanna International Group",
-   "role": "Quantitative Strategy Developer Internship: Summer 2027",
-   "location": "Dublin +1"
-  },
-  "targetjobs:01e1c576-2325-48dd-8fff-8312f6705f94": {
-   "id": "targetjobs:01e1c576-2325-48dd-8fff-8312f6705f94",
-   "company": "Susquehanna International Group",
-   "role": "Quantitative Trading Internship: Summer 2027",
-   "location": "London"
-  },
-  "targetjobs:ce406cde-7518-4e75-b94d-9d183066f5ac": {
-   "id": "targetjobs:ce406cde-7518-4e75-b94d-9d183066f5ac",
-   "company": "Industrial Light & Magic",
-   "role": "Undergraduate Technology Intern",
-   "location": "London"
-  },
-  "targetjobs:14220fba-c330-477b-aa71-8dbee31a5933": {
-   "id": "targetjobs:14220fba-c330-477b-aa71-8dbee31a5933",
-   "company": "Pai Partners",
-   "role": "UK Investment Team internship",
-   "location": "London"
-  },
-  "targetjobs:69422714-0c56-4729-9fb0-7c491494e4ff": {
-   "id": "targetjobs:69422714-0c56-4729-9fb0-7c491494e4ff",
-   "company": "Geniant",
-   "role": "Design Internship",
-   "location": "London"
-  },
-  "targetjobs:b77a668d-ea61-4353-9cdb-f77e80025ad8": {
-   "id": "targetjobs:b77a668d-ea61-4353-9cdb-f77e80025ad8",
-   "company": "Microsoft",
-   "role": "AI for Science Internship - AI for biomolecular modelling and simulation",
-   "location": "Berlin +1"
-  },
-  "f78e90455ad345061789f10f91baaeb6": {
-   "id": "f78e90455ad345061789f10f91baaeb6",
-   "company": "Allianz Global Investors",
-   "role": "Intern - Infrastructure Direct",
-   "location": "London +1"
-  },
-  "35d90fff7a3cdf2210d320f36dbcef43": {
-   "id": "35d90fff7a3cdf2210d320f36dbcef43",
-   "company": "Institute of Strategic Dialogue",
-   "role": "Information Operations Intern (uk)",
-   "location": "London"
-  },
-  "fd2cbe2220011375173d43596242bed0": {
-   "id": "fd2cbe2220011375173d43596242bed0",
-   "company": "Ardian",
-   "role": "Secondaries & Primaries Intern - March 2027 / London",
-   "location": "London"
-  },
-  "60ecc599f531f7c5bffc11196f7b4e8d": {
-   "id": "60ecc599f531f7c5bffc11196f7b4e8d",
-   "company": "Visa",
-   "role": "Government Affairs Intern",
-   "location": "London"
   },
   "30bd72ff915347e9b805b706cdbd9baa": {
    "id": "30bd72ff915347e9b805b706cdbd9baa",
@@ -974,6 +974,18 @@
    "role": "Audit - Public Sector - School Leaver - London - September 2027",
    "location": "London"
   },
+  "cfd93999178df1f509dbc7f8bc2c1133": {
+   "id": "cfd93999178df1f509dbc7f8bc2c1133",
+   "company": "Motorola Solutions",
+   "role": "Front End Software Engineer - Intern Placement 12 Months - Summer 27",
+   "location": "Glasgow +1"
+  },
+  "5af8df13c3089f40bad0e618fd4cb8da": {
+   "id": "5af8df13c3089f40bad0e618fd4cb8da",
+   "company": "Avigilon",
+   "role": "Intern Front End Software Engineer",
+   "location": "Glasgow +1"
+  },
   "targetjobs:9aa86d96-e15c-4cb7-846f-5bac964f7d00": {
    "id": "targetjobs:9aa86d96-e15c-4cb7-846f-5bac964f7d00",
    "company": "Leonardo UK Ltd",
@@ -1206,6 +1218,24 @@
    "id": "0de245e15304c7c36e4419f6d07e8e54",
    "company": "Affirm Payments",
    "role": "Software Engineer I (new Grad 2027) - Instruments Team",
+   "location": "London"
+  },
+  "65e5d2b04a0370cd76f142b88fdeecc6": {
+   "id": "65e5d2b04a0370cd76f142b88fdeecc6",
+   "company": "Superdrug",
+   "role": "Digital Support Analyst",
+   "location": "Croydon +1"
+  },
+  "9a94fb45e65ae593b3175a17678c3b5f": {
+   "id": "9a94fb45e65ae593b3175a17678c3b5f",
+   "company": "World Fuel",
+   "role": "Aviation Trip Support Specialist",
+   "location": "London Stansted Airport"
+  },
+  "f6145f69df4c152846412a8c4b0f65fa": {
+   "id": "f6145f69df4c152846412a8c4b0f65fa",
+   "company": "Millennium Management",
+   "role": "Software Engineer",
    "location": "London"
   },
   "f42ed0e9a558868c9be20dc7ec223de4": {
@@ -1670,24 +1700,6 @@
    "role": "Work From Home - Part-time Coverage Support Specialist",
    "location": "Waukesha"
   },
-  "71bb82be1b2affa1833d72bde2bec294": {
-   "id": "71bb82be1b2affa1833d72bde2bec294",
-   "company": "Wise",
-   "role": "Software Engineer - Gbp",
-   "location": "Tallinn"
-  },
-  "3d4e9b287e925e884f7db05334616d4d": {
-   "id": "3d4e9b287e925e884f7db05334616d4d",
-   "company": "Qualcomm Technologies International Ltd",
-   "role": "Software Engineer - Qualcomm - Cambridge, Uk",
-   "location": "Cambridge"
-  },
-  "06afcf07a6874c7da3efad057d2f9e75": {
-   "id": "06afcf07a6874c7da3efad057d2f9e75",
-   "company": "Hermès",
-   "role": "It Helpdesk Engineer - 18-month Ftc",
-   "location": "London"
-  },
   "targetjobs:9ec978ce-2b86-4828-91e6-50b61f9e9bee": {
    "id": "targetjobs:9ec978ce-2b86-4828-91e6-50b61f9e9bee",
    "company": "Cantor Fitzgerald",
@@ -1854,6 +1866,24 @@
    "id": "targetjobs:949849d5-a08b-4833-bd28-7586ea35da68",
    "company": "Wise Australia Investments",
    "role": "Graduate Data Scientist",
+   "location": "London"
+  },
+  "cd9c4babd254803b8a279f500442aacf": {
+   "id": "cd9c4babd254803b8a279f500442aacf",
+   "company": "Bankstcharles",
+   "role": "Data Scientist – Wealth Management",
+   "location": "London"
+  },
+  "018699ce37804779c1aa72222e7b3ff6": {
+   "id": "018699ce37804779c1aa72222e7b3ff6",
+   "company": "Jobgether",
+   "role": "Search & Ml Data Scientist",
+   "location": "United Kingdom"
+  },
+  "150f340feed83b83e9f853a6811f0dd2": {
+   "id": "150f340feed83b83e9f853a6811f0dd2",
+   "company": "FDM Group",
+   "role": "Data Scientist – London",
    "location": "London"
   },
   "5a5ccf7b85831cc7fe0c9a48b3e35ffa": {
@@ -2318,24 +2348,6 @@
    "role": "Ai Gtm Engineer, Salesforce",
    "location": "Atlanta +1"
   },
-  "abf348ae2618e1e5e0b6a0394b8e6aaf": {
-   "id": "abf348ae2618e1e5e0b6a0394b8e6aaf",
-   "company": "Meta",
-   "role": "Research Engineer, Monetization Genai",
-   "location": "London +1"
-  },
-  "f0c5051c27a6aa604fd255b5bac47b82": {
-   "id": "f0c5051c27a6aa604fd255b5bac47b82",
-   "company": "GSK plc",
-   "role": "Ai/ml Engineer, Responsible Ai - Biological Foundation Models",
-   "location": "London +1"
-  },
-  "f0c1ad058f429cb421c24b58a4768246": {
-   "id": "f0c1ad058f429cb421c24b58a4768246",
-   "company": "GSK plc",
-   "role": "Ai/ml Engineer, Responsible Ai - Causal Deep Learning",
-   "location": "London"
-  },
   "targetjobs:80016399-4f99-46ee-a538-1b38735b9b3c": {
    "id": "targetjobs:80016399-4f99-46ee-a538-1b38735b9b3c",
    "company": "Motorola Solutions UK Limited",
@@ -2600,18 +2612,6 @@
    "role": "Business Analytics Project Intern (tiktok Shop) - 2026 Start - 2027 Start",
    "location": "London"
   },
-  "7203afedf63931c0ad5e52f8ac7e6701": {
-   "id": "7203afedf63931c0ad5e52f8ac7e6701",
-   "company": "Marsh & McLennan Companies Inc",
-   "role": "Marsh Actuarial Intern 2027",
-   "location": "London"
-  },
-  "7eb5ae96322503e8a69f1160bf2fec5a": {
-   "id": "7eb5ae96322503e8a69f1160bf2fec5a",
-   "company": "Capital Partners Mortgage LLC",
-   "role": "Mba Equity Investment Analyst Summer Associate (europe)",
-   "location": "London"
-  },
   "d2e0c0040474b1d93a24af7f0510e0bd": {
    "id": "d2e0c0040474b1d93a24af7f0510e0bd",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -2827,6 +2827,36 @@
    "company": "Royal London",
    "role": "Senior Actuarial Trainee (bpa)",
    "location": "Alderley Edge"
+  },
+  "33aff522821c6286062dabc0ee3a0f3a": {
+   "id": "33aff522821c6286062dabc0ee3a0f3a",
+   "company": "DWS Group",
+   "role": "Internal Auditor",
+   "location": "London"
+  },
+  "514045f1d65a38cd2f80fbfb020521ad": {
+   "id": "514045f1d65a38cd2f80fbfb020521ad",
+   "company": "Royal Bank of Canada",
+   "role": "Analyst, Fund Finance",
+   "location": "London"
+  },
+  "c581ba2c6ca8288d8fd0e44bbd03ab47": {
+   "id": "c581ba2c6ca8288d8fd0e44bbd03ab47",
+   "company": "BlackRock UK",
+   "role": "Associate, Transfer Pricing Execution",
+   "location": "Edinburgh +1"
+  },
+  "cdffbe1d4481907ee3c3673bc4310e6b": {
+   "id": "cdffbe1d4481907ee3c3673bc4310e6b",
+   "company": "Abbott",
+   "role": "Commercial Excellence Analyst – Uk & Ireland",
+   "location": "Solihull +1"
+  },
+  "d1254f1ff4bdd6af58df2bc7302ba79c": {
+   "id": "d1254f1ff4bdd6af58df2bc7302ba79c",
+   "company": "Barclays Bank PLC",
+   "role": "Transaction Execution Analyst",
+   "location": "London"
   },
   "c4ef2f50712bd89ae3a8961c27b95504": {
    "id": "c4ef2f50712bd89ae3a8961c27b95504",
@@ -3278,36 +3308,6 @@
    "role": "High Yield Credit Sector Specialist",
    "location": "London"
   },
-  "94975d9fdbbe92f0f91ee41a1232d227": {
-   "id": "94975d9fdbbe92f0f91ee41a1232d227",
-   "company": "Mace Group",
-   "role": "Chartered Building Surveyor (consultancy)",
-   "location": "London"
-  },
-  "847aa3522810ccc234defaeec415d7b3": {
-   "id": "847aa3522810ccc234defaeec415d7b3",
-   "company": "Tesco",
-   "role": "Associate-group Excise & Custom",
-   "location": "Bengaluru +1"
-  },
-  "3fed96f006a02f9e8110c9712fec741b": {
-   "id": "3fed96f006a02f9e8110c9712fec741b",
-   "company": "Standard Life (Phoenix Group)",
-   "role": "Prt Post-transaction Pricing (ptp) Actuary",
-   "location": "London +1"
-  },
-  "3b191bca52a5f43bbb1920408ca5f80c": {
-   "id": "3b191bca52a5f43bbb1920408ca5f80c",
-   "company": "Standard Life (Phoenix Group)",
-   "role": "Pension Risk Transfer (prt) Deal Team Actuary",
-   "location": "London"
-  },
-  "c85a064596d28d9b0d221fecb535b827": {
-   "id": "c85a064596d28d9b0d221fecb535b827",
-   "company": "Standard Life (Phoenix Group)",
-   "role": "Pension Risk Transfer (prt) Business Development Analyst",
-   "location": "London +1"
-  },
   "f3625d60b58fb2028245e99f8e7e4b5a": {
    "id": "f3625d60b58fb2028245e99f8e7e4b5a",
    "company": "Bupa UK",
@@ -3746,17 +3746,47 @@
    "role": "Physiotherapist Dartford, United Kingdom 32,073 Permanent - Full Time Apply By 8 November, 2026 Posted On 23 October, 2026",
    "location": "London"
   },
-  "676d2cfe0931599336b7090702b526ea": {
-   "id": "676d2cfe0931599336b7090702b526ea",
-   "company": "HCRG Care Group",
-   "role": "Healthcare Assistant Dartford, United Kingdom £25500 Permanent - Full Time Apply By 8 November, 2026 Posted On 23 October, 2026",
-   "location": "London"
+  "6dfa4ee62201b2e672ee2b735e68b61e": {
+   "id": "6dfa4ee62201b2e672ee2b735e68b61e",
+   "company": "GXO Logistics",
+   "role": "Maintenance Engineer (nights)",
+   "location": "Search By Postal Code"
   },
-  "01e92e73206ab1cdabbf1aebf56522b2": {
-   "id": "01e92e73206ab1cdabbf1aebf56522b2",
-   "company": "Bupa",
-   "role": "Care Assistant",
-   "location": "London"
+  "d05f52357e3994cfa780dd1214b6fd13": {
+   "id": "d05f52357e3994cfa780dd1214b6fd13",
+   "company": "McDonald's UK",
+   "role": "Maintenance Person",
+   "location": "Kent"
+  },
+  "25aca3c9b665302ecbc3fd08ec7817d7": {
+   "id": "25aca3c9b665302ecbc3fd08ec7817d7",
+   "company": "Air Products",
+   "role": "General Duties Technician",
+   "location": "Carrington"
+  },
+  "fc08af9f952cdfb0637bce32e3576c08": {
+   "id": "fc08af9f952cdfb0637bce32e3576c08",
+   "company": "Greystar Australia Property Manager",
+   "role": "Maintenance Technician",
+   "location": "Momento Elephant And Castle - Park Central East"
+  },
+  "05ae04445d0d58fb7c823ceae289ad7c": {
+   "id": "05ae04445d0d58fb7c823ceae289ad7c",
+   "company": "Crown Holdings, Inc.",
+   "role": "Maintenance Engineer",
+   "location": "Peterborough +1"
+  },
+  "ba01317c8599712d4aa7886ffaac66fb": {
+   "id": "ba01317c8599712d4aa7886ffaac66fb",
+   "company": "Diversey",
+   "role": "Maintenance Technician Night Shift",
+   "location": "Somercotes"
+  },
+  "6aaaeb8a46f9bc710a1f72cfbd282766": {
+   "id": "6aaaeb8a46f9bc710a1f72cfbd282766",
+   "company": "Cummins",
+   "role": "Engine Field Service Technician",
+   "location": "Lanarkshire"
   },
   "babb93dabf113bcca785eed7c1edb66a": {
    "id": "babb93dabf113bcca785eed7c1edb66a",
@@ -3799,12 +3829,6 @@
    "company": "GE Vernova",
    "role": "Field Engineering Program - Technical Field Advisor - Hd Gas Turbine",
    "location": "UK"
-  },
-  "1ec0ff3940897d2002d9d9df452a9c78": {
-   "id": "1ec0ff3940897d2002d9d9df452a9c78",
-   "company": "Greystar Australia Property Manager",
-   "role": "Maintenance Technician",
-   "location": "London"
   },
   "bf1ab3de5092c5bd2ed7d7bc5d040d9d": {
    "id": "bf1ab3de5092c5bd2ed7d7bc5d040d9d",
@@ -3853,12 +3877,6 @@
    "company": "Severn Trent Plc",
    "role": "Metering Technician",
    "location": "NG13"
-  },
-  "57e4d1bfdd9c2355834f2a7eb1ba34af": {
-   "id": "57e4d1bfdd9c2355834f2a7eb1ba34af",
-   "company": "McDonald's UK",
-   "role": "Maintenance Person",
-   "location": "West Sussex"
   },
   "cf7939d888316ddcdc0abfc9bf8f41a7": {
    "id": "cf7939d888316ddcdc0abfc9bf8f41a7",
@@ -4208,35 +4226,23 @@
    "role": "Field Service Engineers - Kent/ West London/ Oxford",
    "location": "Biggleswade +3"
   },
-  "f60d14371e93c97e2117dd2a76904327": {
-   "id": "f60d14371e93c97e2117dd2a76904327",
-   "company": "Danish Crown UK",
-   "role": "Maintenance Engineer (multi-skilled)",
-   "location": "Bugle"
+  "a8607aab7ec1c641f169cca23aaacb46": {
+   "id": "a8607aab7ec1c641f169cca23aaacb46",
+   "company": "Richemont Australia Pty Ltd",
+   "role": "Sales Associate - Chloe",
+   "location": "Oxford"
   },
-  "fc099d9dfebb973bbedd89f2680206f2": {
-   "id": "fc099d9dfebb973bbedd89f2680206f2",
-   "company": "Leadec HoldingBV & Co",
-   "role": "Młodszy Automatyk Utrzymania Ruchu (k/m), Gliwice",
-   "location": "Gliwice"
+  "ce923f40a9c218c07b0dadc1b321227b": {
+   "id": "ce923f40a9c218c07b0dadc1b321227b",
+   "company": "Currys",
+   "role": "Hayes Sales Colleague",
+   "location": "London"
   },
-  "5403da6e6272d02885046c735eca3213": {
-   "id": "5403da6e6272d02885046c735eca3213",
-   "company": "Astreya",
-   "role": "Field Technician Ii",
-   "location": "London +1"
-  },
-  "812d3922bff80e2458f6547c807cc4eb": {
-   "id": "812d3922bff80e2458f6547c807cc4eb",
-   "company": "Greystar Australia Pty Ltd",
-   "role": "Maintenance Technician",
-   "location": "Chapter Lewisham"
-  },
-  "6b9427c831cccc56c6c64c7e1d58a85a": {
-   "id": "6b9427c831cccc56c6c64c7e1d58a85a",
-   "company": "Dŵr Cymru Welsh Water",
-   "role": "Maintenance Technician (electrical)",
-   "location": "Conwy"
+  "04f5643676a57367862efb42effa6c65": {
+   "id": "04f5643676a57367862efb42effa6c65",
+   "company": "Lidl GB",
+   "role": "Customer Assistant",
+   "location": "London"
   },
   "04414695086c3a7b0d2c055806b89081": {
    "id": "04414695086c3a7b0d2c055806b89081",
@@ -4254,12 +4260,6 @@
    "id": "3241ef296d292d8b4ad5732672da4fa3",
    "company": "Bupa UK",
    "role": "Customer Support Assistant",
-   "location": "London"
-  },
-  "4d64aedf4a1ea4f6b73394445024018c": {
-   "id": "4d64aedf4a1ea4f6b73394445024018c",
-   "company": "Lidl GB",
-   "role": "Customer Assistant",
    "location": "London"
   },
   "d38c66e33c4d269a2298c49b41c72c38": {
@@ -4706,17 +4706,35 @@
    "role": "Retail Adviser 24 Hours/week - London Balham High Road",
    "location": "London"
   },
-  "488f237292f46324648d50cd10df02af": {
-   "id": "488f237292f46324648d50cd10df02af",
-   "company": "Floor & Decor",
-   "role": "Warehouse Associate",
-   "location": "Tukwila"
+  "8d408431bcfd24a6a4c6d29833cb446f": {
+   "id": "8d408431bcfd24a6a4c6d29833cb446f",
+   "company": "Royal Bank of Canada",
+   "role": "Executive Assistant - Global Investment Banking, Mining And Metals",
+   "location": "London +1"
   },
-  "8f94e20560d62e5ab463b8d937991e0e": {
-   "id": "8f94e20560d62e5ab463b8d937991e0e",
-   "company": "Lowes Companies Inc",
-   "role": "Warehouse Part Time Overnight",
-   "location": "Yukon"
+  "ead1d4f71d7d7ba96170d961195189f5": {
+   "id": "ead1d4f71d7d7ba96170d961195189f5",
+   "company": "Bilfinger SE",
+   "role": "Timewriter / Administration Support",
+   "location": "Kingston Upon Hull +1"
+  },
+  "ba77f036effd346c9ea96847d6d83cc0": {
+   "id": "ba77f036effd346c9ea96847d6d83cc0",
+   "company": "Mars",
+   "role": "Executive Assistant (10-month Assignment)",
+   "location": "London"
+  },
+  "57d70eb45aaa8b4e1e6c9ae73c71c97c": {
+   "id": "57d70eb45aaa8b4e1e6c9ae73c71c97c",
+   "company": "American International Group",
+   "role": "Executive Assistant - Uk Financial Lines & Uk Personal Lines",
+   "location": "London"
+  },
+  "08eb723a37f968158dfa79e3545ea1f0": {
+   "id": "08eb723a37f968158dfa79e3545ea1f0",
+   "company": "Integrated Care Ltd",
+   "role": "Executive Assistant Ashford Kingston House, United Kingdom £29062.93 - £29062.93 Permanent Apply By 10 January, 2027 Posted On 21 December, 2026",
+   "location": "Ashford +2"
   },
   "b6f01a74c61ec34ab67479a27bd10a75": {
    "id": "b6f01a74c61ec34ab67479a27bd10a75",
@@ -5165,36 +5183,6 @@
   "eb56865671bf3ceddabc22da512b25cf": {
    "id": "eb56865671bf3ceddabc22da512b25cf",
    "company": "United Media",
-   "role": "Management Consulting Event Volunteer",
-   "location": "London"
-  },
-  "5f2dc2f6dd94317f9604e5f16401ffe3": {
-   "id": "5f2dc2f6dd94317f9604e5f16401ffe3",
-   "company": "United Media",
-   "role": "Event Coordinator Volunteer",
-   "location": "London"
-  },
-  "35fd5fd9684fc314462a34d82019bb1b": {
-   "id": "35fd5fd9684fc314462a34d82019bb1b",
-   "company": "RecTech Media",
-   "role": "Corporate Finance Event Volunteer",
-   "location": "London"
-  },
-  "a702568247355c4c89cb15a31f67e99c": {
-   "id": "a702568247355c4c89cb15a31f67e99c",
-   "company": "RecTech Media",
-   "role": "Private Equity Investor Relations Event Volunteer",
-   "location": "London"
-  },
-  "63f755197cbce27fd8c669009888eb3b": {
-   "id": "63f755197cbce27fd8c669009888eb3b",
-   "company": "RecTech Media",
-   "role": "Corporate Finance Conference Volunteer",
-   "location": "London"
-  },
-  "17c0712144ff1e3a0d559cd1cc1ead25": {
-   "id": "17c0712144ff1e3a0d559cd1cc1ead25",
-   "company": "RecTech Media",
    "role": "Management Consulting Event Volunteer",
    "location": "London"
   }
