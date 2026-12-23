@@ -11988,4 +11988,69 @@ _No archived roles yet._
 <tr><td>RecTech Media</td><td>Private Equity Investor Relations Event Volunteer</td><td>London</td><td>2026-12-22</td></tr>
 <tr><td>RecTech Media</td><td>Corporate Finance Conference Volunteer</td><td>London</td><td>2026-12-22</td></tr>
 <tr><td>RecTech Media</td><td>Management Consulting Event Volunteer</td><td>London</td><td>2026-12-22</td></tr>
+<tr><td>NCR Atleos</td><td>Robotics & Automation Internship</td><td>Dundee +2</td><td>2026-12-23</td></tr>
+<tr><td>BBVA Compass</td><td>Engineering & AI Operations Off-Cycle Internship</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>Pension Protection Fund</td><td>Investments Internship - Summer 2027 (10K Internship Scheme)</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>HP EXTEU AC Careersite</td><td>Placement Year - Print Category Intern</td><td>Reading</td><td>2026-12-23</td></tr>
+<tr><td>University Of Lincoln</td><td>Graduate Infrastructure Analyst Intern</td><td>Lincoln</td><td>2026-12-23</td></tr>
+<tr><td>Lloyds Banking Group</td><td>Housing & Property Management Apprentice - Manchester</td><td>Manchester</td><td>2026-12-23</td></tr>
+<tr><td>Magnite Inc.</td><td>Software Engineer - Student Placement (queens University Only)</td><td>Belfast</td><td>2026-12-23</td></tr>
+<tr><td>Magnite Inc.</td><td>Software Engineer - Student Placement (ulster University Only)</td><td>Belfast</td><td>2026-12-23</td></tr>
+<tr><td>Affirm Payments</td><td>Software Engineer I (new Grad 2027) - Instruments Team</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>PrettyLittleThing</td><td>1st Line Support Analyst</td><td>Burnley +1</td><td>2026-12-23</td></tr>
+<tr><td>BT Group</td><td>Soc Analyst</td><td>Maidenhead +1</td><td>2026-12-23</td></tr>
+<tr><td>G-Research</td><td>Software Engineer</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>G-Research</td><td>Data Software Engineer</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>G-Research</td><td>Software Engineer — Observability Instrumentation</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>G-Research</td><td>Software Engineer &#8211; Compute Orchestration</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>G-Research</td><td>Software Engineer &#8211; Trade Technology</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>G-Research</td><td>C++ Software Engineer</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>Advanced Micro Devices (AMD)</td><td>Software Development Engineer</td><td>Cambridge</td><td>2026-12-23</td></tr>
+<tr><td>Jobgether</td><td>Backend Engineer: Retail Media</td><td>United Kingdom</td><td>2026-12-23</td></tr>
+<tr><td>Ao Ds</td><td>Work From Home - Part-time Coverage Support Specialist</td><td>Waukesha</td><td>2026-12-23</td></tr>
+<tr><td>G-Research</td><td>Core AI Engineer</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>Marsh</td><td>Entry-level Data Analyst (excel, Powerbi)</td><td>Norwich +1</td><td>2026-12-23</td></tr>
+<tr><td>Cirium</td><td>Data Scientist Ii</td><td>London Wall</td><td>2026-12-23</td></tr>
+<tr><td>ALS Limited</td><td>Analyst</td><td>Hawarden +1</td><td>2026-12-23</td></tr>
+<tr><td>Mitsubishi UFJ Financial Group</td><td>Ai Governance And Risk Oversight</td><td>London +1</td><td>2026-12-23</td></tr>
+<tr><td>Relex Solutions</td><td>Ai Gtm Engineer, Salesforce</td><td>Atlanta +1</td><td>2026-12-23</td></tr>
+<tr><td>ICE</td><td>Summer Internship Program 2027 - Risk Analyst Intern</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>Arcadis</td><td>12-month Work Placement - Management Consultant</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>TikTok</td><td>Business Analytics Project Intern (tiktok Shop) - 2026 Start - 2027 Start</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>Entain</td><td>Automated Profiling Risk Analyst</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>Cleveland Clinic London</td><td>Finance Analyst</td><td>Central London +1</td><td>2026-12-23</td></tr>
+<tr><td>Live Nation Entertainment</td><td>Business Analyst - Business Intelligence</td><td>Farringdon</td><td>2026-12-23</td></tr>
+<tr><td>Standard Chartered Bank</td><td>Cib Data Insights And Analytics Ba (malaysia / India)</td><td>Bangalore</td><td>2026-12-23</td></tr>
+<tr><td>QTS Data Centers</td><td>Contract Compliance Analyst</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>Pernod Ricard</td><td>Business Support Analyst</td><td>Elgin</td><td>2026-12-23</td></tr>
+<tr><td>American Express</td><td>Analyst-risk Management</td><td>Brighton +1</td><td>2026-12-23</td></tr>
+<tr><td>ENGIE ENERGIE SERVICES</td><td>Gas Demand Forecasting Analyst</td><td>Leeds</td><td>2026-12-23</td></tr>
+<tr><td>William Blair</td><td>Investment Banking Associate, Sports, Media & Entertainment</td><td>London +1</td><td>2026-12-23</td></tr>
+<tr><td>Johnson Controls OpenBlue</td><td>Project Analyst</td><td>Manchester</td><td>2026-12-23</td></tr>
+<tr><td>Deckers</td><td>Credit Analyst 12 Month Ftc (maternity)</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>Citi</td><td>High Yield Credit Sector Specialist</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>Sanctuary Housing Association</td><td>Care Assistant</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>HCRG Care Group</td><td>Physiotherapist Dartford, United Kingdom 32,073 Permanent - Full Time Apply By 8 November, 2026 Posted On 23 October, 2026</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>Kent</td><td>2026-12-23</td></tr>
+<tr><td>TOMRA</td><td>Field Service Engineers - South</td><td>Southampton +1</td><td>2026-12-23</td></tr>
+<tr><td>Dematic Inc</td><td>Maintenance Technician</td><td>Avonmouth</td><td>2026-12-23</td></tr>
+<tr><td>KION North America Corporation</td><td>Maintenance Technician</td><td>Avonmouth</td><td>2026-12-23</td></tr>
+<tr><td>Liebherr-Great Britain Ltd</td><td>Field Service Engineers - Kent/ West London/ Oxford</td><td>Biggleswade +3</td><td>2026-12-23</td></tr>
+<tr><td>Cencora</td><td>Associate Operator, Warehouse Operations</td><td>Surrey</td><td>2026-12-23</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Vs Seasonal Sales Associate - Vs Trafford (n136115)</td><td>Manchester</td><td>2026-12-23</td></tr>
+<tr><td>Vodafone</td><td>Retail Adviser 24 Hours/week - London Balham High Road</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>GBST</td><td>Executive Assistant To The Ceo</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>DS Smith PLC</td><td>Customer Services Coordinator</td><td>Burton On Trent</td><td>2026-12-23</td></tr>
+<tr><td>ITV</td><td>Acquired Compliance Administrative Assistant</td><td>White City</td><td>2026-12-23</td></tr>
+<tr><td>Nokia</td><td>Executive Assistant Vodafone Group And Uk&i</td><td>United Kingdom</td><td>2026-12-23</td></tr>
+<tr><td>KCC</td><td>Administration Assistant Maidstone, United Kingdom</td><td>Royal Tunbridge Wells</td><td>2026-12-23</td></tr>
+<tr><td>Cytiva</td><td>Labour And Employee Relations Specialist - Discovery And Medical</td><td>Cardiff</td><td>2026-12-23</td></tr>
+<tr><td>Boden</td><td>Merchandising Admin Assistant</td><td>North Acton</td><td>2026-12-23</td></tr>
+<tr><td>McDermott Will & Emery, LLP</td><td>Business Development Specialist</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>HKS</td><td>Architectural Assistant Part Ii - Hospitality</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>FLIR Systems</td><td>Logistics Operator</td><td>Chelmsford +1</td><td>2026-12-23</td></tr>
+<tr><td>United Media</td><td>Corporate Finance Event Volunteer</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>United Media</td><td>Private Equity Investor Relations Event Volunteer</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>United Media</td><td>Corporate Finance Conference Volunteer</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>United Media</td><td>Management Consulting Event Volunteer</td><td>London</td><td>2026-12-23</td></tr>
 </table>
