@@ -12053,4 +12053,67 @@ _No archived roles yet._
 <tr><td>United Media</td><td>Private Equity Investor Relations Event Volunteer</td><td>London</td><td>2026-12-23</td></tr>
 <tr><td>United Media</td><td>Corporate Finance Conference Volunteer</td><td>London</td><td>2026-12-23</td></tr>
 <tr><td>United Media</td><td>Management Consulting Event Volunteer</td><td>London</td><td>2026-12-23</td></tr>
+<tr><td>SAS</td><td>Customer Success Intern</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>SAS</td><td>Insurance Industry Consultant Intern</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Bayer</td><td>Plant Pathology Internship – Strawberry</td><td>East Malling</td><td>2026-12-24</td></tr>
+<tr><td>University Of Cumbria</td><td>Graduate Intern – STEM Engagement</td><td>Barrow-In-Furness</td><td>2026-12-24</td></tr>
+<tr><td>HP</td><td>Placement Year - Print Category Intern</td><td>Reading</td><td>2026-12-24</td></tr>
+<tr><td>JPMorgan Chase</td><td>2027 Machine Learning Center of Excellence (NLP) - Internship</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>bet365</td><td>Software Developer, Cerberus</td><td>Manchester</td><td>2026-12-24</td></tr>
+<tr><td>bet365</td><td>Software Developer, Account Management & Onboarding</td><td>Manchester</td><td>2026-12-24</td></tr>
+<tr><td>Capco (Greenhouse/capco)</td><td>Backend Java Engineer (mid-level)</td><td>Glasgow +1</td><td>2026-12-24</td></tr>
+<tr><td>Just Group</td><td>Db Technical Specialist</td><td>Reigate +1</td><td>2026-12-24</td></tr>
+<tr><td>Microsoft</td><td>Software Engineer</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Ao Ds</td><td>Coverage Support Specialist - Work From Home</td><td>Waukegan</td><td>2026-12-24</td></tr>
+<tr><td>VIE-INDIA</td><td>Technical Data Supplier Coordinator</td><td>Filton</td><td>2026-12-24</td></tr>
+<tr><td>GSK</td><td>Ai/ml Engineer - Controllable Biology</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>GSK</td><td>Ai/ml Research Engineer, Responsible Ai Agents</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>G-Research</td><td>Applied AI Engineer</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>MEDTRONIC</td><td>Material Management Analyst</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>William Blair</td><td>Investment Banking Analyst, Services & Industrials</td><td>London +1</td><td>2026-12-24</td></tr>
+<tr><td>Evri</td><td>Group Reporting Accountant - 12 Month Ftc</td><td>Leeds +1</td><td>2026-12-24</td></tr>
+<tr><td>Live Nation Entertainment</td><td>Event Accountant, Outdoor Shows</td><td>Preston +1</td><td>2026-12-24</td></tr>
+<tr><td>Allianz SE</td><td>Delegated Authority Governance Officer</td><td>London +1</td><td>2026-12-24</td></tr>
+<tr><td>Knightfrank</td><td>Financial Analyst / V&a - Funds</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>russellinvestments</td><td>Analyst, Fund Operations</td><td>London +1</td><td>2026-12-24</td></tr>
+<tr><td>Mars Inc</td><td>Packaging Compliance Technologist (ftc 18 Months)</td><td>Veghel +1</td><td>2026-12-24</td></tr>
+<tr><td>Citi</td><td>Investment Banking Associate – Financial Sponsors (financial & Strategic Investors Group)</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Hyperion Group</td><td>Financial Analyst</td><td>Uk +1</td><td>2026-12-24</td></tr>
+<tr><td>Publix Serving (Civica)</td><td>Investment Banking Associate – Financial Sponsors (financial & Strategic Investors Group)</td><td>United Kingdom</td><td>2026-12-24</td></tr>
+<tr><td>AWE (Atomic Weapons Est.)</td><td>Intellectual Property Officer</td><td>Reading Area</td><td>2026-12-24</td></tr>
+<tr><td>British Council</td><td>Business Analyst</td><td>United Kingdom</td><td>2026-12-24</td></tr>
+<tr><td>F5 Inc.</td><td>People Operations Analyst I (12-month Ftc)</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Qube Research And Technology</td><td>Quantitative Developer - C++</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Bupa UK</td><td>Msk Physiotherapist</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>West Yorkshire</td><td>2026-12-24</td></tr>
+<tr><td>jcddecaux.co.uk</td><td>Technician - Maintenance</td><td>London +2</td><td>2026-12-24</td></tr>
+<tr><td>Biffa Waste Services</td><td>Multi Skilled Maintenance Engineer - Mechanically Biased</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Mbdacareers</td><td>Calibration and Maintenance Engineer - Graduate Programme 2027</td><td>Stevenage</td><td>2026-12-24</td></tr>
+<tr><td>Roche</td><td>Field Service Engineer / Product Support Engineering - Cheshire And Merseyside North West</td><td>Cheshire +3</td><td>2026-12-24</td></tr>
+<tr><td>Sartorius</td><td>Field Service Technician</td><td>The Midlands +2</td><td>2026-12-24</td></tr>
+<tr><td>Essity AB</td><td>Electrical Technician</td><td>Manchester</td><td>2026-12-24</td></tr>
+<tr><td>John Wood Group</td><td>Mechanical Technician - Adura Penguins - 17th Dec</td><td>United Kingdom</td><td>2026-12-24</td></tr>
+<tr><td>John Wood Group</td><td>Mechanical Technician - Dec 22 - Eni Osi</td><td>United Kingdom</td><td>2026-12-24</td></tr>
+<tr><td>ALSTOM TRANSPORT SA</td><td>High Level Technician</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Riada Resourcing</td><td>Mechanical Fitter</td><td>Kilrea</td><td>2026-12-24</td></tr>
+<tr><td>Jaguar Cars Ltd</td><td>Reliability & Maintenance Techniciansalary: £46,272 + Shift Allowance + Overtimeposting Start Date: 0812/2026posting End Date: 22/12/2026location: Sol</td><td>Solihull +1</td><td>2026-12-24</td></tr>
+<tr><td>InPost</td><td>Field Service Engineer (west Sussex)</td><td>West Sussex</td><td>2026-12-24</td></tr>
+<tr><td>JL</td><td>Fire Alarm Technician</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Biffa Waste Services</td><td>Mdr & Ivc Maintenance Engineer</td><td>Wakefield +1</td><td>2026-12-24</td></tr>
+<tr><td>Tesco</td><td>Maintenance Technician</td><td>Milton Keynes</td><td>2026-12-24</td></tr>
+<tr><td>Alliance UniChem IP Ltd</td><td>Associate Operator, Warehouse Operations</td><td>Wemea</td><td>2026-12-24</td></tr>
+<tr><td>Priory Group</td><td>Healthcare Assistant</td><td>Ystrad Rhondda</td><td>2026-12-24</td></tr>
+<tr><td>current-positions</td><td>Executive Assistant</td><td>London +1</td><td>2026-12-24</td></tr>
+<tr><td>current-positions</td><td>Pa To Executive Board</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Energy Aspects</td><td>Executive Assistant- Maternity Cover</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Sedgwick Australia Pty Ltd</td><td>Admin Assistant</td><td>UK Wide</td><td>2026-12-24</td></tr>
+<tr><td>Kronospan</td><td>Despatch Operations Administrator</td><td>Chirk</td><td>2026-12-24</td></tr>
+<tr><td>KBR Inc.</td><td>Project Coordinator</td><td>Cheshire +1</td><td>2026-12-24</td></tr>
+<tr><td>Severn Trent</td><td>Network Logistics Technician</td><td>Staffordshire</td><td>2026-12-24</td></tr>
+<tr><td>The Rank Group</td><td>Marketing Coordinator</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>Waythrough</td><td>Recovery Coordinator</td><td>Leeds</td><td>2026-12-24</td></tr>
+<tr><td>Asda Stores Ltd</td><td>Assistant Buyer Menswear</td><td>George House</td><td>2026-12-24</td></tr>
+<tr><td>Brightflag</td><td>Executive Assistant</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>JL</td><td>Facilities Coordinator</td><td>London</td><td>2026-12-24</td></tr>
+<tr><td>it-generation.gov.ua</td><td>Диспетчер З Координації Сервісних Робіт</td><td>Cherkasy</td><td>2026-12-24</td></tr>
 </table>
