@@ -12116,4 +12116,74 @@ _No archived roles yet._
 <tr><td>Brightflag</td><td>Executive Assistant</td><td>London</td><td>2026-12-24</td></tr>
 <tr><td>JL</td><td>Facilities Coordinator</td><td>London</td><td>2026-12-24</td></tr>
 <tr><td>it-generation.gov.ua</td><td>Диспетчер З Координації Сервісних Робіт</td><td>Cherkasy</td><td>2026-12-24</td></tr>
+<tr><td>Motorola Solutions</td><td>Solutions & Infrastructure Architect Intern</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>AWE</td><td>Logistics & Transport – Year in Industry</td><td>Aldermaston</td><td>2026-12-25</td></tr>
+<tr><td>Yoto Ltd</td><td>Content Operations Assistant (12 Month Internship)</td><td>London +1</td><td>2026-12-25</td></tr>
+<tr><td>Granite Construction</td><td>Office Admin Intern - Summer 2027</td><td>Ukiah</td><td>2026-12-25</td></tr>
+<tr><td>SAS</td><td>Technical Consultant Intern/ Careerstart Internship Program 2027</td><td>Reading</td><td>2026-12-25</td></tr>
+<tr><td>SAS</td><td>Prospect Development Intern/ Careerstart Internship Program 2027</td><td>Reading</td><td>2026-12-25</td></tr>
+<tr><td>Travelport</td><td>Finance Intern</td><td>United Kingdom</td><td>2026-12-25</td></tr>
+<tr><td>Publicis Sapient</td><td>Intern</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Intel</td><td>Business Operations Intern</td><td>United Kingdom</td><td>2026-12-25</td></tr>
+<tr><td>Vertiv</td><td>Product Management Analyst - Intern</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>WME (Endeavor)</td><td>Intern, Contemporary Music</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Coty Inc.</td><td>Digital Intern</td><td>London +1</td><td>2026-12-25</td></tr>
+<tr><td>Visa</td><td>Finance Intern</td><td>Gb</td><td>2026-12-25</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Marcom Planning & Operations Intern</td><td>London +1</td><td>2026-12-25</td></tr>
+<tr><td>Motorola Solutions</td><td>Solutions & Infrastructure Architect Intern - Intern Placement 12 Months - Summer 27</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>KBRA Holdings</td><td>2027 Intern - Cmbs (london)</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Caterpillar</td><td>Procurement 12 Month Industrial Placement Scheme</td><td>Shrewsbury +1</td><td>2026-12-25</td></tr>
+<tr><td>Ofcom</td><td>Economics Intern</td><td>London +1</td><td>2026-12-25</td></tr>
+<tr><td>Tinder</td><td>Communications Internship</td><td>London +1</td><td>2026-12-25</td></tr>
+<tr><td>Abbott & Co (Newark) Ltd</td><td>Commercial Excellence Internship</td><td>Reading</td><td>2026-12-25</td></tr>
+<tr><td>Lloyds Banking Group</td><td>Risk Apprentice - London</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>American Express</td><td>Campus - Internship Programme - Undergraduate - Software Engineer - 2027 (uk - London)</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>American Express</td><td>Campus - Full Time - Software Engineer - 2027 (uk - London)</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>VANGUARD AUSTRALIA</td><td>Cybersecurity Analyst – Purple Team</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>BP Plc</td><td>Software Engineer</td><td>London +1</td><td>2026-12-25</td></tr>
+<tr><td>Getinge</td><td>Technical Support And Training Specialist</td><td>UK +1</td><td>2026-12-25</td></tr>
+<tr><td>Ashby</td><td>Technical Support Engineer - Emea</td><td>United Kingdom</td><td>2026-12-25</td></tr>
+<tr><td>Abbott Laboratories</td><td>Informatics Technical Specialist</td><td>Maidenhead +1</td><td>2026-12-25</td></tr>
+<tr><td>Flexjet</td><td>Aircraft Support Specialist</td><td>Farnborough</td><td>2026-12-25</td></tr>
+<tr><td>Octopus Energy</td><td>Software Engineer - (backend, Python - Electroverse)</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Bighand</td><td>Full Stack Engineer</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Chubb</td><td>Business Data Scientist</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Chubb Ltd.</td><td>Business Data Scientist</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>RSM</td><td>Consulting Graduate - Gatwick - April 2027</td><td>Crawley +1</td><td>2026-12-25</td></tr>
+<tr><td>Super Group</td><td>Regulatory Compliance Officer</td><td>North London +1</td><td>2026-12-25</td></tr>
+<tr><td>Terac</td><td>Business Decision Makers: Survey On B2b Payment Solutions</td><td>United Kingdom</td><td>2026-12-25</td></tr>
+<tr><td>Mars</td><td>Packaging Compliance Technologist (ftc 18 Months)</td><td>North Brabant +1</td><td>2026-12-25</td></tr>
+<tr><td>FitFlop</td><td>Statutory Accountant (ftc)</td><td>London +1</td><td>2026-12-25</td></tr>
+<tr><td>Publix Serving (Civica)</td><td>Markets Operations Analyst (intermediate Level)</td><td>Belfast</td><td>2026-12-25</td></tr>
+<tr><td>Engelhart</td><td>Compliance Officer</td><td>London +1</td><td>2026-12-25</td></tr>
+<tr><td>AlphaSights</td><td>Research Compliance Associate, 2027</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Pacific Life Re</td><td>Process Analyst (12 Month Ftc)</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>British Standards Institution / BSI Group</td><td>Assistant Group Reporting Accountant</td><td>Covent Garden +1</td><td>2026-12-25</td></tr>
+<tr><td>CIBT</td><td>Privacy & Compliance Specialist</td><td>London +1</td><td>2026-12-25</td></tr>
+<tr><td>Aviva Investors</td><td>Quantitative Developer</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Capco</td><td>Pmo - Capital Markets</td><td>Glasgow +1</td><td>2026-12-25</td></tr>
+<tr><td>Xantium Group</td><td>Quantitative Developer</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Bupa UK</td><td>Msk Physiotherapist</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Agincare Group</td><td>Kitchen Assistant Hampton, United Kingdom (incl. Northern Ireland) £14.80 Full Time Apply By 25 November, 2026</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Priory Group</td><td>Bank Healthcare Assistant - Day Shifts</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>PAE/Amentum</td><td>Mechanical Fitter</td><td>Uk</td><td>2026-12-25</td></tr>
+<tr><td>Arabelle Solutions</td><td>Winder (field Service)</td><td>United Kingdom</td><td>2026-12-25</td></tr>
+<tr><td>aliaxis.fr</td><td>Maintenance Engineer (double Days)</td><td>Uk</td><td>2026-12-25</td></tr>
+<tr><td>Aliaxis</td><td>Maintenance Engineer (double Days)</td><td>Uk</td><td>2026-12-25</td></tr>
+<tr><td>Greggs PLC</td><td>Maintenance Engineer Balliol Park Supply Site, United Kingdom £58,867 Per Annum Permanent Apply By 2 January, 2027 Posted On 10 December, 2026 Contract Hours 42</td><td>Unknown +1</td><td>2026-12-25</td></tr>
+<tr><td>John Wood Group PLC</td><td>Mechanical Technician: Eni Douglas (o&m) - Dec 22nd</td><td>Douglas +1</td><td>2026-12-25</td></tr>
+<tr><td>Travelodge Hotels Limited</td><td>Emergency Maintenance Engineer</td><td>Scotland</td><td>2026-12-25</td></tr>
+<tr><td>Corpay</td><td>Associate Client Service Officer</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Vs Seasonal Sales Associate - Vs Trafford (n136114)</td><td>Manchester</td><td>2026-12-25</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Vs Seasonal Sales Associate - Vs Trafford (n136120)</td><td>Manchester</td><td>2026-12-25</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Sales Associate - Vs Trafford (n136125)</td><td>Manchester</td><td>2026-12-25</td></tr>
+<tr><td>Dematic Inc</td><td>Project Coordinator</td><td>Banbury +1</td><td>2026-12-25</td></tr>
+<tr><td>Evri</td><td>Administrator: Transport & Warehouse</td><td>Medway</td><td>2026-12-25</td></tr>
+<tr><td>CBRE Group</td><td>Administration Assistant - Maddington Central (mat Leave Cover)</td><td>Maddington</td><td>2026-12-25</td></tr>
+<tr><td>BMI Healthcare (Circle)</td><td>Healthcare Assistant</td><td>Beardwood Hospital</td><td>2026-12-25</td></tr>
+<tr><td>Capita</td><td>Training Support Administrator</td><td>Portsmouth</td><td>2026-12-25</td></tr>
+<tr><td>Marks & Spencer Group</td><td>Customer Assistant - Fashion, Home & Beauty - Salisbury</td><td>Bournemouth</td><td>2026-12-25</td></tr>
+<tr><td>Marriott International</td><td>Marketing Coordinator (part Time) - Sheraton Grand London Park Lane</td><td>London</td><td>2026-12-25</td></tr>
+<tr><td>British American Tobacco Ltd</td><td>Administration Assistant, Non-mgmt.</td><td>Lviv</td><td>2026-12-25</td></tr>
+<tr><td>careers-inhealth</td><td>Healthcare Assistant</td><td>South West</td><td>2026-12-25</td></tr>
 </table>
