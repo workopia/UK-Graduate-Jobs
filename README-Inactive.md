@@ -12186,4 +12186,20 @@ _No archived roles yet._
 <tr><td>Marriott International</td><td>Marketing Coordinator (part Time) - Sheraton Grand London Park Lane</td><td>London</td><td>2026-12-25</td></tr>
 <tr><td>British American Tobacco Ltd</td><td>Administration Assistant, Non-mgmt.</td><td>Lviv</td><td>2026-12-25</td></tr>
 <tr><td>careers-inhealth</td><td>Healthcare Assistant</td><td>South West</td><td>2026-12-25</td></tr>
+<tr><td>Vanguard</td><td>Investment Management Internship</td><td>London</td><td>2026-12-26</td></tr>
+<tr><td>Estée Lauder</td><td>Hr Assistant Intern</td><td>Petersfield +1</td><td>2026-12-26</td></tr>
+<tr><td>AlixPartners</td><td>Eight Week Mba Internship - London 2027</td><td>London</td><td>2026-12-26</td></tr>
+<tr><td>Affirm Payments</td><td>Software Engineer I (new Grad 2027)</td><td>London</td><td>2026-12-26</td></tr>
+<tr><td>CI&T</td><td>[job-32770] Junior It Support Analyst</td><td>London</td><td>2026-12-26</td></tr>
+<tr><td>FanDuel</td><td>Data Api Engineer</td><td>Edinburgh</td><td>2026-12-26</td></tr>
+<tr><td>Xerox Corporation</td><td>It User Administrator</td><td>Bristol +1</td><td>2026-12-26</td></tr>
+<tr><td>STMicroelectronics</td><td>Robot Arm Pick-and-place Methodology Development Including Machine Vision / Triangulation With Ai For Object Tracking</td><td>Edinburgh +1</td><td>2026-12-26</td></tr>
+<tr><td>Ontic</td><td>Process & Data Analyst</td><td>Staverton</td><td>2026-12-26</td></tr>
+<tr><td>Citi</td><td>Functions - Internal Audit, Summer Analyst - London, 2027</td><td>London</td><td>2026-12-26</td></tr>
+<tr><td>Citi</td><td>Markets Operations Analyst (intermediate Level)</td><td>Belfast</td><td>2026-12-26</td></tr>
+<tr><td>Agincare Group</td><td>Registered Nurse Hampton, United Kingdom (incl. Northern Ireland) £22.75 Full Time Apply By 26 November, 2026</td><td>London</td><td>2026-12-26</td></tr>
+<tr><td>Upprewards</td><td>Maintenance Assistant</td><td>Oxford +1</td><td>2026-12-26</td></tr>
+<tr><td>Cencora</td><td>Associate Operator, Warehouse Operations</td><td>Surrey</td><td>2026-12-26</td></tr>
+<tr><td>Timberland Com Tr</td><td>Sales Associate - Timberland</td><td>Manchester</td><td>2026-12-26</td></tr>
+<tr><td>PPD (Thermo Fisher) UK</td><td>Process Coordinator</td><td>Covingham</td><td>2026-12-26</td></tr>
 </table>
