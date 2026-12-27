@@ -12202,4 +12202,10 @@ _No archived roles yet._
 <tr><td>Cencora</td><td>Associate Operator, Warehouse Operations</td><td>Surrey</td><td>2026-12-26</td></tr>
 <tr><td>Timberland Com Tr</td><td>Sales Associate - Timberland</td><td>Manchester</td><td>2026-12-26</td></tr>
 <tr><td>PPD (Thermo Fisher) UK</td><td>Process Coordinator</td><td>Covingham</td><td>2026-12-26</td></tr>
+<tr><td>LNRS DATA SERVICES</td><td>Tech Accelerate Graduate Program - Software Engineer</td><td>London Wall</td><td>2026-12-27</td></tr>
+<tr><td>Sierra</td><td>Software Engineer, Agent (new Grad 2027)</td><td>London</td><td>2026-12-27</td></tr>
+<tr><td>Affirm Payments</td><td>Software Engineer, Early Career (london)</td><td>London</td><td>2026-12-27</td></tr>
+<tr><td>Citi Handlowy</td><td>Banking, Investment Banking – Healthcare, Placement Analyst, London – United Kingdom 2027</td><td>London</td><td>2026-12-27</td></tr>
+<tr><td>Molson Canada</td><td>Drinks Dispense Technician</td><td>Exeter +1</td><td>2026-12-27</td></tr>
+<tr><td>Sainsbury's</td><td>Customer Assistant</td><td>Oxford</td><td>2026-12-27</td></tr>
 </table>

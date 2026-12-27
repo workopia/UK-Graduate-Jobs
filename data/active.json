@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-26",
- "count": 854,
+ "asOf": "2026-12-27",
+ "count": 850,
  "jobs": {
   "3d3ac67b9663a750c73ebf9a23feb88a": {
    "id": "3d3ac67b9663a750c73ebf9a23feb88a",
@@ -1064,12 +1064,6 @@
    "role": "Software Engineer - Undergraduate Placement 2027",
    "location": "Bristol"
   },
-  "a5b7933357960770d64420999d6e98d1": {
-   "id": "a5b7933357960770d64420999d6e98d1",
-   "company": "LNRS DATA SERVICES",
-   "role": "Tech Accelerate Graduate Program - Software Engineer",
-   "location": "London Wall"
-  },
   "7528c06e55529b71d1e89e63a10c2b8a": {
    "id": "7528c06e55529b71d1e89e63a10c2b8a",
    "company": "Ciena Corporation",
@@ -1160,16 +1154,10 @@
    "role": "Software Engineer I (new Grad)",
    "location": "London"
   },
-  "ce9012d3bd06505ff62d7be8d7bb394c": {
-   "id": "ce9012d3bd06505ff62d7be8d7bb394c",
-   "company": "Sierra",
-   "role": "Software Engineer, Agent (new Grad 2027)",
-   "location": "London"
-  },
-  "f7cb80a6da4a3db1cb7d4a0e4a79a774": {
-   "id": "f7cb80a6da4a3db1cb7d4a0e4a79a774",
-   "company": "Affirm Payments",
-   "role": "Software Engineer, Early Career (london)",
+  "f42ed0e9a558868c9be20dc7ec223de4": {
+   "id": "f42ed0e9a558868c9be20dc7ec223de4",
+   "company": "G-Research",
+   "role": "Contract Software Engineer &#8211; TAG",
    "location": "London"
   },
   "3ff42c4951fa697b73fd158a5448d020": {
@@ -1201,12 +1189,6 @@
    "company": "Ultra",
    "role": "It Support Technician",
    "location": "Maidenhead +1"
-  },
-  "f42ed0e9a558868c9be20dc7ec223de4": {
-   "id": "f42ed0e9a558868c9be20dc7ec223de4",
-   "company": "G-Research",
-   "role": "Contract Software Engineer &#8211; TAG",
-   "location": "London"
   },
   "1a155805dd56d5d4d3c12da2e1ff5790": {
    "id": "1a155805dd56d5d4d3c12da2e1ff5790",
@@ -2552,12 +2534,6 @@
    "role": "Summer Internship Program 2027 - Risk Analyst Intern",
    "location": "London"
   },
-  "cdfed203da66e0785fd17300b56d57ed": {
-   "id": "cdfed203da66e0785fd17300b56d57ed",
-   "company": "Citi Handlowy",
-   "role": "Banking, Investment Banking – Healthcare, Placement Analyst, London – United Kingdom 2027",
-   "location": "London"
-  },
   "d2e0c0040474b1d93a24af7f0510e0bd": {
    "id": "d2e0c0040474b1d93a24af7f0510e0bd",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -3686,6 +3662,12 @@
    "role": "Physiotherapist - Msk",
    "location": "London"
   },
+  "aefeb242a04d15fcf005a04710d51322": {
+   "id": "aefeb242a04d15fcf005a04710d51322",
+   "company": "Sofitel Sydney Wentworth",
+   "role": "En - Maintenance Agent-technician",
+   "location": "Brighton And Hove"
+  },
   "01ad8b598f2a8db7330ef1ea6326735a": {
    "id": "01ad8b598f2a8db7330ef1ea6326735a",
    "company": "DWR CYMRU CYFYNGEDIG",
@@ -4160,11 +4142,11 @@
    "role": "Maintenance Technician - Electrical",
    "location": "Shropshire +4"
   },
-  "f61349b5cbfb85cd149c488a7537074c": {
-   "id": "f61349b5cbfb85cd149c488a7537074c",
-   "company": "Molson Canada",
-   "role": "Drinks Dispense Technician",
-   "location": "Exeter +1"
+  "73b6f464adbb735b77bcb1cdd1101052": {
+   "id": "73b6f464adbb735b77bcb1cdd1101052",
+   "company": "Sainsbury's",
+   "role": "Customer Assistant",
+   "location": "Oxford"
   },
   "f20204c4604523aad1a3c014ce5c9b1f": {
    "id": "f20204c4604523aad1a3c014ce5c9b1f",
@@ -4237,12 +4219,6 @@
    "company": "Lidl GB",
    "role": "Customer Assistant",
    "location": "London"
-  },
-  "04414695086c3a7b0d2c055806b89081": {
-   "id": "04414695086c3a7b0d2c055806b89081",
-   "company": "Sainsbury's",
-   "role": "Customer Assistant",
-   "location": "Oxford"
   },
   "993f996255d2e8bb0ebced5575b4323b": {
    "id": "993f996255d2e8bb0ebced5575b4323b",
