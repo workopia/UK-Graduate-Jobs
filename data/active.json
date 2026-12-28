@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-27",
- "count": 850,
+ "asOf": "2026-12-28",
+ "count": 846,
  "jobs": {
   "3d3ac67b9663a750c73ebf9a23feb88a": {
    "id": "3d3ac67b9663a750c73ebf9a23feb88a",
@@ -1148,11 +1148,11 @@
    "role": "Software Engineer - Graduate Programme 2027",
    "location": "Bristol"
   },
-  "7dc4e9ff95c7e055088f957afb449a1e": {
-   "id": "7dc4e9ff95c7e055088f957afb449a1e",
-   "company": "Samsara",
-   "role": "Software Engineer I (new Grad)",
-   "location": "London"
+  "371cee2d24d262cb4caa45c2de39e140": {
+   "id": "371cee2d24d262cb4caa45c2de39e140",
+   "company": "THALES",
+   "role": "Applications Technical Support Engineer",
+   "location": "Crawley +4"
   },
   "f42ed0e9a558868c9be20dc7ec223de4": {
    "id": "f42ed0e9a558868c9be20dc7ec223de4",
@@ -1165,6 +1165,12 @@
    "company": "Vodafone",
    "role": "Vodafonethree - Office It Advisor",
    "location": "Stoke On Trent +1"
+  },
+  "bccd31a83f3bad18ed43bb7d71e4dc61": {
+   "id": "bccd31a83f3bad18ed43bb7d71e4dc61",
+   "company": "JPMorgan Chase",
+   "role": "Software Engineer Iii - Backend Engineering - Java",
+   "location": "London"
   },
   "602679a80e9ad4faa0ed6a96dfa34f63": {
    "id": "602679a80e9ad4faa0ed6a96dfa34f63",
@@ -1230,6 +1236,12 @@
    "id": "ad979b8152928d6a7e3952b5a1e4e16e",
    "company": "Barclays Bank PLC",
    "role": "Software Engineer - Barclaycard Payments, Bpl",
+   "location": "London"
+  },
+  "d87780e183caaa129c8350654bb78061": {
+   "id": "d87780e183caaa129c8350654bb78061",
+   "company": "JPMorgan Chase",
+   "role": "Software Engineer Iii - Associate - Ai/ml Platform - London, Uk",
    "location": "London"
   },
   "06a4d713e879bf76127088597be3f0e0": {
@@ -1436,6 +1448,12 @@
    "role": "Software Engineer",
    "location": "Glasgow"
   },
+  "9e406c6d7b39ccfba8f4a9b995373102": {
+   "id": "9e406c6d7b39ccfba8f4a9b995373102",
+   "company": "JPMorgan Chase",
+   "role": "Software Engineer Ii – Associate - Applied Ai/ml, Python, Cloud",
+   "location": "London +1"
+  },
   "74e0fd1969df03a20dc791b62c7f15ed": {
    "id": "74e0fd1969df03a20dc791b62c7f15ed",
    "company": "Vodafone",
@@ -1472,6 +1490,12 @@
    "role": "Junior .net Software Engineer",
    "location": "Reading +1"
   },
+  "6c7454f7f846ce4477883d8be0accb18": {
+   "id": "6c7454f7f846ce4477883d8be0accb18",
+   "company": "JPMorgan Chase",
+   "role": "Software Engineer Iii / Java/ Angular",
+   "location": "Glasgow"
+  },
   "29b56090b3dea9d7a89adc5eea6a5ba2": {
    "id": "29b56090b3dea9d7a89adc5eea6a5ba2",
    "company": "ElevenLabs",
@@ -1507,6 +1531,12 @@
    "company": "John Graham Construction Ltd",
    "role": "Planner / Programmer - Northern Ireland",
    "location": "Hillsborough"
+  },
+  "2bb2ea1bff3c7874db1d1324d087bd6c": {
+   "id": "2bb2ea1bff3c7874db1d1324d087bd6c",
+   "company": "JPMorgan Chase",
+   "role": "Software Engineer Iii - Python, Databricks & Ai - Am Reimagined Platform Build Out",
+   "location": "Glasgow"
   },
   "f41d29bea18f5caa52de3292be7ca88a": {
    "id": "f41d29bea18f5caa52de3292be7ca88a",
@@ -1597,42 +1627,6 @@
    "company": "Amazon",
    "role": "Software Development Engineer, Prime Video Commerce, Prime Video Commerce",
    "location": "London"
-  },
-  "5d47a2699836b309e457faf8af0e4ced": {
-   "id": "5d47a2699836b309e457faf8af0e4ced",
-   "company": "GSK",
-   "role": "Aiml Software Engineer, Ai For Science",
-   "location": "London"
-  },
-  "eed135fcd24a6ab21e97e395d52dd578": {
-   "id": "eed135fcd24a6ab21e97e395d52dd578",
-   "company": "FanDuel",
-   "role": "Software Engineer",
-   "location": "Edinburgh"
-  },
-  "d04776bd4f320c3db5b674113c3ed222": {
-   "id": "d04776bd4f320c3db5b674113c3ed222",
-   "company": "Hudl",
-   "role": "Engineer Ii - Athlete Performance (full-stack)",
-   "location": "London +1"
-  },
-  "6e41a9ac378c44a126ddf9add604d983": {
-   "id": "6e41a9ac378c44a126ddf9add604d983",
-   "company": "Rolls-Royce",
-   "role": "Case Handler - Technical Support Representative",
-   "location": "East Grinstead +1"
-  },
-  "8966392c8a2dd93dbbc3002209299807": {
-   "id": "8966392c8a2dd93dbbc3002209299807",
-   "company": "Rolls-Royce Motor Cars",
-   "role": "Case Handler - Technical Support Representative",
-   "location": "East Grinstead +1"
-  },
-  "ad374e168e7ec29920d96568e2f84d0f": {
-   "id": "ad374e168e7ec29920d96568e2f84d0f",
-   "company": "The Bank of New York Mellon",
-   "role": "Associate, Full-stack Engineer",
-   "location": "Manchester +1"
   },
   "targetjobs:9ec978ce-2b86-4828-91e6-50b61f9e9bee": {
    "id": "targetjobs:9ec978ce-2b86-4828-91e6-50b61f9e9bee",
@@ -2744,12 +2738,6 @@
    "role": "Private Capital Audit Graduate Programme (Autumn 2027)",
    "location": "London"
   },
-  "f3286a093babf24bd16428409e82caff": {
-   "id": "f3286a093babf24bd16428409e82caff",
-   "company": "Royal London",
-   "role": "Senior Actuarial Trainee (bpa)",
-   "location": "Alderley Edge"
-  },
   "3b15bcecba61d7c91cf0e12f15a35840": {
    "id": "3b15bcecba61d7c91cf0e12f15a35840",
    "company": "UK Power Networks Ltd",
@@ -3140,6 +3128,12 @@
    "role": "Platform Integrations And Compliance Specialist",
    "location": "Leicester +1"
   },
+  "04b5e0bcc939f91678ed5df82ab82557": {
+   "id": "04b5e0bcc939f91678ed5df82ab82557",
+   "company": "JPMorgan Chase",
+   "role": "Wholesale Credit Risk – Emea Emerging Markets - Associate",
+   "location": "London"
+  },
   "84847e4db9990eab3097499403771533": {
    "id": "84847e4db9990eab3097499403771533",
    "company": "Energy Aspects",
@@ -3223,12 +3217,6 @@
    "company": "LOVISA",
    "role": "Piercing Compliance Specialist",
    "location": "Support Office"
-  },
-  "fad5fba65165392aa4e1567da43fae79": {
-   "id": "fad5fba65165392aa4e1567da43fae79",
-   "company": "Inchcape plc",
-   "role": "Group Reporting Accountant",
-   "location": "London +1"
   },
   "15e7de06852f86e6c2cf40d5c1455fcc": {
    "id": "15e7de06852f86e6c2cf40d5c1455fcc",
@@ -3648,18 +3636,6 @@
    "id": "152ed1bafb612fd7ed81f857d9b30634",
    "company": "Radfield Home Care",
    "role": "Female Driver Care Assistant - Evenings - Leatherhead- £26k-£28k/yr",
-   "location": "London"
-  },
-  "462ef11a51fa74e6dafb7263283c2340": {
-   "id": "462ef11a51fa74e6dafb7263283c2340",
-   "company": "Bupa Group",
-   "role": "Staff Nurse - Ward",
-   "location": "London"
-  },
-  "ca76f2cf54079222758bae0522602e09": {
-   "id": "ca76f2cf54079222758bae0522602e09",
-   "company": "Spire Healthcare",
-   "role": "Physiotherapist - Msk",
    "location": "London"
   },
   "aefeb242a04d15fcf005a04710d51322": {
@@ -4190,6 +4166,12 @@
    "role": "Associate Operator, Warehouse Operations",
    "location": "Chessington +1"
   },
+  "8c6bae8ec62ca6a50c2bdfa61c864936": {
+   "id": "8c6bae8ec62ca6a50c2bdfa61c864936",
+   "company": "JPMorgan Chase",
+   "role": "Client Service Associate – Currency Overlay Operations",
+   "location": "London"
+  },
   "cc76f480c181a630687751ba44d23c41": {
    "id": "cc76f480c181a630687751ba44d23c41",
    "company": "Salomon",
@@ -4616,10 +4598,10 @@
    "role": "Fully Remote - Client Relations Associate",
    "location": "London"
   },
-  "313010a54eed1c35e3e7a3994d610687": {
-   "id": "313010a54eed1c35e3e7a3994d610687",
-   "company": "Free People (URBN)",
-   "role": "Anthropologie Seasonal Sales Associate - King&#039;s Road, London",
+  "2e33c82272b7d24d683a015a741c1e60": {
+   "id": "2e33c82272b7d24d683a015a741c1e60",
+   "company": "Iceland Foods",
+   "role": "Retail Assistant (inside M25)",
    "location": "London"
   },
   "ac0d36cf0565211e1dd3366ea43dde09": {
@@ -4872,12 +4854,6 @@
    "id": "72dcbb4ce3868c8d2c542bac8bc95fa2",
    "company": "Mars Inc",
    "role": "Executive Assistant (10-month Assignment)",
-   "location": "London"
-  },
-  "b6f01a74c61ec34ab67479a27bd10a75": {
-   "id": "b6f01a74c61ec34ab67479a27bd10a75",
-   "company": "Iceland Foods",
-   "role": "Retail Assistant (inside M25)",
    "location": "London"
   },
   "b03990b1de67845ef0d01b0dfab95a77": {

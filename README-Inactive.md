@@ -12208,4 +12208,17 @@ _No archived roles yet._
 <tr><td>Citi Handlowy</td><td>Banking, Investment Banking – Healthcare, Placement Analyst, London – United Kingdom 2027</td><td>London</td><td>2026-12-27</td></tr>
 <tr><td>Molson Canada</td><td>Drinks Dispense Technician</td><td>Exeter +1</td><td>2026-12-27</td></tr>
 <tr><td>Sainsbury's</td><td>Customer Assistant</td><td>Oxford</td><td>2026-12-27</td></tr>
+<tr><td>Samsara</td><td>Software Engineer I (new Grad)</td><td>London</td><td>2026-12-28</td></tr>
+<tr><td>GSK</td><td>Aiml Software Engineer, Ai For Science</td><td>London</td><td>2026-12-28</td></tr>
+<tr><td>FanDuel</td><td>Software Engineer</td><td>Edinburgh</td><td>2026-12-28</td></tr>
+<tr><td>Hudl</td><td>Engineer Ii - Athlete Performance (full-stack)</td><td>London +1</td><td>2026-12-28</td></tr>
+<tr><td>Rolls-Royce</td><td>Case Handler - Technical Support Representative</td><td>East Grinstead +1</td><td>2026-12-28</td></tr>
+<tr><td>Rolls-Royce Motor Cars</td><td>Case Handler - Technical Support Representative</td><td>East Grinstead +1</td><td>2026-12-28</td></tr>
+<tr><td>The Bank of New York Mellon</td><td>Associate, Full-stack Engineer</td><td>Manchester +1</td><td>2026-12-28</td></tr>
+<tr><td>Royal London</td><td>Senior Actuarial Trainee (bpa)</td><td>Alderley Edge</td><td>2026-12-28</td></tr>
+<tr><td>Inchcape plc</td><td>Group Reporting Accountant</td><td>London +1</td><td>2026-12-28</td></tr>
+<tr><td>Bupa Group</td><td>Staff Nurse - Ward</td><td>London</td><td>2026-12-28</td></tr>
+<tr><td>Spire Healthcare</td><td>Physiotherapist - Msk</td><td>London</td><td>2026-12-28</td></tr>
+<tr><td>Free People (URBN)</td><td>Anthropologie Seasonal Sales Associate - King&#039;s Road, London</td><td>London</td><td>2026-12-28</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-28</td></tr>
 </table>
