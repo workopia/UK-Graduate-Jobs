@@ -12221,4 +12221,21 @@ _No archived roles yet._
 <tr><td>Spire Healthcare</td><td>Physiotherapist - Msk</td><td>London</td><td>2026-12-28</td></tr>
 <tr><td>Free People (URBN)</td><td>Anthropologie Seasonal Sales Associate - King&#039;s Road, London</td><td>London</td><td>2026-12-28</td></tr>
 <tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-28</td></tr>
+<tr><td>Vanguard</td><td>IMG Internship</td><td>London</td><td>2026-12-29</td></tr>
+<tr><td>Mbdacareers</td><td>Software Engineer - Undergraduate Placement 2027</td><td>Bristol</td><td>2026-12-29</td></tr>
+<tr><td>Affirm Payments</td><td>Software Engineer I, Early Career (london)</td><td>London</td><td>2026-12-29</td></tr>
+<tr><td>Mbdacareers</td><td>Software Engineer - Graduate Programme 2027</td><td>Bristol</td><td>2026-12-29</td></tr>
+<tr><td>Amazon</td><td>Software Development Engineer, Prime Video Commerce, Prime Video Commerce</td><td>London</td><td>2026-12-29</td></tr>
+<tr><td>Wise Australia Investments</td><td>Graduate Data Scientist</td><td>London</td><td>2026-12-29</td></tr>
+<tr><td>lovable.it</td><td>Software Engineer, Coding Agents</td><td>London</td><td>2026-12-29</td></tr>
+<tr><td>Papaya Global</td><td>Ai Gtm Engineer</td><td>London</td><td>2026-12-29</td></tr>
+<tr><td>Citi</td><td>Banking, Investment Banking – Healthcare, Placement Analyst, London – United Kingdom 2027</td><td>London</td><td>2026-12-29</td></tr>
+<tr><td>TP ICAP</td><td>Client Lifecycle Onboarding Analyst 1 - 10 Month Industrial Placement</td><td>Belfast</td><td>2026-12-29</td></tr>
+<tr><td>TP ICAP</td><td>Etd Operations Analyst - 10 Month Industrial Placement</td><td>Belfast</td><td>2026-12-29</td></tr>
+<tr><td>Intercontinental Exchange</td><td>Summer Internship Program 2027 - Risk Analyst Intern</td><td>London</td><td>2026-12-29</td></tr>
+<tr><td>LOVISA</td><td>Piercing Compliance Specialist</td><td>Support Office</td><td>2026-12-29</td></tr>
+<tr><td>Bupaglobal</td><td>Care Assistant</td><td>London</td><td>2026-12-29</td></tr>
+<tr><td>ICON Strategic Solutions</td><td>Clinical Scientist - Veeva Edc</td><td>UK</td><td>2026-12-29</td></tr>
+<tr><td>Radfield Home Care</td><td>Female Driver Care Assistant - Evenings - Leatherhead- £26k-£28k/yr</td><td>London</td><td>2026-12-29</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>County Durham</td><td>2026-12-29</td></tr>
 </table>

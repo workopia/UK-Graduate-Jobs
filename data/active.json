@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-28",
- "count": 846,
+ "asOf": "2026-12-29",
+ "count": 835,
  "jobs": {
+  "0985f3df1d79e5dcc67986638d378252": {
+   "id": "0985f3df1d79e5dcc67986638d378252",
+   "company": "Boeing United Kingdom Limited",
+   "role": "Human Resources Services Specialist Intern - 12 Months Placement",
+   "location": "Bristol"
+  },
   "3d3ac67b9663a750c73ebf9a23feb88a": {
    "id": "3d3ac67b9663a750c73ebf9a23feb88a",
    "company": "Point72 Asset Management LP",
@@ -462,12 +468,6 @@
    "id": "targetjobs:6f2d98cf-0557-4a21-9159-dba46f46a4c8",
    "company": "Apple",
    "role": "Internship - Character Animation with Neural Networks",
-   "location": "London"
-  },
-  "targetjobs:1c2ffdec-c701-4950-af33-9d9ed3d3f5dc": {
-   "id": "targetjobs:1c2ffdec-c701-4950-af33-9d9ed3d3f5dc",
-   "company": "Vanguard",
-   "role": "IMG Internship",
    "location": "London"
   },
   "17af47069886b8be2cac23c291ee3b95": {
@@ -1058,12 +1058,6 @@
    "role": "Tech Accelerate Graduate Program - Software Engineer",
    "location": "London"
   },
-  "targetjobs:f0e3ede1-71d6-4e4a-b18c-88f1c03c3713": {
-   "id": "targetjobs:f0e3ede1-71d6-4e4a-b18c-88f1c03c3713",
-   "company": "Mbdacareers",
-   "role": "Software Engineer - Undergraduate Placement 2027",
-   "location": "Bristol"
-  },
   "7528c06e55529b71d1e89e63a10c2b8a": {
    "id": "7528c06e55529b71d1e89e63a10c2b8a",
    "company": "Ciena Corporation",
@@ -1136,29 +1130,23 @@
    "role": "Technical Graduate - Geospatial Software Engineer - Bristol - 2027",
    "location": "Bristol"
   },
-  "e7a1e135d52febb9e19f4f04a962900c": {
-   "id": "e7a1e135d52febb9e19f4f04a962900c",
-   "company": "Affirm Payments",
-   "role": "Software Engineer I, Early Career (london)",
-   "location": "London"
-  },
-  "targetjobs:ab17896e-9da0-405c-a295-8b6cba83d05b": {
-   "id": "targetjobs:ab17896e-9da0-405c-a295-8b6cba83d05b",
-   "company": "Mbdacareers",
-   "role": "Software Engineer - Graduate Programme 2027",
-   "location": "Bristol"
-  },
-  "371cee2d24d262cb4caa45c2de39e140": {
-   "id": "371cee2d24d262cb4caa45c2de39e140",
-   "company": "THALES",
-   "role": "Applications Technical Support Engineer",
-   "location": "Crawley +4"
+  "bc38f7e1343d361f906ca97b9a0fc6b0": {
+   "id": "bc38f7e1343d361f906ca97b9a0fc6b0",
+   "company": "GSK plc",
+   "role": "Full Stack Engineer - Twins & Physical Ai",
+   "location": "London +1"
   },
   "f42ed0e9a558868c9be20dc7ec223de4": {
    "id": "f42ed0e9a558868c9be20dc7ec223de4",
    "company": "G-Research",
    "role": "Contract Software Engineer &#8211; TAG",
    "location": "London"
+  },
+  "371cee2d24d262cb4caa45c2de39e140": {
+   "id": "371cee2d24d262cb4caa45c2de39e140",
+   "company": "THALES",
+   "role": "Applications Technical Support Engineer",
+   "location": "Crawley +4"
   },
   "3ff42c4951fa697b73fd158a5448d020": {
    "id": "3ff42c4951fa697b73fd158a5448d020",
@@ -1622,12 +1610,6 @@
    "role": "Software Development Engineer II",
    "location": "London"
   },
-  "2de138514aeaf32555554f24f2b2ff0f": {
-   "id": "2de138514aeaf32555554f24f2b2ff0f",
-   "company": "Amazon",
-   "role": "Software Development Engineer, Prime Video Commerce, Prime Video Commerce",
-   "location": "London"
-  },
   "targetjobs:9ec978ce-2b86-4828-91e6-50b61f9e9bee": {
    "id": "targetjobs:9ec978ce-2b86-4828-91e6-50b61f9e9bee",
    "company": "Cantor Fitzgerald",
@@ -1790,10 +1772,16 @@
    "role": "Audit - Data Transformation - Graduate",
    "location": "London"
   },
-  "targetjobs:949849d5-a08b-4833-bd28-7586ea35da68": {
-   "id": "targetjobs:949849d5-a08b-4833-bd28-7586ea35da68",
-   "company": "Wise Australia Investments",
-   "role": "Graduate Data Scientist",
+  "92582017e0728e5aa6824be0b424987c": {
+   "id": "92582017e0728e5aa6824be0b424987c",
+   "company": "THE·TEAM",
+   "role": "Junior Data Analyst",
+   "location": "Gbr"
+  },
+  "149992a99b79b516b4c54757c57d2f49": {
+   "id": "149992a99b79b516b4c54757c57d2f49",
+   "company": "Standard Life (Phoenix Group)",
+   "role": "Junior Hr Ai Solutions Engineer",
    "location": "London"
   },
   "1e2ac81c77603d6280c209641b3a17eb": {
@@ -2264,18 +2252,6 @@
    "role": "Ai Engineer",
    "location": "Warton"
   },
-  "e659414fa8d446a268d65b2b407587b8": {
-   "id": "e659414fa8d446a268d65b2b407587b8",
-   "company": "lovable.it",
-   "role": "Software Engineer, Coding Agents",
-   "location": "London"
-  },
-  "c8093e4efd3580a4cd9424d8fc5f423d": {
-   "id": "c8093e4efd3580a4cd9424d8fc5f423d",
-   "company": "Papaya Global",
-   "role": "Ai Gtm Engineer",
-   "location": "London"
-  },
   "targetjobs:0226c1c8-aee4-4d80-aa9f-8909624aa7a9": {
    "id": "targetjobs:0226c1c8-aee4-4d80-aa9f-8909624aa7a9",
    "company": "Retail Insights",
@@ -2504,30 +2480,6 @@
    "role": "Mba Intern Business Transformation",
    "location": "London"
   },
-  "80022575c11f99917093cbfaa232531a": {
-   "id": "80022575c11f99917093cbfaa232531a",
-   "company": "Citi",
-   "role": "Banking, Investment Banking – Healthcare, Placement Analyst, London – United Kingdom 2027",
-   "location": "London"
-  },
-  "e64aa6a358a3e2b5b0de0103630ac8c9": {
-   "id": "e64aa6a358a3e2b5b0de0103630ac8c9",
-   "company": "TP ICAP",
-   "role": "Client Lifecycle Onboarding Analyst 1 - 10 Month Industrial Placement",
-   "location": "Belfast"
-  },
-  "0b074bbf61d9b7a20f9a2b09a7e191d7": {
-   "id": "0b074bbf61d9b7a20f9a2b09a7e191d7",
-   "company": "TP ICAP",
-   "role": "Etd Operations Analyst - 10 Month Industrial Placement",
-   "location": "Belfast"
-  },
-  "targetjobs:249c741a-1e9a-4935-ae68-5c29eb189c32": {
-   "id": "targetjobs:249c741a-1e9a-4935-ae68-5c29eb189c32",
-   "company": "Intercontinental Exchange",
-   "role": "Summer Internship Program 2027 - Risk Analyst Intern",
-   "location": "London"
-  },
   "d2e0c0040474b1d93a24af7f0510e0bd": {
    "id": "d2e0c0040474b1d93a24af7f0510e0bd",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -2736,6 +2688,12 @@
    "id": "targetjobs:49e1287c-83fb-4bab-9e85-60569ec0d58f",
    "company": "Grant Thornton UK",
    "role": "Private Capital Audit Graduate Programme (Autumn 2027)",
+   "location": "London"
+  },
+  "4c5076eb9f8b4dd5e5cc20228abb8c71": {
+   "id": "4c5076eb9f8b4dd5e5cc20228abb8c71",
+   "company": "BBVA",
+   "role": "Front Office Fixed Income Quantitative Developer",
    "location": "London"
   },
   "3b15bcecba61d7c91cf0e12f15a35840": {
@@ -3212,12 +3170,6 @@
    "role": "Business Planning Analyst - Partner Fulfils",
    "location": "London +1"
   },
-  "643e7c6f7a24b158d0fe66665b559b0b": {
-   "id": "643e7c6f7a24b158d0fe66665b559b0b",
-   "company": "LOVISA",
-   "role": "Piercing Compliance Specialist",
-   "location": "Support Office"
-  },
   "15e7de06852f86e6c2cf40d5c1455fcc": {
    "id": "15e7de06852f86e6c2cf40d5c1455fcc",
    "company": "Bupa UK",
@@ -3620,23 +3572,11 @@
    "role": "Registered Nurse",
    "location": "London"
   },
-  "b740ff78fa7ea03ff4b5dd8786f7ca05": {
-   "id": "b740ff78fa7ea03ff4b5dd8786f7ca05",
-   "company": "Bupaglobal",
-   "role": "Care Assistant",
-   "location": "London"
-  },
-  "2254e037c924e4555660091078bd8d52": {
-   "id": "2254e037c924e4555660091078bd8d52",
-   "company": "ICON Strategic Solutions",
-   "role": "Clinical Scientist - Veeva Edc",
-   "location": "UK"
-  },
-  "152ed1bafb612fd7ed81f857d9b30634": {
-   "id": "152ed1bafb612fd7ed81f857d9b30634",
-   "company": "Radfield Home Care",
-   "role": "Female Driver Care Assistant - Evenings - Leatherhead- £26k-£28k/yr",
-   "location": "London"
+  "1bb8b01d69a167244e947d47c2570051": {
+   "id": "1bb8b01d69a167244e947d47c2570051",
+   "company": "McDonald's UK",
+   "role": "Maintenance Person",
+   "location": "Warwickshire"
   },
   "aefeb242a04d15fcf005a04710d51322": {
    "id": "aefeb242a04d15fcf005a04710d51322",
@@ -3679,12 +3619,6 @@
    "company": "Alfa Laval",
    "role": "Field Service Coordinator",
    "location": "Camberley +1"
-  },
-  "4c3c2aedbbff2fedc4c9cd2a9fcee8da": {
-   "id": "4c3c2aedbbff2fedc4c9cd2a9fcee8da",
-   "company": "McDonald's UK",
-   "role": "Maintenance Person",
-   "location": "County Durham"
   },
   "2ff3eebd0b6b9e5069ca5c1a152811a9": {
    "id": "2ff3eebd0b6b9e5069ca5c1a152811a9",
