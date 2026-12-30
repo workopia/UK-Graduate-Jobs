@@ -12238,4 +12238,24 @@ _No archived roles yet._
 <tr><td>ICON Strategic Solutions</td><td>Clinical Scientist - Veeva Edc</td><td>UK</td><td>2026-12-29</td></tr>
 <tr><td>Radfield Home Care</td><td>Female Driver Care Assistant - Evenings - Leatherhead- £26k-£28k/yr</td><td>London</td><td>2026-12-29</td></tr>
 <tr><td>McDonald's UK</td><td>Maintenance Person</td><td>County Durham</td><td>2026-12-29</td></tr>
+<tr><td>S&P Global</td><td>Market Intelligence Revenue Associate Internship</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Apple</td><td>Internship - Character Animation with Neural Networks</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Kaluza</td><td>Software Engineer Bristol (c2 Pipeline)</td><td>Bristol</td><td>2026-12-30</td></tr>
+<tr><td>Amazon</td><td>Software Development Engineer II</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Nestle Ltd</td><td>Jnr. Dev &amp; Data Analytics Specialist</td><td>Ukraine</td><td>2026-12-30</td></tr>
+<tr><td>Arvato</td><td>East Midlands Gateway Field Data Analyst Healthcare</td><td>Kegworth</td><td>2026-12-30</td></tr>
+<tr><td>Three Corporate Consulting Ltd</td><td>Ai Engineer</td><td>Warton</td><td>2026-12-30</td></tr>
+<tr><td>Grant Thornton UK</td><td>Private Capital Audit Graduate Programme (Autumn 2027)</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>INVESTENGINE Ltd</td><td>Money Laundering Reporting Officer (mlro)</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Texas Creditors Bar Association</td><td>Insight Analyst</td><td>Walling +1</td><td>2026-12-30</td></tr>
+<tr><td>ASOS</td><td>Business Planning Analyst - Partner Fulfils</td><td>London +1</td><td>2026-12-30</td></tr>
+<tr><td>Radfield Home Care</td><td>Care Assistant</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Sanctuary Housing Association</td><td>Registered Nurse</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Greene King</td><td>Maintenance Person</td><td>Langstone</td><td>2026-12-30</td></tr>
+<tr><td>Severn Trent</td><td>Maintenance Technician - Electrical</td><td>Shropshire +4</td><td>2026-12-30</td></tr>
+<tr><td>Ao Ds</td><td>Fully Remote - Client Relations Associate</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Standard Chartered Bank</td><td>Executive Assistant</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Provident Label Group</td><td>Live Events Administrator And Rg Live Coordinator</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Finicity</td><td>Executive Assistant</td><td>London</td><td>2026-12-30</td></tr>
 </table>
