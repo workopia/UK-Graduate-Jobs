@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-30",
- "count": 833,
+ "asOf": "2026-12-31",
+ "count": 834,
  "jobs": {
+  "2bde4ca4c675bc61436ad3aa290b01b2": {
+   "id": "2bde4ca4c675bc61436ad3aa290b01b2",
+   "company": "Vanguard UK",
+   "role": "Isg Economics & Markets Internship - 12-month Contractor",
+   "location": "London +1"
+  },
   "87fcc88f7335e21047ca967ed3a9f2bd": {
    "id": "87fcc88f7335e21047ca967ed3a9f2bd",
    "company": "Unjobalert",
@@ -463,12 +469,6 @@
    "company": "Seagate Technology",
    "role": "Process Engineer and Scientist Interns",
    "location": "Derry/Londonderry +1"
-  },
-  "targetjobs:85be6307-bf8d-428d-82c3-00693726d131": {
-   "id": "targetjobs:85be6307-bf8d-428d-82c3-00693726d131",
-   "company": "Astorg",
-   "role": "Private Equity Internship - Astorg (London) - MidCap Healthcare",
-   "location": "London"
   },
   "17af47069886b8be2cac23c291ee3b95": {
    "id": "17af47069886b8be2cac23c291ee3b95",
@@ -1130,10 +1130,28 @@
    "role": "Technical Graduate - Geospatial Software Engineer - Bristol - 2027",
    "location": "Bristol"
   },
+  "0e5aff41c6c1b78c901debbbd15e96de": {
+   "id": "0e5aff41c6c1b78c901debbbd15e96de",
+   "company": "NatWest Group",
+   "role": "Security Analyst, Shift Work",
+   "location": "Edinburgh +1"
+  },
+  "b41f003a0aed81398484664de4d07207": {
+   "id": "b41f003a0aed81398484664de4d07207",
+   "company": "Nomura International PLC",
+   "role": "Software Engineer (java), Prime Technology - Associate",
+   "location": "London"
+  },
   "f42ed0e9a558868c9be20dc7ec223de4": {
    "id": "f42ed0e9a558868c9be20dc7ec223de4",
    "company": "G-Research",
    "role": "Contract Software Engineer &#8211; TAG",
+   "location": "London"
+  },
+  "7bfaf24abb5268f8c6bd20c2593622e0": {
+   "id": "7bfaf24abb5268f8c6bd20c2593622e0",
+   "company": "Jump Trading Group",
+   "role": "Junior Tech Services Helpdesk",
    "location": "London"
   },
   "008586117965f55495fab0f72525051e": {
@@ -1592,24 +1610,6 @@
    "role": "It Support Engineer- Spanish Speaking",
    "location": "London"
   },
-  "c5cbe104e8794783b008d6b2e3b626b0": {
-   "id": "c5cbe104e8794783b008d6b2e3b626b0",
-   "company": "DP World",
-   "role": "Billing Systems & Support Specialist",
-   "location": "Southampton +1"
-  },
-  "aa5568280e285a14eb37b2082e16e6aa": {
-   "id": "aa5568280e285a14eb37b2082e16e6aa",
-   "company": "BlockchainHQ",
-   "role": "Low Latency Back-end Engineer, Trading Execution",
-   "location": "London"
-  },
-  "040c86c84cc893e5dd2633e42f00fdcd": {
-   "id": "040c86c84cc893e5dd2633e42f00fdcd",
-   "company": "Xerox Corporation",
-   "role": "Software Technical Support Associate",
-   "location": "Preston +2"
-  },
   "targetjobs:9ec978ce-2b86-4828-91e6-50b61f9e9bee": {
    "id": "targetjobs:9ec978ce-2b86-4828-91e6-50b61f9e9bee",
    "company": "Cantor Fitzgerald",
@@ -1771,6 +1771,12 @@
    "company": "Forvis Mazars",
    "role": "Audit - Data Transformation - Graduate",
    "location": "London"
+  },
+  "4c2f3b4aea0ea8b89af7ff7bb69c7410": {
+   "id": "4c2f3b4aea0ea8b89af7ff7bb69c7410",
+   "company": "Yorkshire Water Services Ltd",
+   "role": "Network Intelligence Data Scientist",
+   "location": "Leeds +1"
   },
   "34c5adfc479a22d6584c95f83adb92b8": {
    "id": "34c5adfc479a22d6584c95f83adb92b8",
@@ -2246,12 +2252,6 @@
    "role": "Ai Scientist, Safety - Paris/london",
    "location": "Paris +1"
   },
-  "bebfd61375c61f3e33f87045e22f097d": {
-   "id": "bebfd61375c61f3e33f87045e22f097d",
-   "company": "IQVIA",
-   "role": "Icoa Analyst (ai/genai Engineer)",
-   "location": "London"
-  },
   "targetjobs:0226c1c8-aee4-4d80-aa9f-8909624aa7a9": {
    "id": "targetjobs:0226c1c8-aee4-4d80-aa9f-8909624aa7a9",
    "company": "Retail Insights",
@@ -2684,11 +2684,29 @@
    "role": "2027 Quantitative Analytics Associate Graduate Programme London",
    "location": "London"
   },
+  "c7e370fdf66c87793cf8cc94dc860f87": {
+   "id": "c7e370fdf66c87793cf8cc94dc860f87",
+   "company": "DS Smith PLC",
+   "role": "Accountant",
+   "location": "Caerphilly +1"
+  },
+  "8202c4a0170aaabbaaaf199eaa7f0817": {
+   "id": "8202c4a0170aaabbaaaf199eaa7f0817",
+   "company": "Turning Point",
+   "role": "Management Information And System Support Advisor Remote, United Kingdom £30,000-£35,000 Based On Experience Permanent Apply By 13 January, 2027 Posted On 30 December, 2026",
+   "location": "London +1"
+  },
   "af02411d42cf61d2bed138fc0ff28758": {
    "id": "af02411d42cf61d2bed138fc0ff28758",
    "company": "JD Sports",
    "role": "Business Analyst",
    "location": "Head Office"
+  },
+  "cd46b9ad8866b79c08de098c87fd56e7": {
+   "id": "cd46b9ad8866b79c08de098c87fd56e7",
+   "company": "Funding Circle",
+   "role": "Junior Capital Markets Operations Analyst",
+   "location": "London"
   },
   "d2c613d2dd2f379d231e9ce787b071c2": {
    "id": "d2c613d2dd2f379d231e9ce787b071c2",
@@ -2700,6 +2718,18 @@
    "id": "18a8c304e4ce1616d6d7dc463c01f3e7",
    "company": "Maximus",
    "role": "Impact Analyst",
+   "location": "London"
+  },
+  "640138a80b880008eac868d73ef4940d": {
+   "id": "640138a80b880008eac868d73ef4940d",
+   "company": "WTW (Willis Towers Watson)",
+   "role": "Business Analyst Investments Data Strategy And Ai Support 12 Month Ftc",
+   "location": "London"
+  },
+  "7b9f5e207a74420692230754f3f95204": {
+   "id": "7b9f5e207a74420692230754f3f95204",
+   "company": "Willis Towers Watson",
+   "role": "Business Analyst Investments Data Strategy And Ai Support 12 Month Ftc",
    "location": "London"
   },
   "4c5076eb9f8b4dd5e5cc20228abb8c71": {
@@ -3134,34 +3164,10 @@
    "role": "It & Technology Internal Audit Specialist",
    "location": "Southampton +1"
   },
-  "fddc57e3a4e873dcd3a8df9c92f38d0d": {
-   "id": "fddc57e3a4e873dcd3a8df9c92f38d0d",
-   "company": "Royal Bank of Canada",
-   "role": "Associate Front Office Quantitative Analyst - Commodities, Capital Markets (london)",
-   "location": "London"
-  },
-  "8c0779b3cb521041bcdb77862a41ad40": {
-   "id": "8c0779b3cb521041bcdb77862a41ad40",
-   "company": "Ryan",
-   "role": "Rate Payment Analyst",
-   "location": "London"
-  },
-  "ad64f97525328159da2e97c971fbbcad": {
-   "id": "ad64f97525328159da2e97c971fbbcad",
-   "company": "Xero Australia",
-   "role": "Workforce Analyst - Melio",
-   "location": "Oxford St"
-  },
-  "cfb1b2ce014ab3378faf7982176b3019": {
-   "id": "cfb1b2ce014ab3378faf7982176b3019",
-   "company": "Invesco UK",
-   "role": "Content Analyst",
-   "location": "Henley +1"
-  },
-  "5ba32664cadf5884cc5af488aae34b0e": {
-   "id": "5ba32664cadf5884cc5af488aae34b0e",
-   "company": "Monzo Bank",
-   "role": "Credit Data Commercial Specialist",
+  "aa2d0155218f377b9b6f66e93b9d48ce": {
+   "id": "aa2d0155218f377b9b6f66e93b9d48ce",
+   "company": "Bupa UK",
+   "role": "Healthcare Assistant - Paediatrics",
    "location": "London"
   },
   "a55e5e165adb5c0ba1c5eed02a77ff7b": {
@@ -3560,6 +3566,30 @@
    "role": "Care & Support Assistant - Relief - Puddingstone Grange, Plumstead Plumstead, United Kingdom £13.20 - £13.40 Relief/ Bank/ Casual Apply By 3 December, 2026 Posted On 3 November, 2026",
    "location": "London"
   },
+  "177a4d8858280ec66e28697816d7b9ae": {
+   "id": "177a4d8858280ec66e28697816d7b9ae",
+   "company": "McDonald's UK",
+   "role": "Maintenance Person",
+   "location": "Cumbria"
+  },
+  "db66c0fba37b6c217a436ad2a9dcd401": {
+   "id": "db66c0fba37b6c217a436ad2a9dcd401",
+   "company": "Priory Group",
+   "role": "Maintenance Technician",
+   "location": "Abergavenny +2"
+  },
+  "bd583848469cbc52f646ee2170319d6e": {
+   "id": "bd583848469cbc52f646ee2170319d6e",
+   "company": "Johnson Controls",
+   "role": "Fire Alarm Service Engineer",
+   "location": "London"
+  },
+  "9f9308271b9a6c94e48d48f27c27aaef": {
+   "id": "9f9308271b9a6c94e48d48f27c27aaef",
+   "company": "Anglian Water",
+   "role": "Mechanical Maintenance Technician",
+   "location": "Bourne +2"
+  },
   "a849c17b4822a1fa63e3030c21b500dd": {
    "id": "a849c17b4822a1fa63e3030c21b500dd",
    "company": "Hilton Grand Vacations",
@@ -3571,12 +3601,6 @@
    "company": "Gates Corporation",
    "role": "Mechanical Fitter",
    "location": "Dumfries"
-  },
-  "1bb8b01d69a167244e947d47c2570051": {
-   "id": "1bb8b01d69a167244e947d47c2570051",
-   "company": "McDonald's UK",
-   "role": "Maintenance Person",
-   "location": "Warwickshire"
   },
   "aefeb242a04d15fcf005a04710d51322": {
    "id": "aefeb242a04d15fcf005a04710d51322",
@@ -3920,12 +3944,6 @@
    "role": "Industrial Door Service Engineer",
    "location": "East Kilbride +1"
   },
-  "1176eb3fb5b887e5fb76450ab350b93b": {
-   "id": "1176eb3fb5b887e5fb76450ab350b93b",
-   "company": "Priory Group",
-   "role": "Maintenance Technician",
-   "location": "Grafton Regis"
-  },
   "ce12da0d609df8f4e6d382c478dccd43": {
    "id": "ce12da0d609df8f4e6d382c478dccd43",
    "company": "BBC Studios",
@@ -4028,17 +4046,23 @@
    "role": "Metering Technician",
    "location": "Warwickshire"
   },
-  "441f2c619cfc839dcb79bc207e5d7edb": {
-   "id": "441f2c619cfc839dcb79bc207e5d7edb",
-   "company": "Diebold Nixdorf",
-   "role": "Field Service Technician - Midlands / Lincolnshire / Peterborough",
-   "location": "Midlands +2"
+  "47688bf314ece759e78fad37b7a1560c": {
+   "id": "47688bf314ece759e78fad37b7a1560c",
+   "company": "United Parcel Service",
+   "role": "Shipping Associate",
+   "location": "GB - LONDON (FELTHAM) / WAREHOUSE (MARKEN) (GBFEM)"
   },
-  "b433c5eed9cf7aa28751a69685a2fb8a": {
-   "id": "b433c5eed9cf7aa28751a69685a2fb8a",
-   "company": "Speedy Asset Services Ltd",
-   "role": "Service Technician Rochester, United Kingdom Attractive Full Time (permanent) Apply By 14 January, 2027 Posted On 11 December, 2026",
-   "location": "Rochester +1"
+  "324e53b4dff4e0ba5d318d04d58df252": {
+   "id": "324e53b4dff4e0ba5d318d04d58df252",
+   "company": "United Parcel Service",
+   "role": "Shipping Associate - Import/export",
+   "location": "LONDON (FELTHAM) +1"
+  },
+  "e6237a2c5050b88910e3a82b2a258844": {
+   "id": "e6237a2c5050b88910e3a82b2a258844",
+   "company": "Sainsbury's",
+   "role": "Customer Assistant",
+   "location": "Edinburgh"
   },
   "05859cc722714c714e4eb1f28c39adbb": {
    "id": "05859cc722714c714e4eb1f28c39adbb",
@@ -4046,11 +4070,11 @@
    "role": "Sales Associate - Wembley London Designer Outlet",
    "location": "London"
   },
-  "73b6f464adbb735b77bcb1cdd1101052": {
-   "id": "73b6f464adbb735b77bcb1cdd1101052",
-   "company": "Sainsbury's",
-   "role": "Customer Assistant",
-   "location": "Oxford"
+  "91786f973582c5a6a03dae675f5e5aa3": {
+   "id": "91786f973582c5a6a03dae675f5e5aa3",
+   "company": "Skechers U.S.A.",
+   "role": "Sales Associate - Wembley London Designer Outlet",
+   "location": "London"
   },
   "f20204c4604523aad1a3c014ce5c9b1f": {
    "id": "f20204c4604523aad1a3c014ce5c9b1f",
@@ -4502,23 +4526,23 @@
    "role": "Sales Associate - V S Oxford Street (n136239)",
    "location": "London"
   },
-  "6455ee2e257c7b4b9f53127222b70580": {
-   "id": "6455ee2e257c7b4b9f53127222b70580",
-   "company": "Victoria’s Secret UK & IRE",
-   "role": "Vs Seasonal Sales Associate - V S Oxford Street (n136236)",
+  "43978426e038cbffc97dd3f27211ba01": {
+   "id": "43978426e038cbffc97dd3f27211ba01",
+   "company": "newjob",
+   "role": "Administration And Support Assistant",
+   "location": "Basingstoke"
+  },
+  "7f422e98f35694b8d217fbe69e56fc8e": {
+   "id": "7f422e98f35694b8d217fbe69e56fc8e",
+   "company": "Ashtead Hospital",
+   "role": "Bank Administration Assistant",
    "location": "London"
   },
-  "a38997ff9c848ffc118a84e4290649cb": {
-   "id": "a38997ff9c848ffc118a84e4290649cb",
-   "company": "Knix",
-   "role": "Permanent Sales Associate (masonville Place)",
-   "location": "London"
-  },
-  "21437e1aab29d96913c93751629609b2": {
-   "id": "21437e1aab29d96913c93751629609b2",
-   "company": "Penelope Chilvers",
-   "role": "Customer Experience Assistant",
-   "location": "London"
+  "5174083a72363226c428eab2eae98428": {
+   "id": "5174083a72363226c428eab2eae98428",
+   "company": "Marks & Spencer Group",
+   "role": "Customer Assistant - Fashion, Home & Beauty - Battersea",
+   "location": "Battersea +1"
   },
   "8c64b3d26e07b4ca12748c69fefba5df": {
    "id": "8c64b3d26e07b4ca12748c69fefba5df",
@@ -4981,24 +5005,6 @@
    "company": "Clyde & Co",
    "role": "Administrative Assistant",
    "location": "London +1"
-  },
-  "8519305ab782cad4590ea16980ca8278": {
-   "id": "8519305ab782cad4590ea16980ca8278",
-   "company": "Spire Healthcare",
-   "role": "Healthcare Assistant",
-   "location": "Edinburgh"
-  },
-  "eb1e93cd5cfb101fd0185fd5811f6945": {
-   "id": "eb1e93cd5cfb101fd0185fd5811f6945",
-   "company": "Marriott International",
-   "role": "Executive Assistant",
-   "location": "United Kingdom"
-  },
-  "c5b405103451ea1aebad8a5b983e7e75": {
-   "id": "c5b405103451ea1aebad8a5b983e7e75",
-   "company": "Sanctuary Housing Association",
-   "role": "Support Assistant",
-   "location": "Diss"
   }
  }
 }

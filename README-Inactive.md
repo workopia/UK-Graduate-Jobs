@@ -12258,4 +12258,25 @@ _No archived roles yet._
 <tr><td>Standard Chartered Bank</td><td>Executive Assistant</td><td>London</td><td>2026-12-30</td></tr>
 <tr><td>Provident Label Group</td><td>Live Events Administrator And Rg Live Coordinator</td><td>London</td><td>2026-12-30</td></tr>
 <tr><td>Finicity</td><td>Executive Assistant</td><td>London</td><td>2026-12-30</td></tr>
+<tr><td>Astorg</td><td>Private Equity Internship - Astorg (London) - MidCap Healthcare</td><td>London</td><td>2026-12-31</td></tr>
+<tr><td>DP World</td><td>Billing Systems & Support Specialist</td><td>Southampton +1</td><td>2026-12-31</td></tr>
+<tr><td>BlockchainHQ</td><td>Low Latency Back-end Engineer, Trading Execution</td><td>London</td><td>2026-12-31</td></tr>
+<tr><td>Xerox Corporation</td><td>Software Technical Support Associate</td><td>Preston +2</td><td>2026-12-31</td></tr>
+<tr><td>IQVIA</td><td>Icoa Analyst (ai/genai Engineer)</td><td>London</td><td>2026-12-31</td></tr>
+<tr><td>Royal Bank of Canada</td><td>Associate Front Office Quantitative Analyst - Commodities, Capital Markets (london)</td><td>London</td><td>2026-12-31</td></tr>
+<tr><td>Ryan</td><td>Rate Payment Analyst</td><td>London</td><td>2026-12-31</td></tr>
+<tr><td>Xero Australia</td><td>Workforce Analyst - Melio</td><td>Oxford St</td><td>2026-12-31</td></tr>
+<tr><td>Invesco UK</td><td>Content Analyst</td><td>Henley +1</td><td>2026-12-31</td></tr>
+<tr><td>Monzo Bank</td><td>Credit Data Commercial Specialist</td><td>London</td><td>2026-12-31</td></tr>
+<tr><td>McDonald's UK</td><td>Maintenance Person</td><td>Warwickshire</td><td>2026-12-31</td></tr>
+<tr><td>Priory Group</td><td>Maintenance Technician</td><td>Grafton Regis</td><td>2026-12-31</td></tr>
+<tr><td>Diebold Nixdorf</td><td>Field Service Technician - Midlands / Lincolnshire / Peterborough</td><td>Midlands +2</td><td>2026-12-31</td></tr>
+<tr><td>Speedy Asset Services Ltd</td><td>Service Technician Rochester, United Kingdom Attractive Full Time (permanent) Apply By 14 January, 2027 Posted On 11 December, 2026</td><td>Rochester +1</td><td>2026-12-31</td></tr>
+<tr><td>Sainsbury's</td><td>Customer Assistant</td><td>Oxford</td><td>2026-12-31</td></tr>
+<tr><td>Victoria’s Secret UK & IRE</td><td>Vs Seasonal Sales Associate - V S Oxford Street (n136236)</td><td>London</td><td>2026-12-31</td></tr>
+<tr><td>Knix</td><td>Permanent Sales Associate (masonville Place)</td><td>London</td><td>2026-12-31</td></tr>
+<tr><td>Penelope Chilvers</td><td>Customer Experience Assistant</td><td>London</td><td>2026-12-31</td></tr>
+<tr><td>Spire Healthcare</td><td>Healthcare Assistant</td><td>Edinburgh</td><td>2026-12-31</td></tr>
+<tr><td>Marriott International</td><td>Executive Assistant</td><td>United Kingdom</td><td>2026-12-31</td></tr>
+<tr><td>Sanctuary Housing Association</td><td>Support Assistant</td><td>Diss</td><td>2026-12-31</td></tr>
 </table>
