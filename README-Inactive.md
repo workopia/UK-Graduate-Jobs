@@ -12279,4 +12279,31 @@ _No archived roles yet._
 <tr><td>Spire Healthcare</td><td>Healthcare Assistant</td><td>Edinburgh</td><td>2026-12-31</td></tr>
 <tr><td>Marriott International</td><td>Executive Assistant</td><td>United Kingdom</td><td>2026-12-31</td></tr>
 <tr><td>Sanctuary Housing Association</td><td>Support Assistant</td><td>Diss</td><td>2026-12-31</td></tr>
+<tr><td>CGI</td><td>Technical Graduate - Geospatial Software Engineer - Bristol - 2027</td><td>Bristol</td><td>2027-01-01</td></tr>
+<tr><td>Endava</td><td>Software Engineer — Agentic Delivery</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>Rightmove</td><td>Security Operations Analyst</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>Marks & Spencer Group</td><td>Staff Software Engineer - Identity Platform</td><td>United Kingdom</td><td>2027-01-01</td></tr>
+<tr><td>Indra</td><td>It Support Engineer- Spanish Speaking</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>Mistral AI</td><td>Ai Scientist, Safety - Paris/london</td><td>Paris +1</td><td>2027-01-01</td></tr>
+<tr><td>FTI Consulting</td><td>Mba Intern Business Transformation</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>Ryan Specialty</td><td>Capital Management Analyst</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>Horwich Farrelly Ltd</td><td>Business Analyst</td><td>United Kingdom</td><td>2027-01-01</td></tr>
+<tr><td>Hyperion Group</td><td>Agile Business Analyst</td><td>London +4</td><td>2027-01-01</td></tr>
+<tr><td>Quilter</td><td>It & Technology Internal Audit Specialist</td><td>Southampton +1</td><td>2027-01-01</td></tr>
+<tr><td>AlphaSights</td><td>Associate, Client Service, Dutch Speaker, 2027</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>AlphaSights</td><td>Associate, Client Service</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>Heidrick & Struggles</td><td>Client Service Associate</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate (15 Hours, Fix Term, Bluewater)</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>White Stuff</td><td>Customer Host (12 Hrs)</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>Mountain Warehouse</td><td>Uk Sales Assistant (chain 4)</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>KITH</td><td>Customer Experience Associate</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n136237)</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>NEXT plc</td><td>Sales Associate - V S Oxford Street (n136239)</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2027-01-01</td></tr>
+<tr><td>Nuffield Health</td><td>Healthcare Assistant</td><td>Hereford +1</td><td>2027-01-01</td></tr>
+<tr><td>Skanska UK</td><td>Project Administrator</td><td>Kent</td><td>2027-01-01</td></tr>
+<tr><td>Sureserve Group</td><td>Client Coordinator</td><td>Horsham +1</td><td>2027-01-01</td></tr>
+<tr><td>AECOM UK</td><td>Project Co-ordinator (defence)</td><td>Glasgow +1</td><td>2027-01-01</td></tr>
+<tr><td>Ramsay Health Care UK</td><td>Radiology Administrative Assistant</td><td>Nottingham</td><td>2027-01-01</td></tr>
+<tr><td>Clyde & Co</td><td>Administrative Assistant</td><td>London +1</td><td>2027-01-01</td></tr>
 </table>
