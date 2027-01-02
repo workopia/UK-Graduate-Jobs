@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01",
- "count": 832,
+ "asOf": "2027-01-02",
+ "count": 826,
  "jobs": {
   "2bde4ca4c675bc61436ad3aa290b01b2": {
    "id": "2bde4ca4c675bc61436ad3aa290b01b2",
@@ -1118,11 +1118,11 @@
    "role": "Graduate Software Engineer 1",
    "location": "London"
   },
-  "94704e4e37aac1019ad12bed1ef8f948": {
-   "id": "94704e4e37aac1019ad12bed1ef8f948",
-   "company": "Databricks Lakehouse",
-   "role": "Software Engineer - New Grad (2027 Start) - London",
-   "location": "London"
+  "f77796815ff09dced5b4ec13f1829103": {
+   "id": "f77796815ff09dced5b4ec13f1829103",
+   "company": "Ao Ds",
+   "role": "Remote - Coverage Support Specialist",
+   "location": "Waukesha"
   },
   "f42ed0e9a558868c9be20dc7ec223de4": {
    "id": "f42ed0e9a558868c9be20dc7ec223de4",
@@ -1141,6 +1141,12 @@
    "company": "Thales Group",
    "role": "Application Security Analyst",
    "location": "Belfast"
+  },
+  "767e9dd1e7fdb199c698afdabf19e9a5": {
+   "id": "767e9dd1e7fdb199c698afdabf19e9a5",
+   "company": "Monzo Bank",
+   "role": "Backend Engineer Iii",
+   "location": "London"
   },
   "0e5aff41c6c1b78c901debbbd15e96de": {
    "id": "0e5aff41c6c1b78c901debbbd15e96de",
@@ -1592,18 +1598,6 @@
    "role": "Software Engineer Ii - Full-stack (user Data & Service Team)",
    "location": "London +1"
   },
-  "11870eb3872bb51c8b129643875f4f5b": {
-   "id": "11870eb3872bb51c8b129643875f4f5b",
-   "company": "Babcock International",
-   "role": "Information Assurance Professional",
-   "location": "Bristol +2"
-  },
-  "db7ba11c5ab3847d48ee218b5373b09e": {
-   "id": "db7ba11c5ab3847d48ee218b5373b09e",
-   "company": "Babcock International",
-   "role": "Capability Support Specialist",
-   "location": "Devonport +1"
-  },
   "targetjobs:9ec978ce-2b86-4828-91e6-50b61f9e9bee": {
    "id": "targetjobs:9ec978ce-2b86-4828-91e6-50b61f9e9bee",
    "company": "Cantor Fitzgerald",
@@ -1765,6 +1759,12 @@
    "company": "Forvis Mazars",
    "role": "Audit - Data Transformation - Graduate",
    "location": "London"
+  },
+  "a7b9d8bbdefc4dd4ca65d09008e08c9e": {
+   "id": "a7b9d8bbdefc4dd4ca65d09008e08c9e",
+   "company": "SSE Airtricity",
+   "role": "Quant Trading Data Scientist / AI Engineer",
+   "location": "Edinburgh & The Lothians +1"
   },
   "8692c40ab6905dc2faef357c8d5ffde0": {
    "id": "8692c40ab6905dc2faef357c8d5ffde0",
@@ -2240,11 +2240,11 @@
    "role": "Engineer",
    "location": "Uk"
   },
-  "8bba5965213dc9faf7a8e2d6dda851a8": {
-   "id": "8bba5965213dc9faf7a8e2d6dda851a8",
-   "company": "Accenture",
-   "role": "Responsible Ai Advisor",
-   "location": "London +1"
+  "082fb1ac291e5114a152430bdf459189": {
+   "id": "082fb1ac291e5114a152430bdf459189",
+   "company": "Phillips 66",
+   "role": "Financial Analyst Industrial Placement",
+   "location": "South Killingholme"
   },
   "targetjobs:0226c1c8-aee4-4d80-aa9f-8909624aa7a9": {
    "id": "targetjobs:0226c1c8-aee4-4d80-aa9f-8909624aa7a9",
@@ -2456,18 +2456,6 @@
    "role": "2027 Actuarial Consultant Internship Programme – P&c Insurance, London/reigate",
    "location": "London"
   },
-  "db7d36e66e4cf30967d27a4b7987a959": {
-   "id": "db7d36e66e4cf30967d27a4b7987a959",
-   "company": "Citi Handlowy",
-   "role": "Banking, Investment Banking, Summer Analyst, London – United Kingdom 2027",
-   "location": "London"
-  },
-  "1780cb1a64478887756758a002c6eebc": {
-   "id": "1780cb1a64478887756758a002c6eebc",
-   "company": "Citi",
-   "role": "Banking, Financing, Equity Capital Markets, Placement Analyst, London - United Kingdom 2027",
-   "location": "London"
-  },
   "d2e0c0040474b1d93a24af7f0510e0bd": {
    "id": "d2e0c0040474b1d93a24af7f0510e0bd",
    "company": "Amazon Commercial Services Pty Ltd - F47",
@@ -2664,12 +2652,6 @@
    "id": "b7d4a88caf8996beada187699480aaae",
    "company": "Winton",
    "role": "Quantitative Developer/researcher, Graduate",
-   "location": "London"
-  },
-  "3ed04af61d7d9ef1b78437450c2da72f": {
-   "id": "3ed04af61d7d9ef1b78437450c2da72f",
-   "company": "Barclays",
-   "role": "2027 Quantitative Analytics Associate Graduate Programme London",
    "location": "London"
   },
   "8b909b4e9710667a2fa9528e6f52cda2": {
@@ -3536,24 +3518,6 @@
    "role": "Cra",
    "location": "UK"
   },
-  "492679cb105365a225997de4ca06cdf9": {
-   "id": "492679cb105365a225997de4ca06cdf9",
-   "company": "Avante Care & Support",
-   "role": "Care & Support Assistant - Riverdale Court- Days Riverdale Court, 17 Dovedale Close, Welling, United Kingdom £13.20 - £13.40 Part Time Apply By 3 December, 2026 Posted On 3 November, 2026",
-   "location": "London"
-  },
-  "1db40d7304c6600965780b8fc9aeb2f1": {
-   "id": "1db40d7304c6600965780b8fc9aeb2f1",
-   "company": "Avante Care & Support",
-   "role": "Care & Support Assistant - Riverdale Court- Nights Riverdale Court, 17 Dovedale Close, Welling, United Kingdom £13.20 - £13.40 Part Time Apply By 3 December, 2026 Posted On 3 November, 2026",
-   "location": "London"
-  },
-  "d656c12b2c649ac0850693530a1c7b62": {
-   "id": "d656c12b2c649ac0850693530a1c7b62",
-   "company": "Avante Care & Support",
-   "role": "Care & Support Assistant - Relief - Puddingstone Grange, Plumstead Plumstead, United Kingdom £13.20 - £13.40 Relief/ Bank/ Casual Apply By 3 December, 2026 Posted On 3 November, 2026",
-   "location": "London"
-  },
   "177a4d8858280ec66e28697816d7b9ae": {
    "id": "177a4d8858280ec66e28697816d7b9ae",
    "company": "McDonald's UK",
@@ -4034,6 +3998,18 @@
    "role": "Metering Technician",
    "location": "Warwickshire"
   },
+  "e3da8cb2bd6cc2e5d01e6042175a7267": {
+   "id": "e3da8cb2bd6cc2e5d01e6042175a7267",
+   "company": "Decathlon S.A",
+   "role": "Weekend Mountain Sports Advisor (sales Assisant)",
+   "location": "Manchester"
+  },
+  "400b9d5460541e9b8b10388a7f964a39": {
+   "id": "400b9d5460541e9b8b10388a7f964a39",
+   "company": "Mango",
+   "role": "Multifunctional Sales Associate (20 Hours, Trafford Centre Sc)",
+   "location": "Manchester"
+  },
   "55dbce34c6bc12acd6dc8a54dec8a19b": {
    "id": "55dbce34c6bc12acd6dc8a54dec8a19b",
    "company": "Currys",
@@ -4135,12 +4111,6 @@
    "company": "Harrods",
    "role": "Ecommerce Assistant",
    "location": "Hammersmith +1"
-  },
-  "a46153f910b50b8d488fb8d3dccaca77": {
-   "id": "a46153f910b50b8d488fb8d3dccaca77",
-   "company": "Mango",
-   "role": "Multifunctional Sales Associate (20 Hours, Trafford Centre Sc)",
-   "location": "Manchester"
   },
   "b52d298bdec82d99b850648cd09c2097": {
    "id": "b52d298bdec82d99b850648cd09c2097",
@@ -4508,22 +4478,22 @@
    "role": "Associate, Client Service, French Speaker, 2027",
    "location": "London"
   },
-  "targetjobs:05310477-47e2-45c1-8540-bd72e8f0b0a1": {
-   "id": "targetjobs:05310477-47e2-45c1-8540-bd72e8f0b0a1",
-   "company": "AlphaSights",
-   "role": "Associate, Client Service, English Speaker, 2027",
+  "2616f99d817cf30c48cdb9ea2c1e826e": {
+   "id": "2616f99d817cf30c48cdb9ea2c1e826e",
+   "company": "Iceland Foods",
+   "role": "Retail Assistant (inside M25)",
    "location": "London"
+  },
+  "f253905f861dc3235d2a43260df47cbd": {
+   "id": "f253905f861dc3235d2a43260df47cbd",
+   "company": "Crew2",
+   "role": "Project Coordinator",
+   "location": "Pewaukee"
   },
   "3989b119a5d07fbdfab15f855218bd6a": {
    "id": "3989b119a5d07fbdfab15f855218bd6a",
    "company": "Veolia UK",
    "role": "Customer Service & Admin Assistant",
-   "location": "London"
-  },
-  "6c37b41643346901be73dceb79f60807": {
-   "id": "6c37b41643346901be73dceb79f60807",
-   "company": "Iceland Foods",
-   "role": "Retail Assistant (inside M25)",
    "location": "London"
   },
   "2ef3e60c1915acb733e1742fb7a66f63": {
@@ -4536,7 +4506,7 @@
    "id": "07ff8982669d1436f23f3237153a2957",
    "company": "GXO Logistics",
    "role": "Administrative Assistant",
-   "location": "Portsmouth"
+   "location": "Search By Postal Code"
   },
   "2a5934a15019c74592626c9fdffe200d": {
    "id": "2a5934a15019c74592626c9fdffe200d",
@@ -4987,12 +4957,6 @@
    "company": "Lancer Scott",
    "role": "Timesheet Administrator",
    "location": "Bristol +1"
-  },
-  "00c3a9e08e01d3c52d2a9f1fcd4167b4": {
-   "id": "00c3a9e08e01d3c52d2a9f1fcd4167b4",
-   "company": "Live Nation Entertainment",
-   "role": "Executive Assistant (festivals), Louder",
-   "location": "Farringdon"
   }
  }
 }

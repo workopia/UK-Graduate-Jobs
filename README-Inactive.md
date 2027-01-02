@@ -12306,4 +12306,18 @@ _No archived roles yet._
 <tr><td>AECOM UK</td><td>Project Co-ordinator (defence)</td><td>Glasgow +1</td><td>2027-01-01</td></tr>
 <tr><td>Ramsay Health Care UK</td><td>Radiology Administrative Assistant</td><td>Nottingham</td><td>2027-01-01</td></tr>
 <tr><td>Clyde & Co</td><td>Administrative Assistant</td><td>London +1</td><td>2027-01-01</td></tr>
+<tr><td>Databricks Lakehouse</td><td>Software Engineer - New Grad (2027 Start) - London</td><td>London</td><td>2027-01-02</td></tr>
+<tr><td>Babcock International</td><td>Information Assurance Professional</td><td>Bristol +2</td><td>2027-01-02</td></tr>
+<tr><td>Babcock International</td><td>Capability Support Specialist</td><td>Devonport +1</td><td>2027-01-02</td></tr>
+<tr><td>Accenture</td><td>Responsible Ai Advisor</td><td>London +1</td><td>2027-01-02</td></tr>
+<tr><td>Citi Handlowy</td><td>Banking, Investment Banking, Summer Analyst, London – United Kingdom 2027</td><td>London</td><td>2027-01-02</td></tr>
+<tr><td>Citi</td><td>Banking, Financing, Equity Capital Markets, Placement Analyst, London - United Kingdom 2027</td><td>London</td><td>2027-01-02</td></tr>
+<tr><td>Barclays</td><td>2027 Quantitative Analytics Associate Graduate Programme London</td><td>London</td><td>2027-01-02</td></tr>
+<tr><td>Avante Care & Support</td><td>Care & Support Assistant - Riverdale Court- Days Riverdale Court, 17 Dovedale Close, Welling, United Kingdom £13.20 - £13.40 Part Time Apply By 3 December, 2026 Posted On 3 November, 2026</td><td>London</td><td>2027-01-02</td></tr>
+<tr><td>Avante Care & Support</td><td>Care & Support Assistant - Riverdale Court- Nights Riverdale Court, 17 Dovedale Close, Welling, United Kingdom £13.20 - £13.40 Part Time Apply By 3 December, 2026 Posted On 3 November, 2026</td><td>London</td><td>2027-01-02</td></tr>
+<tr><td>Avante Care & Support</td><td>Care & Support Assistant - Relief - Puddingstone Grange, Plumstead Plumstead, United Kingdom £13.20 - £13.40 Relief/ Bank/ Casual Apply By 3 December, 2026 Posted On 3 November, 2026</td><td>London</td><td>2027-01-02</td></tr>
+<tr><td>Mango</td><td>Multifunctional Sales Associate (20 Hours, Trafford Centre Sc)</td><td>Manchester</td><td>2027-01-02</td></tr>
+<tr><td>AlphaSights</td><td>Associate, Client Service, English Speaker, 2027</td><td>London</td><td>2027-01-02</td></tr>
+<tr><td>Iceland Foods</td><td>Retail Assistant (inside M25)</td><td>London</td><td>2027-01-02</td></tr>
+<tr><td>Live Nation Entertainment</td><td>Executive Assistant (festivals), Louder</td><td>Farringdon</td><td>2027-01-02</td></tr>
 </table>
